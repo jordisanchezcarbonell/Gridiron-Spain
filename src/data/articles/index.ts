@@ -45,6 +45,8 @@ import { dracsCopaCatalana2026 } from "./dracs-copa-catalana-2026";
 import { finde20261121 } from "./finde-2026-11-21";
 import { thanksgiving2026 } from "./thanksgiving-2026";
 import { copaEspana2026Previa } from "./copa-espana-2026-previa";
+import { superBowlLxiGuia } from "./super-bowl-lxi-guia";
+import { playoffsNfl2027 } from "./playoffs-nfl-2027";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -97,4 +99,6 @@ export const articles: Article[] = [
   finde20261121,
   thanksgiving2026,
   copaEspana2026Previa,
+  playoffsNfl2027,
+  superBowlLxiGuia,
 ];
