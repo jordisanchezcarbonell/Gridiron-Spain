@@ -56,7 +56,7 @@ export const es = {
     latest: "Últimas historias",
     allStories: "Todas las historias",
     roadKicker: "Serie especial",
-    roadTitle: "From Barcelona to Annapolis",
+    roadTitle: "De Barcelona a Annapolis",
     roadSub:
       "Dos aficionados europeos preparan un viaje a su primer partido de college football. Navy Football, otoño de 2026.",
     roadCta: "Conoce el proyecto",
@@ -251,7 +251,7 @@ export const es = {
   },
   road: {
     kicker: "Road to Annapolis · Serie 01",
-    title: "From Barcelona to Annapolis",
+    title: "De Barcelona a Annapolis",
     sub: "Una propuesta editorial en preparación para contar Navy Football desde la perspectiva de dos aficionados europeos.",
     theStory: "La historia",
     whyNavy: "¿Por qué Navy?",

@@ -11,7 +11,7 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const font = await loadDisplayFont();
   return ogImage({
     kicker: "Primer Down",
-    title: "From Barcelona to Annapolis",
+    title: locale === "es" ? "De Barcelona a Annapolis" : "From Barcelona to Annapolis",
     subtitle: locale === "es" ? "Barcelona → Annapolis · Proyecto en preparación" : "Barcelona → Annapolis · Project in planning",
     badges: [locale === "es" ? "Serie editorial" : "Editorial series"],
     font,

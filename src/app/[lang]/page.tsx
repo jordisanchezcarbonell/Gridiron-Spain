@@ -242,7 +242,9 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               </div>
 
               <h2 className="display display-md">
-                From <span className="text-accent">Barcelona</span> to Annapolis
+                {locale === "es" ? "De " : "From "}
+                <span className="text-accent">Barcelona</span>
+                {locale === "es" ? " a Annapolis" : " to Annapolis"}
               </h2>
               <p className="mt-6 max-w-md text-lg leading-relaxed text-paper-2">{dict.home.roadSub}</p>
               <ButtonLink href={href(locale, "roadToAnnapolis")} className="mt-8">
