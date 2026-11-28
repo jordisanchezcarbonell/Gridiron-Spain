@@ -120,6 +120,8 @@ export function buildMetadata(args: BuildMetadataArgs): Metadata {
       description: metaDescription,
       images: [absoluteUrl(imageUrl)],
     },
-    robots: noIndex ? { index: false, follow: false } : undefined,
+    // Large image previews are what Google Discover and News need to show a
+    // story with its card (developers.google.com/search/docs/appearance/google-discover).
+    robots: noIndex ? { index: false, follow: false } : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   };
 }
