@@ -143,6 +143,7 @@ export const en: Dictionary = {
       "History, teams, competitions and culture. Every piece lists its sources at the end.",
     readMore: "Read",
     readingTime: "min read",
+    readArticle: "Read article",
     published: "Published",
     updated: "Updated",
     by: "By",

@@ -11,7 +11,6 @@ import { StatsBar, HeroStat } from "@/components/ui/StatsBar";
 import { TeamCard } from "@/components/teams/TeamCard";
 import { ArticleCard } from "@/components/articles/ArticleCard";
 import { LiveStrip } from "@/components/home/LiveStrip";
-import { EventCountdown } from "@/components/home/EventCountdown";
 import { Timeline } from "@/components/history/Timeline";
 import { TeamMapLoader } from "@/components/map/TeamMapLoader";
 import { toMapPins } from "@/components/map/map-data";
@@ -43,14 +42,13 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
     repo.getNationalTeams(),
   ]);
 
-  const madridGuide = articles.find((a) => a.id === "nfl-madrid-2026-guia");
   const featured = articles[0];
-  const latest = articles.filter((a) => a.slug !== featured?.slug).slice(0, 3);
+  const latest = articles.filter((a) => a.slug !== featured?.slug).slice(0, 5);
   const rank: Record<string, number> = { verified: 0, partial: 1, unverified: 2 };
   const showcaseTeams = teams
     .filter((team) => team.status === "active")
     .sort((a, b) => rank[a.verificationStatus] - rank[b.verificationStatus] || a.name.localeCompare(b.name, "es"))
-    .slice(0, 6);
+    .slice(0, 3);
   const verifiedEvents = Array.from(
     timeline
       .filter((e) => e.verificationStatus === "verified")
@@ -87,7 +85,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         <div aria-hidden className="pointer-events-none absolute inset-0 grain" />
         <div aria-hidden className="pointer-events-none absolute inset-0 yardlines opacity-20" />
 
-        <div className="container-content relative py-12 md:py-16 lg:py-20">
+        <div className="container-content relative py-10 md:py-12 lg:py-14">
           {/* Broadcast-style kicker */}
           <div className="mb-6 inline-flex items-center animate-rise">
             <span className="flex h-7 items-center bg-accent px-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.2em] text-white">
@@ -96,7 +94,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
             <div className="h-7 w-12 bg-gradient-to-r from-accent/60 to-transparent" />
           </div>
 
-          <h1 className="display display-lg max-w-4xl animate-rise [animation-delay:60ms]">
+          <h1 className="display display-md max-w-4xl animate-rise [animation-delay:60ms]">
             {dict.home.heroTitle}
           </h1>
 
@@ -126,16 +124,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {madridGuide?.event && (
-        <EventCountdown
-          startsAt={madridGuide.event.startDate}
-          href={href(locale, "articles", madridGuide.slug)}
-          title={locale === "es" ? "NFL Madrid · Falcons–Bengals" : "NFL Madrid · Falcons–Bengals"}
-          subtitle={locale === "es" ? "8 de noviembre, 15:30 · Estadio Santiago Bernabéu" : "8 November, 3:30 pm · Estadio Santiago Bernabéu"}
-          labels={locale === "es" ? { days: "días", day: "día", today: "HOY", cta: "La guía" } : { days: "days", day: "day", today: "TODAY", cta: "The guide" }}
-          extra={{ href: href(locale, "quiz"), label: locale === "es" ? "¿Qué equipo seguir? Haz el test" : "Which team? Take the quiz" }}
-        />
-      )}
       <LiveStrip
         week={agendaWeeks[0]}
         ranking={rankings.find((r) => r.scope === "ncaa")}
@@ -146,20 +134,32 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       />
 
       {/* ============================================================
-          FEATURED STORY
+          LATEST: lead story and recent headlines
           ============================================================ */}
       {featured && (
         <Section variant="default" className="border-b border-line">
-          <header className="mb-8">
+          <header className="mb-8 flex items-center justify-between gap-4">
             <div className="inline-flex items-center">
-              <span className="flex h-8 items-center bg-accent px-3 font-mono text-[0.6875rem] font-semibold uppercase tracking-[0.15em] text-white">
-                {dict.home.featured}
+              <span className="flex h-8 items-center bg-accent-strong px-3 font-mono text-xs font-semibold uppercase tracking-[0.1em] text-white">
+                {dict.home.latest}
               </span>
-              <div className="h-8 w-2 bg-accent/60" />
-              <div className="h-8 w-1 bg-accent/30" />
+              <div className="h-8 w-2 bg-accent-strong/60" />
+              <div className="h-8 w-1 bg-accent-strong/30" />
             </div>
+            <Link href={href(locale, "articles")} className="font-display text-sm font-bold uppercase tracking-[0.06em] text-accent-bright hover:text-paper">
+              {dict.home.allStories}
+            </Link>
           </header>
-          <ArticleCard article={featured} locale={locale} dict={dict} variant="featured" headingLevel="h2" />
+          <div className="grid gap-8 lg:grid-cols-[1.7fr_1fr]">
+            <ArticleCard article={featured} locale={locale} dict={dict} variant="featured" headingLevel="h2" />
+            <ul>
+              {latest.map((article) => (
+                <li key={article.id} className="border-b border-line first:pt-0 last:border-0">
+                  <ArticleCard article={article} locale={locale} dict={dict} variant="compact" headingLevel="h3" />
+                </li>
+              ))}
+            </ul>
+          </div>
         </Section>
       )}
 
@@ -220,25 +220,6 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         cta={{ href: href(locale, "history"), label: dict.home.fullHistory }}
       >
         <Timeline events={verifiedEvents} teams={teams} sources={timelineSources} locale={locale} dict={dict} compact />
-      </Section>
-
-      {/* ============================================================
-          LATEST STORIES
-          ============================================================ */}
-      <Section
-        variant="default"
-        kicker={dict.nav.stories}
-        title={dict.home.latest}
-        cta={{ href: href(locale, "articles"), label: dict.home.allStories }}
-        className="border-b border-line"
-      >
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {latest.map((article) => (
-            <li key={article.id}>
-              <ArticleCard article={article} locale={locale} dict={dict} />
-            </li>
-          ))}
-        </ul>
       </Section>
 
       {/* ============================================================

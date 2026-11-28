@@ -141,6 +141,7 @@ export const es = {
       "Historia, equipos, competiciones y cultura. Cada pieza publica sus fuentes al final.",
     readMore: "Leer",
     readingTime: "min de lectura",
+    readArticle: "Leer artículo",
     published: "Publicado",
     updated: "Actualizado",
     by: "Por",

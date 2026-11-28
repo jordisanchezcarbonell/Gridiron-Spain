@@ -16,6 +16,7 @@
     "content:check": "tsx scripts/check-content.ts",
     "indexnow": "tsx scripts/indexnow.ts",
     "test": "tsx --test tests/*.test.ts",
+    "verify": "npm run content:check && tsc --noEmit && npm test && npm run build",
     "tiktok:plan": "tsx automation/src/cli.ts --dry-run",
     "tiktok:generate": "tsx automation/src/cli.ts",
     "tiktok:render": "tsx automation/src/cli.ts"

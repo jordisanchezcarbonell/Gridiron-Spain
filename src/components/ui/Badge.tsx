@@ -8,7 +8,7 @@ type Props = {
 
 const tones = {
   neutral: "bg-surface-2 text-paper-2 border-line",
-  accent: "bg-accent/15 text-accent border-accent/25",
+  accent: "bg-accent/15 text-accent-bright border-accent/25",
   gold: "bg-gold/15 text-gold border-gold/25",
   turf: "bg-turf/15 text-turf border-turf/25",
   signal: "bg-signal/15 text-signal border-signal/25",
@@ -19,7 +19,7 @@ export function Badge({ children, tone = "neutral", className }: Props) {
   return (
     <span
       className={cx(
-        "inline-flex items-center border px-2 py-0.5 font-mono text-[0.625rem] font-medium uppercase tracking-[0.12em]",
+        "inline-flex items-center border px-2 py-0.5 font-mono text-xs font-medium uppercase tracking-[0.08em]",
         tones[tone],
         className,
       )}
