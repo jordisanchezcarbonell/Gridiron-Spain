@@ -6,61 +6,76 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { site } from "@/lib/site";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PrintButton } from "@/components/ui/PrintButton";
-import { roadProposal } from "@/data/road/proposal";
+import { getRepository } from "@/lib/repositories";
+import { sources } from "@/data/sources";
 
 const copy = {
   es: {
-    title: "Media kit",
-    lead: "Proyecto independiente de fútbol americano desde Barcelona.",
-    about: "Quiénes somos",
+    title: "Media kit y patrocinio",
+    lead: "Archivo y actualidad del fútbol americano en España, hecho desde Barcelona y con cada dato enlazado a su fuente.",
+    about: "Qué es Primer Down",
     aboutText:
-      "Primer Down documenta el fútbol americano en España: equipos, historia, competiciones y cultura. Es un proyecto editorial independiente creado en Barcelona, con fuentes verificables en cada pieza.",
+      "Un proyecto editorial independiente que documenta el fútbol americano en España (equipos, historia, competiciones y palmarés) y sigue cada semana la NFL y el college football. Está en español e inglés.",
+    numbers: "El proyecto en cifras",
+    numbersNote: "Cifras del propio archivo, calculadas al publicar esta página.",
+    numberLabels: { articles: "artículos", teams: "equipos con ficha", sources: "fuentes citadas", languages: "idiomas" },
     cover: "Qué cubrimos",
-    coverItems: ["Football español", "Football europeo", "NCAA", "Cultura del football", "Viajes"],
-    current: "Proyecto actual",
-    currentText:
-      "Barcelona → Annapolis. Dos aficionados europeos preparan un viaje para vivir Navy Football en octubre de 2026. Entradas, viaje y colaboración no están confirmados.",
-    deliverables: "Entregables",
-    deliverableItems: ["Vídeo vertical (60–90 s)", "Fotografía", "Artículos bilingües (ES/EN)", "Contenido para redes", "UGC reutilizable bajo condiciones acordadas"],
-    opportunities: "Oportunidades de colaboración",
-    opportunityItems: ["Alojamiento", "Viaje", "Game day", "Restauración", "Conectividad (eSIM)", "Equipamiento / ropa"],
+    coverItems: ["Football español", "Copa de España y LNFA", "Selección", "NFL", "College football", "Historia y palmarés"],
+    next: "Próxima cobertura",
+    nextText:
+      "Final de la Copa de España 2026: Badalona Dracs - Mallorca Voltors, el 19 de diciembre en Badalona. La previa ya está publicada y habrá crónica del partido.",
+    formats: "Formas de colaborar",
+    formatItems: [
+      "Patrocinio de una cobertura concreta (por ejemplo, la final de la Copa de España): mención «patrocinado por» en la previa, la crónica y sus tarjetas para redes.",
+      "Patrocinio de una sección fija: agenda semanal, rankings o el archivo de un club.",
+      "Guías con enlaces de afiliado, siempre identificados como tales.",
+      "Para clubes: web, ficha histórica y archivo del club, hechos por el desarrollador que hace Primer Down.",
+    ],
     metrics: "Audiencia",
-    metricsNote: "Primer Down acaba de lanzarse. Compartiremos métricas únicamente cuando existan datos reales y útiles.",
+    metricsNote: "Primer Down es un proyecto joven. No publicamos cifras de audiencia infladas: compartimos las reales, de la analítica del sitio, a quien las pida para valorar una colaboración.",
     principles: "Principios",
     principleItems: [
       "Contenido patrocinado siempre identificado.",
       "Ninguna marca aparece como partner sin acuerdo real.",
       "No inventamos métricas ni audiencia.",
-      "Credibilidad editorial por encima de ingresos.",
+      "El patrocinador no decide qué se publica ni cómo se cuenta.",
     ],
     contact: "Contacto",
+    mailSubject: "Primer Down — colaboración",
     print: "Imprimir / guardar PDF",
   },
   en: {
-    title: "Media kit",
-    lead: "Independent American football project from Barcelona.",
-    about: "About",
+    title: "Media kit and sponsorship",
+    lead: "An archive and news site about American football in Spain, made in Barcelona, with every fact linked to its source.",
+    about: "What Primer Down is",
     aboutText:
-      "Primer Down documents American football in Spain: teams, history, competitions and culture. It is an independent editorial project created in Barcelona, with verifiable sources in every piece.",
+      "An independent editorial project that documents American football in Spain (teams, history, competitions and honours) and follows the NFL and college football every week. It is published in Spanish and English.",
+    numbers: "The project in numbers",
+    numbersNote: "Figures from the archive itself, calculated when this page is published.",
+    numberLabels: { articles: "articles", teams: "team profiles", sources: "sources cited", languages: "languages" },
     cover: "What we cover",
-    coverItems: ["Spanish football", "European football", "NCAA", "Football culture", "Travel"],
-    current: "Current project",
-    currentText:
-      "Barcelona → Annapolis. Two European fans are planning a trip to experience Navy Football in October 2026. Tickets, travel and collaboration are not confirmed.",
-    deliverables: "Deliverables",
-    deliverableItems: ["Vertical video (60–90 s)", "Photography", "Bilingual editorial (ES/EN)", "Social content", "UGC reusable under agreed terms"],
-    opportunities: "Partnership opportunities",
-    opportunityItems: ["Accommodation", "Travel", "Game day", "Food", "Connectivity (eSIM)", "Apparel / equipment"],
+    coverItems: ["Spanish football", "Copa de España and LNFA", "National team", "NFL", "College football", "History and honours"],
+    next: "Next coverage",
+    nextText:
+      "2026 Copa de España final: Badalona Dracs v Mallorca Voltors, 19 December in Badalona. The preview is already published and a match report will follow.",
+    formats: "Ways to work together",
+    formatItems: [
+      "Sponsorship of a specific piece of coverage (for example, the Copa de España final): a \"sponsored by\" credit on the preview, the report and their social cards.",
+      "Sponsorship of a regular section: the weekly schedule, the rankings or a club's archive.",
+      "Guides with affiliate links, always labelled as such.",
+      "For clubs: website, historical profile and club archive, built by the developer who makes Primer Down.",
+    ],
     metrics: "Audience",
-    metricsNote: "Primer Down has just launched. We will share metrics only when real, useful data exists.",
+    metricsNote: "Primer Down is a young project. We do not publish inflated audience figures: we share the real ones, from the site's analytics, with anyone who asks in order to assess a collaboration.",
     principles: "Principles",
     principleItems: [
       "Sponsored content is always labelled.",
       "No brand appears as a partner without a real agreement.",
       "We never invent metrics or audience.",
-      "Editorial credibility over revenue.",
+      "A sponsor does not decide what is published or how it is told.",
     ],
     contact: "Contact",
+    mailSubject: "Primer Down — collaboration",
     print: "Print / save as PDF",
   },
 };
@@ -75,6 +90,14 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
   const locale = resolveLocale((await params).lang);
   const dict = getDictionary(locale);
   const c = copy[locale];
+  const repo = getRepository();
+  const [articles, teams] = await Promise.all([repo.getArticles(), repo.getTeams()]);
+  const numbers = [
+    { value: articles.length, label: c.numberLabels.articles },
+    { value: teams.length, label: c.numberLabels.teams },
+    { value: sources.length, label: c.numberLabels.sources },
+    { value: 2, label: c.numberLabels.languages },
+  ];
 
   return (
     <div className="container-content py-12 print:py-0">
@@ -84,12 +107,12 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
       <header className="relative flex flex-wrap items-end justify-between gap-6 border-b border-line pb-8">
         <div>
           <div className="mb-4 inline-flex items-center">
-            <span className="flex h-7 items-center bg-accent px-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.2em] text-white">
+            <span className="flex h-7 items-center bg-accent-strong px-3 font-mono text-xs font-semibold uppercase tracking-[0.1em] text-white">
               {site.name}
             </span>
             <div className="h-7 w-10 bg-gradient-to-r from-accent/60 to-transparent" />
           </div>
-          <h1 className="display display-lg">{c.title}</h1>
+          <h1 className="display display-md">{c.title}</h1>
           <p className="mt-3 text-lg leading-relaxed text-paper-2">{c.lead}</p>
         </div>
         <PrintButton label={c.print} />
@@ -99,18 +122,31 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
         <Block title={c.about}>
           <p className="text-paper-2">{c.aboutText}</p>
         </Block>
+        <Block title={c.numbers}>
+          <dl className="grid grid-cols-2 gap-4">
+            {numbers.map((n) => (
+              <div key={n.label}>
+                <dd className="font-display text-4xl font-extrabold leading-none tabular-nums text-paper">{n.value}</dd>
+                <dt className="mt-1 text-sm text-muted">{n.label}</dt>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-4 text-xs leading-relaxed text-muted">{c.numbersNote}</p>
+        </Block>
         <Block title={c.cover}>
           <Tags items={c.coverItems} />
         </Block>
-        <Block title={c.current}>
-          <p className="text-paper-2">{c.currentText}</p>
+        <Block title={c.next}>
+          <p className="text-paper-2">{c.nextText}</p>
+          <a
+            href={href(locale, "articles", "final-copa-espana-2026-badalona-dracs-mallorca-voltors-previa")}
+            className="mt-3 inline-block text-gold underline underline-offset-4"
+          >
+            {locale === "es" ? "Leer la previa" : "Read the preview"}
+          </a>
         </Block>
-        <Block title={c.deliverables}>
-          <List items={roadProposal.deliverables.map((item) => item.title[locale] ?? "")} />
-          <p className="mt-3 text-xs leading-relaxed text-muted">{roadProposal.terms[locale]}</p>
-        </Block>
-        <Block title={c.opportunities}>
-          <Tags items={c.opportunityItems} />
+        <Block title={c.formats}>
+          <List items={c.formatItems} />
         </Block>
         <Block title={c.principles}>
           <List items={c.principleItems} />
@@ -121,7 +157,7 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
         <Block title={c.contact}>
           <p className="font-display text-2xl font-extrabold uppercase text-paper">{site.author.name}</p>
           <p className="text-muted">{site.author.city}</p>
-          <a href={`mailto:${roadProposal.contact.email}?subject=${encodeURIComponent("Primer Down — Navy Football collaboration")}`} className="mt-2 block text-gold underline underline-offset-4">{roadProposal.contact.email}</a>
+          <a href={`mailto:${site.contactEmail}?subject=${encodeURIComponent(c.mailSubject)}`} className="mt-2 block text-gold underline underline-offset-4">{site.contactEmail}</a>
           <a href={site.author.url} className="text-gold" rel="noopener noreferrer">
             jordisanchezweb.es
           </a>
@@ -134,7 +170,7 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="border border-line bg-surface p-6 print:border-0 print:p-0 print:shadow-none">
-      <span className="mb-3 inline-flex h-6 items-center bg-surface-2 px-2.5 font-mono text-[0.5625rem] font-semibold uppercase tracking-[0.15em] text-paper">
+      <span className="mb-3 inline-flex h-6 items-center bg-surface-2 px-2.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-paper">
         {title}
       </span>
       {children}
