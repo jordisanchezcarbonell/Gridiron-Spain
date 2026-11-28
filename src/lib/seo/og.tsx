@@ -1,9 +1,19 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 import { site } from "@/lib/site";
 
 export const OG_SIZE = { width: 1200, height: 630 };
+/** Portrait 4:5, the size Instagram shows largest in the feed. */
+export const INSTAGRAM_SIZE = { width: 1080, height: 1350 };
 
-const DEFAULT_ACCENT = "#d6a84b";
+// Site tokens (src/app/globals.css). Satori cannot read CSS variables.
+const INK = "#0a0e14";
+const INK_2 = "#0f1419";
+const PAPER = "#f5f3ef";
+const MUTED = "#8c94a1";
+const LINE = "#252d38";
+const DEFAULT_ACCENT = "#e63946";
 
 let fontCache: Promise<ArrayBuffer | null> | null = null;
 
@@ -13,19 +23,19 @@ let fontCache: Promise<ArrayBuffer | null> | null = null;
  */
 export async function fetchImageAsBase64(url: string, timeoutMs = 5000): Promise<string | null> {
   try {
-    const absoluteUrl = url.startsWith("/")
-      ? `${process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"}${url}`
-      : url;
-
-    const buffer = await fetch(absoluteUrl, {
-      signal: AbortSignal.timeout(timeoutMs),
-      cache: "force-cache",
-    }).then((r) => r.arrayBuffer());
-
-    const base64 = Buffer.from(buffer).toString("base64");
     const ext = url.split(".").pop()?.toLowerCase();
     const mimeType = ext === "png" ? "image/png" : ext === "webp" ? "image/webp" : "image/jpeg";
-    return `data:${mimeType};base64,${base64}`;
+    let buffer: Buffer;
+    if (url.startsWith("/")) {
+      // Site images live in public/: read them from disk, so the card does
+      // not depend on a server answering during the build.
+      buffer = await readFile(path.join(process.cwd(), "public", url));
+    } else {
+      const response = await fetch(url, { signal: AbortSignal.timeout(timeoutMs), cache: "force-cache" });
+      if (!response.ok) return null;
+      buffer = Buffer.from(await response.arrayBuffer());
+    }
+    return `data:${mimeType};base64,${buffer.toString("base64")}`;
   } catch {
     return null;
   }
@@ -68,6 +78,12 @@ type Props = {
   backgroundImageData?: string;
   /** Logo image (base64 data URI). Replaces monogram when provided. */
   logoData?: string;
+  /** A verified result. When present it is the visual, in place of a photo. */
+  score?: { teamA: string; scoreA: string | number; teamB: string; scoreB: string | number };
+  /** Keep the title as written instead of upper-casing it. */
+  sentenceCase?: boolean;
+  /** Output size. Defaults to the 1200×630 link-preview size. */
+  size?: { width: number; height: number };
 };
 
 /** Cut at a word boundary and add an ellipsis. */
@@ -87,23 +103,25 @@ function hexToRgba(hex: string, alpha: number): string {
 }
 
 /** Shared editorial layout for team, region and article OG images. */
-export function ogImage({ kicker, title, subtitle, monogram, badges = [], font, accentColor, backgroundImageData, logoData }: Props) {
+export function ogImage({ kicker, title, subtitle, monogram, badges = [], font, accentColor, backgroundImageData, logoData, score, sentenceCase, size = OG_SIZE }: Props) {
   const family = font ? "Barlow Condensed" : "sans-serif";
-  const titleSize = title.length > 60 ? 56 : title.length > 36 ? 72 : 92;
+  if (score) return scoreImage({ kicker, title, font, family, score, size });
+  const portrait = size.height > size.width;
+  const titleSize = (title.length > 60 ? 56 : title.length > 36 ? 72 : 92) * (portrait ? 1.5 : 1);
   const accent = accentColor || DEFAULT_ACCENT;
 
   // Build background styles
   const hasBackgroundImage = !!backgroundImageData;
   const backgroundStyle = hasBackgroundImage
     ? {
-        backgroundImage: `linear-gradient(180deg, rgba(11,13,16,0.85) 0%, rgba(11,13,16,0.95) 100%), url(${backgroundImageData})`,
+        backgroundImage: `linear-gradient(180deg, rgba(10,14,20,0.55) 0%, rgba(10,14,20,0.94) 70%), url(${backgroundImageData})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }
     : {
         background: accentColor
-          ? `linear-gradient(135deg, ${hexToRgba(accent, 0.15)} 0%, #0b0d10 50%, #14171c 100%)`
-          : "linear-gradient(135deg, #0b0d10 0%, #14171c 100%)",
+          ? `linear-gradient(135deg, ${hexToRgba(accent, 0.15)} 0%, ${INK} 50%, ${INK_2} 100%)`
+          : `linear-gradient(135deg, ${INK} 0%, ${INK_2} 100%)`,
       };
 
   return new ImageResponse(
@@ -116,7 +134,7 @@ export function ogImage({ kicker, title, subtitle, monogram, badges = [], font, 
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 64,
-          color: "#f4f1ea",
+          color: PAPER,
           fontFamily: family,
           position: "relative",
           ...backgroundStyle,
@@ -138,7 +156,7 @@ export function ogImage({ kicker, title, subtitle, monogram, badges = [], font, 
                 width: 48,
                 height: 48,
                 background: accent,
-                color: "#0b0d10",
+                color: "#ffffff",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -189,8 +207,8 @@ export function ogImage({ kicker, title, subtitle, monogram, badges = [], font, 
             </div>
           )}
           <div style={{ display: "flex", flexDirection: "column", gap: 18, flex: 1 }}>
-            <div style={{ fontSize: titleSize, fontWeight: 800, lineHeight: 0.95, textTransform: "uppercase", letterSpacing: -1 }}>{title}</div>
-            {subtitle && <div style={{ fontSize: 30, color: "#a7adb5", fontFamily: "sans-serif" }}>{subtitle}</div>}
+            <div style={{ fontSize: titleSize, fontWeight: 800, lineHeight: sentenceCase ? 1.02 : 0.95, textTransform: sentenceCase ? "none" : "uppercase", letterSpacing: -1 }}>{title}</div>
+            {subtitle && <div style={{ fontSize: portrait ? 42 : 30, color: hasBackgroundImage ? "#d8d4cc" : MUTED, fontFamily: "sans-serif" }}>{subtitle}</div>}
             {badges.length > 0 && (
               <div style={{ display: "flex", gap: 10 }}>
                 {badges.map((b) => (
@@ -218,7 +236,94 @@ export function ogImage({ kicker, title, subtitle, monogram, badges = [], font, 
       </div>
     ),
     {
-      ...OG_SIZE,
+      ...size,
+      fonts: font ? [{ name: "Barlow Condensed", data: font, weight: 800, style: "normal" }] : undefined,
+    },
+  );
+}
+
+/** Result card: brand, the two teams with their scores, and the headline. */
+function scoreImage({
+  kicker,
+  title,
+  font,
+  family,
+  score,
+  size,
+}: {
+  kicker: string;
+  title: string;
+  font: ArrayBuffer | null;
+  family: string;
+  score: NonNullable<Props["score"]>;
+  size: { width: number; height: number };
+}) {
+  const portrait = size.height > size.width;
+  const a = Number(score.scoreA);
+  const b = Number(score.scoreB);
+  const rows = [
+    { name: score.teamA, value: score.scoreA, lost: a < b },
+    { name: score.teamB, value: score.scoreB, lost: b < a },
+  ];
+  const longest = Math.max(score.teamA.length, score.teamB.length);
+  const nameSize = (portrait ? 70 : 64) * (longest > 22 ? 0.62 : longest > 16 ? 0.8 : 1);
+  const numberSize = portrait ? 190 : 132;
+  const headline = truncate(title, portrait ? 150 : 110);
+  const headlineSize = portrait ? 56 : headline.length > 80 ? 36 : 42;
+
+  return new ImageResponse(
+    (
+      <div
+        style={{
+          width: "100%",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          padding: portrait ? 72 : 56,
+          color: PAPER,
+          fontFamily: family,
+          background: `linear-gradient(160deg, ${INK} 0%, ${INK_2} 100%)`,
+          borderTop: `10px solid ${DEFAULT_ACCENT}`,
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+          <div style={{ display: "flex", fontSize: portrait ? 40 : 30, fontWeight: 800, letterSpacing: 2, textTransform: "uppercase" }}>
+            <span>{site.brand.primary}</span>
+            <span style={{ color: DEFAULT_ACCENT, marginLeft: 10 }}>{site.brand.accent}</span>
+          </div>
+          <div style={{ display: "flex", fontSize: portrait ? 26 : 22, letterSpacing: 4, textTransform: "uppercase", color: MUTED, fontFamily: "monospace" }}>{kicker}</div>
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          {rows.map((row, i) => (
+            <div
+              key={row.name}
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                color: row.lost ? MUTED : PAPER,
+                borderTop: i === 0 ? "none" : `2px solid ${LINE}`,
+                padding: portrait ? "18px 0" : "4px 0",
+              }}
+            >
+              <div style={{ display: "flex", fontSize: nameSize, fontWeight: 800, textTransform: "uppercase", lineHeight: 1 }}>{row.name}</div>
+              <div style={{ display: "flex", fontSize: numberSize, fontWeight: 800, lineHeight: 1 }}>{String(row.value)}</div>
+            </div>
+          ))}
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: portrait ? 28 : 14 }}>
+          <div style={{ display: "flex", fontSize: headlineSize, fontWeight: 800, lineHeight: 1.05 }}>{headline}</div>
+          <div style={{ display: "flex", fontSize: portrait ? 26 : 20, letterSpacing: 3, textTransform: "uppercase", color: MUTED, fontFamily: "monospace" }}>
+            {site.url.replace(/^https?:\/\//, "")}
+          </div>
+        </div>
+      </div>
+    ),
+    {
+      ...size,
       fonts: font ? [{ name: "Barlow Condensed", data: font, weight: 800, style: "normal" }] : undefined,
     },
   );

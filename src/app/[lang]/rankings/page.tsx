@@ -26,7 +26,7 @@ const PLAYER_GROUPS: Record<(typeof SCOPES)[number], PlayerGroup[]> = {
 export async function generateMetadata({ params }: PageProps<"/[lang]/rankings">): Promise<Metadata> {
   const locale = resolveLocale((await params).lang);
   const dict = getDictionary(locale);
-  return buildMetadata({ locale, title: dict.rankings.title, description: dict.rankings.intro, routeKey: "rankings" });
+  return buildMetadata({ locale, title: dict.rankings.title, description: dict.rankings.intro, routeKey: "rankings", image: `${href(locale, "rankings")}/opengraph-image` });
 }
 
 export default async function RankingsPage({ params }: PageProps<"/[lang]/rankings">) {

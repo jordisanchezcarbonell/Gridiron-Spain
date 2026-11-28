@@ -21,8 +21,9 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const article = await getRepository().getArticleBySlug(slug);
   if (!article) return ogImage({ kicker: dict.nav.stories, title: "Primer Down", font });
 
-  // Fetch hero image if available
-  const backgroundImageData = article.heroImage?.url ? await fetchImageAsBase64(article.heroImage.url) : null;
+  const score = article.content.find((block) => block.type === "score");
+  // A result is the visual when the article has one; otherwise its own photo.
+  const backgroundImageData = !score && article.heroImage?.url ? await fetchImageAsBase64(article.heroImage.url) : null;
 
   return ogImage({
     kicker: dict.categories[article.category],
@@ -30,8 +31,8 @@ export default async function Image({ params }: { params: Promise<{ lang: string
     subtitle: article.subtitle ? truncate(t(article.subtitle, locale), 130) : undefined,
     badges: [],
     font,
+    score,
+    sentenceCase: true,
     backgroundImageData: backgroundImageData ?? undefined,
   });
 }
-
-export const dynamic = "force-static";

@@ -43,7 +43,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/articulos/
     type: "article",
     publishedTime: article.publishedAt,
     modifiedTime: article.updatedAt,
-    image: article.heroImage ?? `${href(locale, "articles", slug)}/opengraph-image`,
+    // Always the generated card: it carries the headline, and the result when there is one.
+    image: `${href(locale, "articles", slug)}/opengraph-image`,
   });
 }
 
