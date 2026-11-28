@@ -81,6 +81,8 @@ Primer Down es un proyecto editorial de una sola persona y las routines descrita
 - Antes de cualquier push tienen que pasar los tres: `npm run content:check`,
   `npx tsc --noEmit` y `npm run build`. Si alguno falla y no se puede arreglar, se revierte y
   no se publica nada.
+  `npm run verify` encadena esos tres más los tests y se detiene en el primer fallo: es la
+  forma de comprobarlo antes de un push (añadido el 28-11-2026, tras subir un commit con un test roto).
 - Nunca `--force`, nunca reescribir historia, y nada de ramas ni PRs para el flujo editorial.
   Si el push se rechaza: `git pull --rebase origin main` y un único reintento.
 - Para cambios de **código** fuera de `src/data/**`: explicar diagnóstico, plan, riesgos y

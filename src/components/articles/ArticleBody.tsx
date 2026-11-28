@@ -51,6 +51,9 @@ export function ArticleBody({
   locale: Locale;
   dict: Dictionary;
 }) {
+  // The article header already shows the first result (see ArticleHero).
+  const leadScore = blocks.findIndex((block) => block.type === "score");
+
   return (
     <div className="prose-editorial">
       {blocks.map((block, i) => {
@@ -121,6 +124,7 @@ export function ArticleBody({
               </figure>
             );
           case "score":
+            if (i === leadScore) return null;
             return <ScoreCard key={i} {...block} status={t(block.status, locale)} />;
           case "timeline":
             return (
