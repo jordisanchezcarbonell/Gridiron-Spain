@@ -8,8 +8,8 @@ export const dondeVerNflEspana2026: Article = {
     en: "Where to watch the NFL in Spain in 2026: free on Mediaset and every game on DAZN",
   },
   subtitle: {
-    es: "Qué canal da cada partido, a qué hora se juegan en horario peninsular y qué pasa con el football universitario. Actualizado a 2 de octubre de 2026.",
-    en: "Which channel shows each game, what time they kick off in Spain and what about college football. Updated 2 October 2026.",
+    es: "Qué canal da cada partido, a qué hora se juegan en horario peninsular y qué pasa con el football universitario. Actualizado a 28 de noviembre de 2026.",
+    en: "Which channel shows each game, what time they kick off in Spain and what about college football. Updated 28 November 2026.",
   },
   excerpt: {
     es: "Mediaset emite más de 50 partidos en abierto entre Cuatro, Be Mad y Mediaset Infinity, y NFL Game Pass en DAZN tiene todos. Horarios típicos en España y qué opciones hay para la NCAA.",
@@ -44,10 +44,10 @@ export const dondeVerNflEspana2026: Article = {
   relatedCompetitionIds: ["nfl", "ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-02",
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-10-02",
+  lastVerifiedAt: "2026-11-28",
   readingTimeMinutes: 4,
   sourceIds: [
     "madrid26-mediaset-season-launch",
@@ -56,7 +56,7 @@ export const dondeVerNflEspana2026: Article = {
     "madrid26-sportcal-dazn-spain",
     "eldesmarque-mediaset-nfl-week4-2026",
     "nfl-schedule-2026-week-4",
-    "2playbook-dazn-college-2025",
+    "2playbook-dazn-college-2025", "mundoplus-dazn-ncaa-2026", "mundoplus-disney-ncaa-2026",
   ],
   content: [
     {
@@ -105,8 +105,8 @@ export const dondeVerNflEspana2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: "No hemos encontrado ningún operador con derechos de la NCAA en España para 2026. En 2025, el acuerdo de DAZN con ESPN para emitir college football en Europa dejó fuera a España. [[src:2playbook-dazn-college-2025]] En nuestro ranking seguimos el AP Top 25 cada semana.",
-        en: "We found no rights holder for college football in Spain for 2026. In 2025, DAZN's deal with ESPN to show college football in Europe left Spain out. [[src:2playbook-dazn-college-2025]] Our rankings page follows the AP Top 25 every week.",
+        es: "Desde agosto de 2026 hay dos opciones de pago: el canal NCAA College Sports de DAZN, con todos los partidos de la Big Ten, y Disney+, que emite partidos a través de ESPN. [[src:mundoplus-dazn-ncaa-2026]] [[src:mundoplus-disney-ncaa-2026]] En 2025 no había ninguna: el acuerdo de DAZN con ESPN para Europa dejó fuera a España. [[src:2playbook-dazn-college-2025]] Qué da cada servicio y los horarios del Playoff están en [[link:articles/como-ver-college-football-en-espana|cómo ver el college football en España]].",
+        en: "Since August 2026 there are two paid options: DAZN's NCAA College Sports channel, with every Big Ten game, and Disney+, which shows games through ESPN. [[src:mundoplus-dazn-ncaa-2026]] [[src:mundoplus-disney-ncaa-2026]] In 2025 there were none: DAZN's deal with ESPN for Europe left Spain out. [[src:2playbook-dazn-college-2025]] What each service shows and the Playoff schedule are in [[link:articles/como-ver-college-football-en-espana|how to watch college football in Spain]].",
       },
     },
   ],

@@ -61,6 +61,8 @@ Some articles are guides to a future event and say so in a "what is still to be 
 |---|---|---|
 | `src/data/articles/super-bowl-lxi-guia.ts` | Official kick-off time (NFL or Mediaset): when published, put the Spanish time in the title, subtitle, summary callout and SEO description. Mediaset channel and commentators. Anthem singer. After 31 Jan 2027: the two teams. | 14 Feb 2027 |
 | `src/data/articles/playoffs-nfl-2027.ts` | After Week 18 (10 Jan 2027): Wild Card matchups and kick-off times in Spanish time, then each later round, and which games Mediaset shows. Any NFL change to the playoff format. | 14 Feb 2027 |
+| `src/data/articles/nfl-madrid-2027.ts` | Any official NFL, Real Madrid or Comunidad de Madrid announcement: designated team, opponent, date, stadium, ticket windows and prices. In the 2026 cycle these came on 2 Feb, 12 May, 5 Jun and 9 Jul. | the game itself (autumn 2027) |
+| `src/data/articles/college-football-espana-donde-ver.ts` | Who shows the College Football Playoff in Spain, official DAZN and Disney+ prices, Spanish commentary. After Selection Day (6 Dec 2026): the matchups for each slot. | 26 Jan 2027 |
 | `src/data/articles/copa-espana-2026-previa.ts` | Kick-off time (FEFA says 17:00, the Dracs said 19:00), tickets, broadcast and squads. After the game: link to the match report. | 19 Dec 2026 |
 
 When an event has passed, add a short note at the top linking to the result and stop checking. Add new living guides to this table when they are published.

@@ -47,6 +47,8 @@ import { thanksgiving2026 } from "./thanksgiving-2026";
 import { copaEspana2026Previa } from "./copa-espana-2026-previa";
 import { superBowlLxiGuia } from "./super-bowl-lxi-guia";
 import { playoffsNfl2027 } from "./playoffs-nfl-2027";
+import { nflMadrid2027 } from "./nfl-madrid-2027";
+import { collegeFootballEspanaDondeVer } from "./college-football-espana-donde-ver";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -101,4 +103,6 @@ export const articles: Article[] = [
   copaEspana2026Previa,
   playoffsNfl2027,
   superBowlLxiGuia,
+  nflMadrid2027,
+  collegeFootballEspanaDondeVer,
 ];
