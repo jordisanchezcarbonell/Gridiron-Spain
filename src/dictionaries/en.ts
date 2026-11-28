@@ -438,6 +438,13 @@ export const en: Dictionary = {
   about: {
     title: "About the project",
   },
+  support: {
+    title: "Found this useful? Support Primer Down",
+    text: "Primer Down is an independent project with no paywalls. If you find it useful, you can buy us a coffee.",
+    cta: "Buy us a coffee",
+    note: "A voluntary contribution through Buy Me a Coffee. It does not change what we publish.",
+    footer: "Support the project",
+  },
   footer: {
     disclaimer:
       "Primer Down is an independent project. It is not affiliated with the NFL, the NCAA, the Spanish American Football Federation (FEFA), the European League of Football or any of the teams featured on this site unless explicitly stated. Club names and crests belong to their respective owners.",

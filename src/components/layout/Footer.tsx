@@ -82,6 +82,13 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 ))}
               </li>
             )}
+            {site.supportUrl && (
+              <li className="pt-1">
+                <a href={site.supportUrl} target="_blank" rel="noopener noreferrer" className="text-accent-bright underline underline-offset-4 transition-colors hover:text-paper">
+                  {dict.support.footer}
+                </a>
+              </li>
+            )}
             <li className="flex items-center gap-3 pt-3">
               <a href={`/${locale}/feed.xml`} className="flex items-center gap-1.5 font-mono text-[0.625rem] uppercase tracking-[0.12em] text-muted transition-colors hover:text-accent">
                 <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">

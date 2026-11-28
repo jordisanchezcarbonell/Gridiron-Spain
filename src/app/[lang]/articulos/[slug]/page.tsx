@@ -16,6 +16,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ArticleHero } from "@/components/articles/ArticleHero";
 import { ArticleBody } from "@/components/articles/ArticleBody";
+import { SupportCallout } from "@/components/ui/SupportCallout";
 import { ArticleCard } from "@/components/articles/ArticleCard";
 import { SourceList } from "@/components/articles/SourceList";
 import { ShareButtons } from "@/components/articles/ShareButtons";
@@ -102,6 +103,7 @@ export default async function ArticlePage({ params }: PageProps<"/[lang]/articul
         )}
         <ArticleToc items={tocItems} title={dict.articles.onThisPage} />
         <ArticleBody blocks={article.content} sources={sources} locale={locale} dict={dict} />
+        <SupportCallout dict={dict} />
 
         {relatedTeams.length > 0 && (
           <section className="mt-14 pt-8" aria-labelledby="related-teams">

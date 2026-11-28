@@ -436,6 +436,13 @@ export const es = {
   about: {
     title: "Sobre el proyecto",
   },
+  support: {
+    title: "¿Te ha servido? Apoya Primer Down",
+    text: "Primer Down es un proyecto independiente, sin muros de pago. Si te resulta útil, puedes invitarnos a un café.",
+    cta: "Invítanos a un café",
+    note: "Aportación voluntaria a través de Buy Me a Coffee. No cambia lo que publicamos.",
+    footer: "Apoya el proyecto",
+  },
   footer: {
     disclaimer:
       "Primer Down es un proyecto independiente. No está afiliado a la NFL, la NCAA, la Federación Española de Fútbol Americano (FEFA), la European League of Football ni a los equipos que aparecen en esta web, salvo que se indique expresamente. Los nombres y escudos de los clubes pertenecen a sus titulares.",

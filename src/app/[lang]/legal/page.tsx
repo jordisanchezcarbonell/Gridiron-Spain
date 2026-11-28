@@ -36,6 +36,7 @@ const copy = {
           "En «Cerca de ti», tu ubicación se usa solo en tu navegador para ordenar los equipos por distancia; no se envía ni se guarda.",
           "Las publicaciones de Instagram se muestran primero como una tarjeta propia. El contenido de Instagram (Meta), que puede usar cookies, solo se carga si lo pides.",
           "Si nos escribes por correo, usamos tu dirección únicamente para responderte.",
+          "Las aportaciones voluntarias se hacen en Buy Me a Coffee, que gestiona el pago con Stripe. Primer Down no ve ni guarda los datos de tu tarjeta.",
         ],
       },
       {
@@ -80,6 +81,7 @@ const copy = {
           "On \"Near you\", your location is used only in your browser to sort teams by distance; it is not sent or stored.",
           "Instagram posts are shown first as our own card. Instagram (Meta) content, which may use cookies, only loads if you ask for it.",
           "If you email us, we use your address only to reply.",
+          "Voluntary contributions are made on Buy Me a Coffee, which processes the payment through Stripe. Primer Down never sees or stores your card details.",
         ],
       },
       {
