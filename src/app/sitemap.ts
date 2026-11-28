@@ -80,6 +80,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       entry("teams", [regionSlug(c)], all, reviewed, 0.8, "monthly"),
     ),
     ...entry("mediaKit", [], all, reviewed, 0.4, "yearly"),
+    ...entry("legal", [], all, reviewed, 0.3, "yearly"),
     ...teams.flatMap((team) =>
       entry("teams", [team.slug], all, team.lastVerifiedAt ?? reviewed, 0.8, "monthly"),
     ),

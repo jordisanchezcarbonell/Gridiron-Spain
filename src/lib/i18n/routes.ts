@@ -33,6 +33,7 @@ export const routes = {
   guide: { internal: "guia", public: { es: "guia", en: "guide" } },
   about: { internal: "about", public: { es: "sobre-el-proyecto", en: "about" } },
   mediaKit: { internal: "media-kit", public: { es: "media-kit", en: "media-kit" } },
+  legal: { internal: "legal", public: { es: "aviso-legal", en: "legal" } },
 } as const;
 
 export type RouteKey = keyof typeof routes;

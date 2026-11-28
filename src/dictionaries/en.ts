@@ -16,6 +16,7 @@ export const en: Dictionary = {
     road: "Road to Annapolis",
     about: "About",
     mediaKit: "Media kit",
+    legal: "Legal notice and privacy",
     nearYou: "Near you",
     guide: "Guide",
     rankings: "Rankings",

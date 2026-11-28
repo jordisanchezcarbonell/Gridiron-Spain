@@ -25,6 +25,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     { href: href(locale, "roadToAnnapolis"), label: dict.nav.road },
     { href: href(locale, "about"), label: dict.nav.about },
     { href: href(locale, "mediaKit"), label: dict.nav.mediaKit },
+    { href: href(locale, "legal"), label: dict.nav.legal },
   ];
   // Only the accounts that actually exist are rendered: empty strings in the
   // site config mean "not published yet", not "render an empty link".

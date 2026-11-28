@@ -14,6 +14,7 @@ export const es = {
     road: "Road to Annapolis",
     about: "Sobre el proyecto",
     mediaKit: "Media kit",
+    legal: "Aviso legal y privacidad",
     nearYou: "Cerca de ti",
     guide: "Guía",
     rankings: "Rankings",
