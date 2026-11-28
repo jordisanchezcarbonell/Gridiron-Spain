@@ -1,0 +1,160 @@
+import type { Article } from "@/types";
+
+const IMD = "[[src:imd-sevilla-san-antonio-drago]]";
+const LINCES = "[[src:linces-nfl-culture-2026]]";
+const COPA = "[[src:fafa-and-copa-final-2026]]";
+const AI = "[[src:andaluciainformacion-blue-devils-2026]]";
+const EAGLES = "[[src:sevilla-eagles-web-2026]]";
+const FLAG = "[[src:fafa-and-copa-flag-2026]]";
+const DONDE = "[[src:fefa-donde-jugar-2026]]";
+
+/**
+ * Guide to American football in Seville and Andalusia, from city and
+ * federation pages read on 28-11-2026.
+ *
+ * The Copa de Andalucía final (Jerez Jaguars v Mairena Blue Devils) is played
+ * on 29-11-2026: update the "copa" section with the result from the
+ * Andalusian federation. No 2026-27 league was found for Sevilla Linces and
+ * FEFA's LNFA 2 has no southern group this season; the guide says so rather
+ * than guess why.
+ */
+export const futbolAmericanoSevilla: Article = {
+  id: "futbol-americano-sevilla",
+  slug: "futbol-americano-sevilla",
+  title: {
+    es: "Fútbol americano en Sevilla: Linces, Blue Devils, flag y dónde jugar",
+    en: "American football in Seville: Linces, Blue Devils, flag and where to play",
+  },
+  subtitle: {
+    es: "Sevilla tiene el club más antiguo de Andalucía, un campo municipal de fútbol americano en Torreblanca y un finalista de la Copa de Andalucía en el Aljarafe. Dónde entrenan, cómo apuntarse y qué se juega.",
+    en: "Seville has Andalusia's oldest club, a municipal American football field in Torreblanca and a Copa de Andalucía finalist in the Aljarafe. Where they train, how to join and what is being played.",
+  },
+  excerpt: {
+    es: "Guía del fútbol americano en Sevilla y Andalucía: Sevilla Linces y su campo de Torreblanca, Mairena Blue Devils, los clubes de flag, la Copa de Andalucía y las competiciones de 2026-27.",
+    en: "A guide to American football in Seville and Andalusia: Sevilla Linces and their Torreblanca field, Mairena Blue Devils, the flag clubs, the Copa de Andalucía and the 2026-27 competitions.",
+  },
+  seo: {
+    title: {
+      es: "Fútbol americano en Sevilla: equipos, campos y cómo jugar",
+      en: "American football in Seville: teams, grounds and how to play",
+    },
+    description: {
+      es: "Equipos de fútbol americano y flag football en Sevilla: Sevilla Linces, Mairena Blue Devils, Sevilla Eagles e Híspalis. Campos, entrenamientos, Copa de Andalucía y clubes del resto de Andalucía.",
+      en: "American football and flag football teams in Seville: Sevilla Linces, Mairena Blue Devils, Sevilla Eagles and Híspalis. Grounds, training, the Copa de Andalucía and clubs across Andalusia.",
+    },
+  },
+  authorId: "jordi-sanchez",
+  category: "equipos",
+  tags: ["Sevilla", "Andalucía", "Sevilla Linces", "Mairena Blue Devils", "Jerez Jaguars", "Flag football", "Guía", "2026-27"],
+  relatedTeamIds: ["sevilla-linces", "mairena-blue-devils", "jerez-jaguars", "granada-lions"],
+  relatedCompetitionIds: ["lnfa-2"],
+  availableLocales: ["es", "en"],
+  publishedAt: "2026-11-28",
+  updatedAt: "2026-11-28",
+  status: "published",
+  verificationStatus: "verified",
+  lastVerifiedAt: "2026-11-28",
+  readingTimeMinutes: 5,
+  sourceIds: [
+    "imd-sevilla-san-antonio-drago", "sevilla-ayto-cesped-linces-2025", "linces-nfl-culture-2026",
+    "fafa-and-copa-final-2026", "fafa-and-copa-2025-sede", "fafa-and-copa-flag-2026",
+    "sevilla-eagles-web-2026", "andaluciainformacion-blue-devils-2026", "fefa-lnfa2-page-2026-27",
+    "fefa-donde-jugar-2026", "mefd-deporte-federado-2025",
+  ],
+  content: [
+    {
+      type: "callout",
+      title: { es: "Lo esencial", en: "The essentials" },
+      text: {
+        es: `En la provincia hay dos clubes de tackle, Sevilla Linces en Torreblanca y Mairena Blue Devils en el Aljarafe, y clubes de flag como Sevilla Eagles. ${IMD} ${COPA} ${FLAG} Los Blue Devils juegan la final de la Copa de Andalucía este domingo 29 de noviembre a las 11:00 en Jerez. ${COPA}`,
+        en: `The province has two tackle clubs, Sevilla Linces in Torreblanca and Mairena Blue Devils in the Aljarafe, and flag clubs such as Sevilla Eagles. ${IMD} ${COPA} ${FLAG} The Blue Devils play the Copa de Andalucía final this Sunday 29 November at 11:00 in Jerez. ${COPA}`,
+      },
+    },
+
+    { type: "heading", level: 2, id: "linces", text: { es: "Sevilla Linces: el decano, en Torreblanca", en: "Sevilla Linces: the oldest club, in Torreblanca" } },
+    {
+      type: "paragraph",
+      text: {
+        es: `Fundado en 1992, Sevilla Linces se presenta como el club decano del fútbol americano andaluz. ${LINCES} Tiene algo poco común en España: un campo municipal de fútbol americano. Es el Centro Deportivo San Antonio Drago, en la calle Drago, 2, en el barrio de Torreblanca, que el propio club gestiona por concesión del Ayuntamiento. ${IMD}`,
+        en: `Founded in 1992, Sevilla Linces describe themselves as the oldest American football club in Andalusia. ${LINCES} They have something rare in Spain: a municipal American football field. It is the Centro Deportivo San Antonio Drago, at Calle Drago 2 in the Torreblanca neighbourhood, which the club itself runs under a concession from the city council. ${IMD}`,
+      },
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: `En 2025 el Ayuntamiento invirtió cerca de 300.000 euros en la instalación, de los que 242.610 fueron para un césped artificial nuevo. [[src:sevilla-ayto-cesped-linces-2025]] El club mantiene además un programa de 30 becas deportivas gratuitas para jóvenes del barrio. ${LINCES} Su historia y su palmarés están en la ficha de [[link:teams/sevilla-linces|Sevilla Linces]].`,
+        en: `In 2025 the council invested close to 300,000 euros in the facility, 242,610 of it on new artificial turf. [[src:sevilla-ayto-cesped-linces-2025]] The club also runs a programme of 30 free sports scholarships for young people from the neighbourhood. ${LINCES} Their history and honours are on the [[link:teams/sevilla-linces|Sevilla Linces]] page.`,
+      },
+    },
+
+    { type: "heading", level: 2, id: "blue-devils", text: { es: "Mairena Blue Devils, en el Aljarafe", en: "Mairena Blue Devils, in the Aljarafe" } },
+    {
+      type: "paragraph",
+      text: {
+        es: `Nacieron en 2014 y estrenan presidente, Alfonso Chico, uno de sus fundadores. Entrenan los martes y los jueves y admiten gente nueva todo el año: «No hace falta tener experiencia ni venir con una preparación previa». ${AI} Juegan en el Polideportivo Francisco León, en la avenida Mariana de Pineda, 1, de Mairena del Aljarafe. [[src:fafa-and-copa-2025-sede]] Más datos en la ficha de [[link:teams/mairena-blue-devils|Mairena Blue Devils]].`,
+        en: `They were born in 2014 and have a new president, Alfonso Chico, one of the founders. They train on Tuesdays and Thursdays and take newcomers all year round: "You need no experience and no previous preparation". ${AI} They play at the Polideportivo Francisco León, Avenida Mariana de Pineda 1, in Mairena del Aljarafe. [[src:fafa-and-copa-2025-sede]] More on the [[link:teams/mairena-blue-devils|Mairena Blue Devils]] page.`,
+      },
+    },
+
+    { type: "heading", level: 2, id: "copa", text: { es: "Copa de Andalucía: final el 29 de noviembre", en: "Copa de Andalucía: final on 29 November" } },
+    {
+      type: "paragraph",
+      text: {
+        es: `Cuatro equipos han jugado la Copa de Andalucía de 2026. Los Blue Devils ganaron su semifinal por 33-0 a Granada Lions en Mairena, y Jerez Jaguars venció 39-9 a Almería Barbarians en Viator (Almería). La final entre Jaguars y Blue Devils es el domingo 29 de noviembre a las 11:00 en la Pradera de Chapín, en Jerez de la Frontera. ${COPA}`,
+        en: `Four teams have played the 2026 Copa de Andalucía. The Blue Devils won their semi-final 33-0 against Granada Lions in Mairena, and Jerez Jaguars beat Almería Barbarians 39-9 in Viator (Almería). The final between the Jaguars and the Blue Devils is on Sunday 29 November at 11:00 at Pradera de Chapín, in Jerez de la Frontera. ${COPA}`,
+      },
+    },
+
+    { type: "heading", level: 2, id: "flag", text: { es: "Flag football en Sevilla", en: "Flag football in Seville" } },
+    {
+      type: "paragraph",
+      text: {
+        es: `Para empezar sin contacto está el C.D. Sevilla Eagles, un club solo de flag. Entrena en el complejo deportivo Vega de Triana los lunes y los miércoles de 18:30 a 20:30, tiene equipos sub-13 (desde los 9 años), sub-15, sub-17 y open, e invita a probar: «puedes asistir a cualquier entrenamiento». ${EAGLES}`,
+        en: `To start without contact there is C.D. Sevilla Eagles, a flag-only club. It trains at the Vega de Triana sports complex on Mondays and Wednesdays from 18:30 to 20:30, has U13 (from age 9), U15, U17 and open teams, and invites you to try: "you can come to any training session". ${EAGLES}`,
+      },
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: `Eagles y C.D. Híspalis están entre los 14 equipos de la VII Copa Andaluza de Flag, que se juega el sábado 12 de diciembre en Alfacar (Granada). ${FLAG} La federación española lista además a Aljarafe Harriers como club de flag. ${DONDE} Cómo se juega está en [[link:articles/reglas-flag-football|nuestra guía de flag football]].`,
+        en: `The Eagles and C.D. Híspalis are among the 14 teams in the 7th Andalusian Flag Cup, played on Saturday 12 December in Alfacar (Granada). ${FLAG} The Spanish federation also lists Aljarafe Harriers as a flag club. ${DONDE} How the game works is in [[link:articles/reglas-flag-football|our flag football guide]].`,
+      },
+    },
+
+    { type: "heading", level: 2, id: "andalucia", text: { es: "El resto de Andalucía", en: "The rest of Andalusia" } },
+    {
+      type: "paragraph",
+      text: {
+        es: `La federación española lista 20 clubes andaluces. Con fútbol americano de contacto figuran, además de los dos sevillanos, Jerez Jaguars, Granada Lions, Almería Barbarians, Málaga Corsairs, Fuengirola Potros y Valkirias; el resto son de flag, en Córdoba, Montilla, Granada, Huelva, Estepona, Torremolinos, San Fernando y El Puerto de Santa María. ${DONDE} Andalucía sumó 572 licencias en 2025, la cuarta comunidad de España. [[src:mefd-deporte-federado-2025]]`,
+        en: `The Spanish federation lists 20 Andalusian clubs. Those with tackle football are, besides the two from Seville, Jerez Jaguars, Granada Lions, Almería Barbarians, Málaga Corsairs, Fuengirola Potros and Valkirias; the rest play flag, in Córdoba, Montilla, Granada, Huelva, Estepona, Torremolinos, San Fernando and El Puerto de Santa María. ${DONDE} Andalusia had 572 licences in 2025, the fourth-highest region in Spain. [[src:mefd-deporte-federado-2025]]`,
+      },
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: "Un aviso para quien busque liga nacional: la LNFA 2 de 2026-27 que publica la federación española tiene tres grupos, Cataluña, Madrid y Norte, y en ninguno hay clubes andaluces. [[src:fefa-lnfa2-page-2026-27]] La federación no ha explicado por qué en las páginas que hemos leído.",
+        en: "A note for anyone looking for national league football: the 2026-27 LNFA 2 published by the Spanish federation has three groups, Catalonia, Madrid and North, and no Andalusian club is in any of them. [[src:fefa-lnfa2-page-2026-27]] The federation has not explained why on the pages we have read.",
+      },
+    },
+
+    { type: "heading", level: 2, id: "jugar", text: { es: "Cómo apuntarse", en: "How to join" } },
+    {
+      type: "paragraph",
+      text: {
+        es: "Escribe al club que te quede más cerca y pide ir a un entrenamiento: Blue Devils y Eagles lo ofrecen expresamente. Ningún club sevillano publica sus cuotas, así que pregunta por el total, licencia incluida. Los pasos, el material y las edades están en [[link:articles/como-empezar-a-jugar-futbol-americano-espana|cómo empezar a jugar al fútbol americano en España]], y todos los clubes, en el [[link:map|mapa]].",
+        en: "Write to your nearest club and ask to come to a training session: the Blue Devils and the Eagles offer it explicitly. No Seville club publishes its fees, so ask for the total, licence included. The steps, equipment and ages are in [[link:articles/como-empezar-a-jugar-futbol-americano-espana|how to start playing American football in Spain]], and every club is on the [[link:map|map]].",
+      },
+    },
+
+    {
+      type: "placeholder",
+      topic: { es: "Lo que no hemos podido confirmar", en: "What we could not confirm" },
+      pending: [
+        { es: "En qué competición juega Sevilla Linces en 2026-27: no figura en la Copa de Andalucía ni en ninguna liga publicada.", en: "Which competition Sevilla Linces play in during 2026-27: they are not in the Copa de Andalucía or any published league." },
+        { es: "Si habrá Liga Andaluza de tackle en 2027 y con qué equipos.", en: "Whether there will be an Andalusian tackle league in 2027, and with which teams." },
+        { es: "Tarifas de licencia de la federación andaluza para 2026-27 y cuotas de los clubes.", en: "The Andalusian federation's licence fees for 2026-27 and the clubs' fees." },
+        { es: "Horarios de entrenamiento de Linces; campo y horarios de C.D. Híspalis.", en: "The Linces' training times; C.D. Híspalis's ground and schedule." },
+      ],
+    },
+  ],
+};

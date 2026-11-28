@@ -661,9 +661,10 @@ export const regionalTeams: Team[] = [
     ],
     venue: {
       name: {
-        es: "Instalación Deportiva Sevilla Linces",
-        en: "Instalación Deportiva Sevilla Linces",
+        es: "Centro Deportivo San Antonio Drago (Torreblanca)",
+        en: "Centro Deportivo San Antonio Drago (Torreblanca)",
       },
+      address: "Calle Drago, 2, Sevilla",
       coordinates: {
         latitude: 37.3886,
         longitude: -5.9953,
@@ -699,7 +700,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     honours: [],
-    sourceIds: ["fefa-team-linces", "linces-historia", "wiki-linces-es", "fefa-lnfa2-2025-26", "fefa-palmares"],
+    sourceIds: ["imd-sevilla-san-antonio-drago", "fefa-team-linces", "linces-historia", "wiki-linces-es", "fefa-lnfa2-2025-26", "fefa-palmares"],
     verificationStatus: "partial",
     lastVerifiedAt: "2026-10-18",
     researchNotes: {
