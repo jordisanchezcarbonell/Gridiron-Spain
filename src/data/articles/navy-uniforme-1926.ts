@@ -25,6 +25,18 @@ export const navyUniforme1926: Article = {
       en: "Navy will honor its unbeaten 1926 team against Notre Dame with a uniform filled with references to its national championship.",
     },
   },
+  heroImage: {
+    url: "/images/ncaaf/navy/army-navy-1926-hamilton-field-goal-commons.jpg",
+    alt: {
+      es: "Fotografía publicada por el Chicago Tribune el 28 de noviembre de 1926: Hamilton patea un field goal para Navy en el partido Army–Navy.",
+      en: "Photograph published by the Chicago Tribune on 28 November 1926: Hamilton kicks a field goal for Navy in the Army–Navy game.",
+    },
+    width: 1600,
+    height: 741,
+    photographer: "Chicago Tribune",
+    source: "https://commons.wikimedia.org/wiki/File:Chicago_Tribune_Sun_Nov_28_1926_page_3_(image5).jpg",
+    license: "Dominio público",
+  },
   heroImagePending: {
     es: "Imagen hero pendiente de incorporar con la autorización y el crédito de Navy Athletics.",
     en: "Hero image pending inclusion with authorization and credit from Navy Athletics.",

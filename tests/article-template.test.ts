@@ -30,7 +30,10 @@ test("the Navy 1926 uniform editorial is bilingual and uses the established edit
   assert.ok(article.content.some((block) => block.type === "score"));
   assert.ok(article.content.some((block) => block.type === "timeline"));
   assert.ok(article.content.filter((block) => block.type === "stat-highlight").length >= 2);
-  assert.equal(article.heroImage, undefined, "Unlicensed press photography must not be published as the hero image");
+  // The hero is a 1926 newspaper photograph in the public domain. Navy's own
+  // photo of the uniform stays pending until Navy Athletics authorises it.
+  assert.equal(article.heroImage?.license, "Dominio público", "Only public-domain or licensed photography may be published as the hero image");
+  assert.ok(article.heroImage?.source?.startsWith("https://commons.wikimedia.org/"), "The hero image must link to its verifiable source");
   assert.ok(article.heroImagePending?.es.includes("pendiente"));
 });
 
