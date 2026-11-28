@@ -21,12 +21,13 @@
   --color-paper: #f5f3ef;      /* primary text */
   --color-paper-2: #d8d4cc;    /* body text */
   --color-muted: #8c94a1;      /* secondary */
-  --color-muted-2: #5c6370;    /* tertiary */
+  --color-muted-2: #808895;    /* tertiary — 4.8:1 on surface, 5.4:1 on ink (WCAG AA) */
 
   /* Signal red — strong accent, broadcast graphics style */
   --color-accent: #e63946;     /* primary accent */
   --color-accent-bright: #ff4d5a; /* hover */
   --color-accent-dim: #8b232c; /* borders, backgrounds */
+  --color-accent-strong: #c8303c; /* filled backgrounds under white text — 5.3:1 */
 
   /* Gold for premium elements and highlights */
   --color-gold: #c9a227;

@@ -3,7 +3,6 @@ import type { Locale } from "@/types/common";
 import type { Article, Author } from "@/types";
 import type { Dictionary } from "@/dictionaries/es";
 import { t, formatDate } from "@/lib/i18n/text";
-import { Badge } from "@/components/ui/Badge";
 
 export function ArticleHero({
   article,
@@ -16,10 +15,15 @@ export function ArticleHero({
   locale: Locale;
   dict: Dictionary;
 }) {
-  const heroImage = article.heroImage ?? {
-    url: "/images/editorial/college-football-stadium.png",
-    alt: { es: "Estadio de fútbol americano universitario al atardecer.", en: "College football stadium at dusk." },
-  };
+  // Lead with the first verified result when the article has one; otherwise
+  // with its own photo. An article with neither opens on type alone, with no
+  // generic stock image standing in.
+  const score = article.content.find((block) => block.type === "score");
+  const heroImage = score ? undefined : article.heroImage;
+  const numA = score ? Number(score.scoreA) : NaN;
+  const numB = score ? Number(score.scoreB) : NaN;
+  const aLost = numA < numB;
+  const bLost = numB < numA;
 
   return (
     <header className="relative overflow-hidden">
@@ -31,14 +35,17 @@ export function ArticleHero({
         <div className="mx-auto max-w-3xl">
           {/* Category kicker - broadcast style */}
           <div className="mb-6 inline-flex items-center">
-            <span className="flex h-7 items-center bg-accent px-3 font-mono text-[0.625rem] font-semibold uppercase tracking-[0.2em] text-white">
+            <span className="flex h-7 items-center bg-accent-strong px-3 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-white">
               {dict.categories[article.category]}
             </span>
-            <div className="h-7 w-8 bg-gradient-to-r from-accent/60 to-transparent" />
+            <div className="h-7 w-8 bg-gradient-to-r from-accent-strong/60 to-transparent" />
           </div>
 
           {/* Title */}
-          <h1 className="display display-lg">{t(article.title, locale)}</h1>
+          <h1 className="font-display text-[clamp(2.25rem,5.5vw,4rem)] font-bold normal-case leading-[1.04] tracking-[-0.01em] text-paper">
+            {/* Word joiners keep a scoreline such as 12-0 on one line. */}
+            {t(article.title, locale).replace(/(\d)-(\d)/g, "$1\u2060-\u2060$2")}
+          </h1>
 
           {/* Subtitle */}
           {article.subtitle && (
@@ -48,7 +55,7 @@ export function ArticleHero({
           {/* Meta info - broadcast style */}
           <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2">
             <div className="flex items-center gap-2">
-              <span className="font-mono text-[0.5625rem] uppercase tracking-[0.15em] text-muted">
+              <span className="font-mono text-xs uppercase tracking-[0.08em] text-muted">
                 {dict.articles.by}
               </span>
               {author.url ? (
@@ -60,13 +67,13 @@ export function ArticleHero({
               )}
             </div>
             <span className="text-line-strong">|</span>
-            <span className="font-mono text-[0.5625rem] uppercase tracking-[0.15em] text-muted">
+            <span className="font-mono text-xs uppercase tracking-[0.08em] text-muted">
               {formatDate(article.publishedAt, locale)}
             </span>
             {article.updatedAt !== article.publishedAt && (
               <>
                 <span className="text-line-strong">|</span>
-                <span className="font-mono text-[0.5625rem] uppercase tracking-[0.12em] text-muted-2">
+                <span className="font-mono text-xs uppercase tracking-[0.08em] text-muted-2">
                   {dict.articles.updated} {formatDate(article.updatedAt, locale)}
                 </span>
               </>
@@ -74,7 +81,7 @@ export function ArticleHero({
             {article.readingTimeMinutes && (
               <>
                 <span className="text-line-strong">|</span>
-                <span className="font-mono text-[0.5625rem] uppercase tracking-[0.15em] text-muted">
+                <span className="font-mono text-xs uppercase tracking-[0.08em] text-muted">
                   {article.readingTimeMinutes} {dict.articles.readingTime}
                 </span>
               </>
@@ -82,29 +89,60 @@ export function ArticleHero({
           </div>
         </div>
 
-        {/* Hero image */}
-        <figure className="mx-auto mt-10 max-w-5xl">
-          <div className="relative overflow-hidden border border-line bg-ink-2">
-            {/* Top accent */}
-            <div className="absolute inset-x-0 top-0 z-10 h-0.5 bg-gradient-to-r from-accent via-accent/60 to-transparent" />
-            <div className="relative aspect-[16/9]">
-              <Image
-                src={heroImage.url}
-                alt={t(heroImage.alt, locale)}
-                fill
-                sizes="(min-width: 1024px) 64rem, 100vw"
-                className="object-cover"
-                priority
-              />
+        {/* Scoreline header: the first verified result of the article */}
+        {score && (
+          <div
+            className="mx-auto mt-10 max-w-3xl border-t-2 border-accent-strong border-b border-b-line py-6"
+            role="group"
+            aria-label={`${score.teamA} ${score.scoreA}, ${score.teamB} ${score.scoreB}. ${t(score.status, locale)}`}
+          >
+            <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 sm:gap-6">
+              <span className={`font-display text-lg font-bold uppercase leading-tight sm:text-2xl ${aLost ? "text-muted" : "text-paper"}`}>
+                {score.teamA}
+              </span>
+              <span className="font-display text-6xl font-extrabold leading-none tabular-nums sm:text-8xl">
+                <span className={aLost ? "text-muted" : "text-paper"}>{score.scoreA}</span>
+                <span aria-hidden className="px-2 text-muted-2">–</span>
+                <span className={bLost ? "text-muted" : "text-paper"}>{score.scoreB}</span>
+              </span>
+              <span className={`text-right font-display text-lg font-bold uppercase leading-tight sm:text-2xl ${bLost ? "text-muted" : "text-paper"}`}>
+                {score.teamB}
+              </span>
             </div>
+            <p className="mt-3 text-center font-mono text-xs uppercase tracking-[0.08em] text-muted-2">{t(score.status, locale)}</p>
           </div>
-          {article.heroImage && (article.heroImage.photographer || article.heroImage.license) && (
-            <figcaption className="mt-2 font-mono text-[0.5625rem] uppercase tracking-[0.12em] text-muted-2">
-              {article.heroImage.photographer}
-              {article.heroImage.license ? ` · ${article.heroImage.license}` : ""}
-            </figcaption>
-          )}
-        </figure>
+        )}
+
+        {/* Hero image */}
+        {heroImage && (
+          <figure className="mx-auto mt-10 max-w-5xl">
+            <div className="relative overflow-hidden border border-line bg-ink-2">
+              <div className="absolute inset-x-0 top-0 z-10 h-0.5 bg-gradient-to-r from-accent via-accent/60 to-transparent" />
+              <div className="relative aspect-[16/9]">
+                <Image
+                  src={heroImage.url}
+                  alt={t(heroImage.alt, locale)}
+                  fill
+                  sizes="(min-width: 1024px) 64rem, 100vw"
+                  className="object-cover"
+                  priority
+                />
+              </div>
+            </div>
+            {(heroImage.photographer || heroImage.license) && (
+              <figcaption className="mt-2 font-mono text-xs uppercase tracking-[0.08em] text-muted-2">
+                {heroImage.source ? (
+                  <a href={heroImage.source} className="underline underline-offset-2 hover:text-paper" rel="noopener noreferrer">
+                    {heroImage.photographer ?? heroImage.source}
+                  </a>
+                ) : (
+                  heroImage.photographer
+                )}
+                {heroImage.license ? ` · ${heroImage.license}` : ""}
+              </figcaption>
+            )}
+          </figure>
+        )}
       </div>
 
       {/* Bottom accent bar */}
