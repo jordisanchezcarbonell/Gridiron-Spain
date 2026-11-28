@@ -161,7 +161,7 @@ export const otherTeams: Team[] = [
     categories: ["senior-men", "senior-women"],
     currentCompetitions: [
       { competitionId: "lnfa", season: "2026-27", tier: "Serie A · Conferencia Este", verificationStatus: "verified", sourceIds: ["fefa-calendario-2026-27"] },
-      { competitionId: "lnfa-femenina", season: "2025-26", verificationStatus: "verified", sourceIds: ["fefa-femenina-2025-26"] },
+      { competitionId: "lnfa-femenina", season: "2026-27", verificationStatus: "verified", sourceIds: ["fefa-femenina-page-2026-27"] },
     ],
     venue: {
       name: { es: "Campo Municipal de Fútbol Santa Engracia (Movera)", en: "Campo Municipal de Fútbol Santa Engracia (Movera)" },
@@ -187,9 +187,9 @@ export const otherTeams: Team[] = [
     honours: [
       { title: { es: "Subcampeón Spanish Flag Bowl Open", en: "Spanish Flag Bowl Open runner-up" }, competitionId: "spanish-flag-bowl", year: 2026, sourceIds: ["fefa-flag-bowl-2026"], verificationStatus: "verified" },
     ],
-    sourceIds: ["fefa-team-hurricanes", "spanishbowl-hurricanes-2020", "cope-zaragoza-2024", "zaragoza-ayto-santa-engracia", "aragonplay-hurricanes-2025", "fefa-palmares", "fefa-flag-bowl-2026", "fefa-calendario-2026-27"],
+    sourceIds: ["fefa-femenina-page-2026-27", "hurricanes-web-2026", "fefa-team-hurricanes", "spanishbowl-hurricanes-2020", "cope-zaragoza-2024", "zaragoza-ayto-santa-engracia", "aragonplay-hurricanes-2025", "fefa-palmares", "fefa-flag-bowl-2026", "fefa-calendario-2026-27"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
-    researchNotes: { es: "Año de creación (2005) basado en entrevistas; sin documento oficial. Web del club en construcción.", en: "Creation year (2005) based on interviews; no official document. Club website under construction." },
+    researchNotes: { es: "Año de creación (2005) según entrevistas y la web del club; sin documento oficial. La web del club lleva un aviso de «Borrador de diseño».", en: "Creation year (2005) per interviews and the club website; no official document. The club website carries a design-draft notice." },
   },
 ];

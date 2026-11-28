@@ -33,10 +33,11 @@ import { copaEspana2026Sources } from "./copa-espana-2026";
 import { superBowlLxiSources } from "./super-bowl-lxi";
 import { guias202611Sources } from "./guias-2026-11";
 import { empezarAJugarSources } from "./empezar-a-jugar";
+import { zaragoza2026Sources } from "./zaragoza-2026";
 
 /**
  * Central source registry. Every team, article, timeline event and fact
  * references sources by id. Keep ids stable: they are used in inline
  * citations as [[src:ID]].
  */
-export const sources: Source[] = [...spainSources, ...madridEuropeSources, ...originsSources, ...navySources, ...texasOhioStateSources, ...week4Sources, ...ncaaWeek7Sources, ...nflWeek3Sources, ...nfeloSources, ...rankingsSources, ...spainTeamsSources, ...nflMadrid2026Sources, ...agendaSources, ...nationalTeamSources, ...armyNavyCfpSources, ...finde20261017Sources, ...finde20261024Sources, ...equiposNflSources, ...futbolAmericanoValenciaSources, ...jamesMadisonTroy2026Sources, ...syracuseSmu2026Sources, ...reglasFlagFootballSources, ...finde20261031Sources, ...nflMadrid2026CronicaSources, ...finde20261107Sources, ...censoEspanolesSources, ...finde20261114Sources, ...copaCatalana2026Sources, ...finde20261121Sources, ...thanksgiving2026Sources, ...copaEspana2026Sources, ...superBowlLxiSources, ...guias202611Sources, ...empezarAJugarSources];
+export const sources: Source[] = [...spainSources, ...madridEuropeSources, ...originsSources, ...navySources, ...texasOhioStateSources, ...week4Sources, ...ncaaWeek7Sources, ...nflWeek3Sources, ...nfeloSources, ...rankingsSources, ...spainTeamsSources, ...nflMadrid2026Sources, ...agendaSources, ...nationalTeamSources, ...armyNavyCfpSources, ...finde20261017Sources, ...finde20261024Sources, ...equiposNflSources, ...futbolAmericanoValenciaSources, ...jamesMadisonTroy2026Sources, ...syracuseSmu2026Sources, ...reglasFlagFootballSources, ...finde20261031Sources, ...nflMadrid2026CronicaSources, ...finde20261107Sources, ...censoEspanolesSources, ...finde20261114Sources, ...copaCatalana2026Sources, ...finde20261121Sources, ...thanksgiving2026Sources, ...copaEspana2026Sources, ...superBowlLxiSources, ...guias202611Sources, ...empezarAJugarSources, ...zaragoza2026Sources];
