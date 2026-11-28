@@ -35,7 +35,7 @@ export const site = {
   },
   contactEmail: "jordigw@gmail.com",
   /** Reader-support page (voluntary donations). Empty string hides every support link. */
-  supportUrl: "https://buymeacoffee.com/jordigwo",
+  supportUrl: "https://buymeacoffee.com/primerdown",
   /** ISO date of the current editorial review cycle. */
   contentReviewedAt: "2026-09-28",
 } as const;
