@@ -53,6 +53,18 @@ Write a short bilingual story with the results of the weekend the latest agenda 
 - Title names the 2–3 biggest results. Add new sources to `src/data/sources/agenda-2026.ts`.
 - Update the national-team results too if Spain played (section 3b).
 
+## 3d. Living guides (every Monday, until their event has passed)
+
+Some articles are guides to a future event and say so in a "what is still to be confirmed" section. Each Monday, check whether any pending item now has an official answer and update the article (text, `updatedAt`, `lastVerifiedAt`, and a new source). Remove the item from the pending list once it is confirmed. Never fill a pending item from an unofficial listing.
+
+| Article file | What to check | Until |
+|---|---|---|
+| `src/data/articles/super-bowl-lxi-guia.ts` | Official kick-off time (NFL or Mediaset): when published, put the Spanish time in the title, subtitle, summary callout and SEO description. Mediaset channel and commentators. Anthem singer. After 31 Jan 2027: the two teams. | 14 Feb 2027 |
+| `src/data/articles/playoffs-nfl-2027.ts` | After Week 18 (10 Jan 2027): Wild Card matchups and kick-off times in Spanish time, then each later round, and which games Mediaset shows. Any NFL change to the playoff format. | 14 Feb 2027 |
+| `src/data/articles/copa-espana-2026-previa.ts` | Kick-off time (FEFA says 17:00, the Dracs said 19:00), tickets, broadcast and squads. After the game: link to the match report. | 19 Dec 2026 |
+
+When an event has passed, add a short note at the top linking to the result and stop checking. Add new living guides to this table when they are published.
+
 ## Agenda (Thursdays)
 
 Build next weekend's "Qué ver este finde" in a new file `src/data/agenda/YYYY-MM-DD.ts` (Saturday's date), following the shape of the previous week, and register it first in `src/data/agenda/index.ts`. Keep older weeks.

@@ -44,12 +44,12 @@ export const equiposNfl: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-10-29",
+  lastVerifiedAt: "2026-11-28",
   readingTimeMinutes: 5,
-  sourceIds: [
+  sourceIds: ["espn-bengals-falcons-madrid-2026", "cbs-bengals-falcons-boxscore-2026", 
     "equipos-nfl-nfl-teams",
     "equipos-nfl-nfl-division-standings-2026",
     "equipos-nfl-wikipedia-nfl",
@@ -215,8 +215,8 @@ export const equiposNfl: Article = {
     {
       type: "paragraph",
       text: {
-        es: "El 8 de noviembre de 2026 el Santiago Bernabéu acoge el Atlanta Falcons–Cincinnati Bengals de la Semana 9, con los Falcons como locales. [[src:madrid26-bengals-press-release]] Es un cruce entre conferencias: los Falcons son de la NFC Sur y los Bengals de la AFC Norte. [[src:equipos-nfl-nfl-division-standings-2026]] Lo contamos todo en nuestra [[link:articles/nfl-madrid-2026-falcons-bengals-guia|guía del partido]].",
-        en: "On 8 November 2026 the Santiago Bernabéu hosts Atlanta Falcons–Cincinnati Bengals in Week 9, with the Falcons as the home team. [[src:madrid26-bengals-press-release]] It is an interconference game: the Falcons play in the NFC South and the Bengals in the AFC North. [[src:equipos-nfl-nfl-division-standings-2026]] Our [[link:articles/nfl-madrid-2026-falcons-bengals-guia|game guide]] has all the details.",
+        es: "El 8 de noviembre de 2026 el Santiago Bernabéu acogió el Atlanta Falcons–Cincinnati Bengals de la Semana 9, con los Falcons como locales; ganaron los Bengals 34-17. [[src:madrid26-bengals-press-release]] [[src:espn-bengals-falcons-madrid-2026]] [[src:cbs-bengals-falcons-boxscore-2026]] Es un cruce entre conferencias: los Falcons son de la NFC Sur y los Bengals de la AFC Norte. [[src:equipos-nfl-nfl-division-standings-2026]] Lo contamos en la [[link:articles/nfl-madrid-2026-falcons-bengals-cronica|crónica del partido]]. Y para lo que viene, tienes el [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|calendario de los play-offs]] y la [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|guía de la Super Bowl 2027]].",
+        en: "On 8 November 2026 the Santiago Bernabéu hosted Atlanta Falcons–Cincinnati Bengals in Week 9, with the Falcons as the home team; the Bengals won 34-17. [[src:madrid26-bengals-press-release]] [[src:espn-bengals-falcons-madrid-2026]] [[src:cbs-bengals-falcons-boxscore-2026]] It is an interconference game: the Falcons play in the NFC South and the Bengals in the AFC North. [[src:equipos-nfl-nfl-division-standings-2026]] It is all in our [[link:articles/nfl-madrid-2026-falcons-bengals-cronica|match report]]. And for what comes next, see the [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|playoff schedule]] and the [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|Super Bowl 2027 guide]].",
       },
     },
     {
