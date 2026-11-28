@@ -49,6 +49,7 @@ import { superBowlLxiGuia } from "./super-bowl-lxi-guia";
 import { playoffsNfl2027 } from "./playoffs-nfl-2027";
 import { nflMadrid2027 } from "./nfl-madrid-2027";
 import { collegeFootballEspanaDondeVer } from "./college-football-espana-donde-ver";
+import { comoEmpezarAJugar } from "./como-empezar-a-jugar";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -105,4 +106,5 @@ export const articles: Article[] = [
   superBowlLxiGuia,
   nflMadrid2027,
   collegeFootballEspanaDondeVer,
+  comoEmpezarAJugar,
 ];
