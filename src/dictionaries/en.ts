@@ -60,7 +60,7 @@ export const en: Dictionary = {
     roadKicker: "Special series",
     roadTitle: "From Barcelona to Annapolis",
     roadSub:
-      "Two European fans are planning a trip to their first college football game. Navy Football, autumn 2026.",
+      "Two fans from Barcelona follow Navy Football's season. The trip to Annapolis planned for 2026 is postponed, with no date set.",
     roadCta: "Explore the project",
     nearYouTitle: "Want to play or watch football near you?",
     nearYouSub:
@@ -254,7 +254,7 @@ export const en: Dictionary = {
   road: {
     kicker: "Road to Annapolis · Series 01",
     title: "From Barcelona to Annapolis",
-    sub: "An editorial proposal in planning to tell the Navy Football experience from two European fans' perspective.",
+    sub: "Navy Football told from Barcelona by two European fans. The trip to Annapolis planned for October 2026 is postponed.",
     theStory: "The story",
     whyNavy: "Why Navy?",
     theJourney: "The journey",
@@ -269,8 +269,8 @@ export const en: Dictionary = {
     distance: "Approximate distance",
     who: "Behind the trip",
     whoValue: "Two fans from Barcelona",
-    plannedDates: "Planned itinerary",
-    plannedDatesValue: "23–25 Oct 2026 · two people",
+    plannedDates: "Trip status",
+    plannedDatesValue: "Postponed, no date set",
     purpose: "What we will document",
     purposeValue: "Reportage, budget and lessons",
     pending: "To be confirmed",

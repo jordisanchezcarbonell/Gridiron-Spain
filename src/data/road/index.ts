@@ -114,8 +114,8 @@ export const roadChapters: RoadChapter[] = [
     slug: "navy-football-homecoming",
     title: { es: "Navy Football Homecoming", en: "Navy Football Homecoming" },
     summary: {
-      es: "El día de partido en Annapolis, contado desde dentro. Se publicará después del 24 de octubre de 2026.",
-      en: "Game day in Annapolis, told from the inside. To be published after 24 October 2026.",
+      es: "El día de partido en Annapolis, contado desde dentro. Aplazado: el viaje de octubre de 2026 no se hizo.",
+      en: "Game day in Annapolis, told from the inside. Postponed: the October 2026 trip did not take place.",
     },
     status: "planned",
   },
@@ -190,16 +190,16 @@ export const roadCopy: {
 } = {
   story: [
     {
-      es: "Primer Down nació preparando un viaje. Dos aficionados de Barcelona, que llevan años siguiendo la NFL y la NCAA desde la distancia, preparan la posibilidad de vivir por primera vez un partido de college football en un estadio universitario estadounidense en otoño de 2026.",
-      en: "Primer Down was born while planning a trip. Two fans from Barcelona, who have followed the NFL and the NCAA from a distance for years, are preparing the possibility of experiencing a college football game in an American university stadium for the first time in autumn 2026.",
+      es: "Primer Down nació preparando un viaje. Dos aficionados de Barcelona, que llevan años siguiendo la NFL y la NCAA desde la distancia, querían vivir por primera vez un partido de college football en un estadio universitario estadounidense en otoño de 2026. Ese viaje no llegó a hacerse y queda aplazado, sin fecha.",
+      en: "Primer Down was born while planning a trip. Two fans from Barcelona, who have followed the NFL and the NCAA from a distance for years, wanted to experience a college football game in an American university stadium for the first time in autumn 2026. That trip did not take place and is postponed, with no date set.",
     },
     {
       es: "Al documentar el viaje nos dimos cuenta de que la historia empezaba mucho antes, en casa. El fútbol americano se juega en España desde los años ochenta, y queremos reunir y hacer accesible esa historia. Road to Annapolis es nuestra primera serie especial: mirar la cultura del football estadounidense desde dentro para entender mejor la nuestra.",
       en: "While documenting the trip we realised the story started much earlier, at home. American football has been played in Spain since the 1980s, and we want to bring that history together and make it accessible. Road to Annapolis is our first special series: looking at American football culture from the inside to better understand our own.",
     },
     {
-      es: "Primer Down es un proyecto editorial independiente recién lanzado por Jordi Sánchez, desarrollador web y aficionado al fútbol americano desde Barcelona. Está preparando este viaje con otro aficionado, con fuentes verificables, contenido bilingüe y una mirada europea sobre el deporte.",
-      en: "Primer Down is a newly launched independent editorial project by Jordi Sánchez, a web developer and American football fan from Barcelona. He is preparing this trip with another fan, with verifiable sources, bilingual content and a European perspective on the game.",
+      es: "Primer Down es un proyecto editorial independiente recién lanzado por Jordi Sánchez, desarrollador web y aficionado al fútbol americano desde Barcelona. Planeó este viaje con otro aficionado, con fuentes verificables, contenido bilingüe y una mirada europea sobre el deporte.",
+      en: "Primer Down is a newly launched independent editorial project by Jordi Sánchez, a web developer and American football fan from Barcelona. He planned this trip with another fan, with verifiable sources, bilingual content and a European perspective on the game.",
     },
   ],
   whyNavy: [
@@ -222,17 +222,17 @@ export const roadCopy: {
   ],
   journey: [
     {
-      es: "Barcelona y Annapolis están separadas por unos 6.445 kilómetros en línea recta. No hay vuelo directo: la llegada será por el área de Washington, con tres aeropuertos internacionales posibles (BWI, Dulles y Reagan National). [[src:visit-annapolis-airports]] BWI, en el propio condado de Anne Arundel, queda a unos 30 minutos de Annapolis. [[src:bwi-annapolis]]",
-      en: "Barcelona and Annapolis are roughly 6,445 kilometres apart as the crow flies. There is no direct flight: arrival will be through the Washington area, with three possible international airports (BWI, Dulles and Reagan National). [[src:visit-annapolis-airports]] BWI, in Anne Arundel County itself, is about 30 minutes from Annapolis. [[src:bwi-annapolis]]",
+      es: "Barcelona y Annapolis están separadas por unos 6.445 kilómetros en línea recta. No hay vuelo directo: se llega por el área de Washington, con tres aeropuertos internacionales posibles (BWI, Dulles y Reagan National). [[src:visit-annapolis-airports]] BWI, en el propio condado de Anne Arundel, queda a unos 30 minutos de Annapolis. [[src:bwi-annapolis]]",
+      en: "Barcelona and Annapolis are roughly 6,445 kilometres apart as the crow flies. There is no direct flight: arrival is through the Washington area, with three possible international airports (BWI, Dulles and Reagan National). [[src:visit-annapolis-airports]] BWI, in Anne Arundel County itself, is about 30 minutes from Annapolis. [[src:bwi-annapolis]]",
     },
     {
-      es: "Fechas previstas: del 23 al 25 de octubre de 2026, dos personas. Son fechas de planificación: el viaje y las entradas no están reservados ni confirmados. Si se realiza, publicaremos el presupuesto real, qué funcionó y qué no, para que sirva a cualquiera que quiera hacer lo mismo desde España.",
-      en: "Planned dates: 23 to 25 October 2026, two people. These are planning dates: travel and tickets are neither booked nor confirmed. If it takes place, we will publish the real budget, what worked and what did not, so it can help anyone wanting to do the same from Spain.",
+      es: "Las fechas previstas eran del 23 al 25 de octubre de 2026, para dos personas. El viaje no se hizo: no llegaron a reservarse vuelos ni entradas. Si se retoma, publicaremos el presupuesto real, qué funcionó y qué no, para que sirva a cualquiera que quiera hacer lo mismo desde España.",
+      en: "The planned dates were 23 to 25 October 2026, for two people. The trip did not take place: no flights or tickets were ever booked. If it is revived, we will publish the real budget, what worked and what did not, so it can help anyone wanting to do the same from Spain.",
     },
   ],
   gameNote: {
-    es: "Datos comprobados en la web oficial de Navy Athletics. La hora puede cambiar por televisión; la revisaremos las semanas previas al partido.",
-    en: "Checked against the official Navy Athletics website. Kickoff may change for television; we will re-check in the weeks before the game.",
+    es: "Datos del partido al que estaba previsto asistir, comprobados en la web oficial de Navy Athletics antes de jugarse.",
+    en: "Details of the game we had planned to attend, checked against the official Navy Athletics website before it was played.",
   },
   sourceIds: [
     "navy-history",

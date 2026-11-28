@@ -46,7 +46,7 @@ export default async function RoadPage({ params }: PageProps<"/[lang]/road-to-an
     contact: locale === "es" ? "Contacto" : "Contact",
     view: locale === "es" ? "Ver la propuesta" : "View the proposal",
     write: locale === "es" ? "Contacta con Jordi" : "Contact Jordi",
-    intro: locale === "es" ? "Jordi Sánchez es desarrollador web y aficionado al fútbol americano desde Barcelona. Es el creador de Primer Down, un proyecto editorial independiente recién lanzado, y prepara este viaje con otro aficionado." : "Jordi Sánchez is a web developer and American football fan from Barcelona. He created Primer Down, a newly launched independent editorial project, and is preparing this trip with another fan.",
+    intro: locale === "es" ? "Jordi Sánchez es desarrollador web y aficionado al fútbol americano desde Barcelona. Es el creador de Primer Down, un proyecto editorial independiente recién lanzado, y planeó este viaje con otro aficionado." : "Jordi Sánchez is a web developer and American football fan from Barcelona. He created Primer Down, a newly launched independent editorial project, and planned this trip with another fan.",
     samplesList: locale === "es" ? [["Football en Barcelona", href(locale, "articles", "football-en-barcelona")], ["Badalona Dracs", href(locale, "teams", "badalona-dracs")], ["Mapa de clubes", href(locale, "map")]] : [["Football in Barcelona", href(locale, "articles", "football-en-barcelona")], ["Badalona Dracs", href(locale, "teams", "badalona-dracs")], ["Club map", href(locale, "map")]],
   };
   const mailto = `mailto:${roadProposal.contact.email}?subject=${encodeURIComponent("Primer Down — Navy Football collaboration")}`;
@@ -75,7 +75,7 @@ export default async function RoadPage({ params }: PageProps<"/[lang]/road-to-an
               <div className="h-7 w-10 bg-gradient-to-r from-accent/60 to-transparent" />
             </div>
 
-            <h1 className="display display-xl">From <span className="text-accent">Barcelona</span><br />to Annapolis</h1>
+            <h1 className="display display-xl">{locale === "es" ? "De " : "From "}<span className="text-accent">Barcelona</span><br />{locale === "es" ? "a Annapolis" : "to Annapolis"}</h1>
             <p className="mt-4 font-mono text-xs uppercase tracking-[0.12em] text-paper-2">{t(roadProposal.visit, locale)}</p>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-paper-2 md:text-xl">{t(roadProposal.intro, locale)}</p>
             <p className="mt-5 font-mono text-xs uppercase tracking-[0.12em] text-accent">{t(roadProposal.status, locale)}</p>

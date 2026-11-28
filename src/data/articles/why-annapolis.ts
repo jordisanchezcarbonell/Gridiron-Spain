@@ -31,13 +31,21 @@ export const whyAnnapolis: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-09-12",
-  updatedAt: "2026-09-12",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-09-12",
   readingTimeMinutes: 4,
   sourceIds: ["navy-schedule-2026", "navy-schedule-release-2026", "navy-stadium", "navy-history", "westpoint-rivalry", "visit-annapolis-airports", "bwi-annapolis"],
   content: [
+    {
+      type: "callout",
+      title: { es: "Actualización (28 de noviembre de 2026)", en: "Update (28 November 2026)" },
+      text: {
+        es: "El viaje previsto para el 23–25 de octubre de 2026 no llegó a hacerse y queda aplazado, sin fecha. El texto se conserva como se publicó.",
+        en: "The trip planned for 23–25 October 2026 did not take place and is postponed, with no date set. The text is kept as published.",
+      },
+    },
     {
       type: "paragraph",
       text: {

@@ -58,7 +58,7 @@ export const es = {
     roadKicker: "Serie especial",
     roadTitle: "De Barcelona a Annapolis",
     roadSub:
-      "Dos aficionados europeos preparan un viaje a su primer partido de college football. Navy Football, otoño de 2026.",
+      "Dos aficionados de Barcelona siguen la temporada de Navy Football. El viaje a Annapolis previsto para 2026 queda aplazado, sin fecha.",
     roadCta: "Conoce el proyecto",
     nearYouTitle: "¿Quieres jugar o ver football cerca de ti?",
     nearYouSub:
@@ -252,7 +252,7 @@ export const es = {
   road: {
     kicker: "Road to Annapolis · Serie 01",
     title: "De Barcelona a Annapolis",
-    sub: "Una propuesta editorial en preparación para contar Navy Football desde la perspectiva de dos aficionados europeos.",
+    sub: "Navy Football contado desde Barcelona por dos aficionados europeos. El viaje a Annapolis previsto para octubre de 2026 queda aplazado.",
     theStory: "La historia",
     whyNavy: "¿Por qué Navy?",
     theJourney: "El viaje",
@@ -267,8 +267,8 @@ export const es = {
     distance: "Distancia aproximada",
     who: "Detrás del viaje",
     whoValue: "Dos aficionados de Barcelona",
-    plannedDates: "Plan previsto",
-    plannedDatesValue: "23–25 oct. 2026 · dos personas",
+    plannedDates: "Estado del viaje",
+    plannedDatesValue: "Aplazado, sin fecha",
     purpose: "Lo que documentaremos",
     purposeValue: "Crónica, presupuesto y aprendizajes",
     pending: "Por confirmar",
