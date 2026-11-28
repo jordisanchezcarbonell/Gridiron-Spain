@@ -43,6 +43,7 @@ import { censoEspanolesFuera2026 } from "./censo-espanoles-fuera-2026";
 import { seleccionEuropeoB2026 } from "./seleccion-europeo-b-2026";
 import { dracsCopaCatalana2026 } from "./dracs-copa-catalana-2026";
 import { finde20261121 } from "./finde-2026-11-21";
+import { thanksgiving2026 } from "./thanksgiving-2026";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -93,4 +94,5 @@ export const articles: Article[] = [
   seleccionEuropeoB2026,
   dracsCopaCatalana2026,
   finde20261121,
+  thanksgiving2026,
 ];
