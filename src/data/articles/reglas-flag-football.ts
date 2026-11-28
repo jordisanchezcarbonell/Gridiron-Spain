@@ -44,7 +44,7 @@ export const reglasFlagFootball: Article = {
   relatedCompetitionIds: ["spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-06",
-  updatedAt: "2026-11-06",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-11-06",
@@ -307,6 +307,14 @@ export const reglasFlagFootball: Article = {
       text: {
         es: "Si prefieres empezar desde la grada, mira en la [[link:agenda|agenda]] qué se juega. Y si te pica la curiosidad, en nuestra [[link:history|historia]] encontrarás casi cuatro décadas de football en España, desde que en 1987 nació en Badalona el primer equipo del país. [[src:fcfa-historia]]",
         en: "If you would rather start from the stands, check the [[link:agenda|schedule]] to see what's on. And if you are curious, our [[link:history|history]] section covers nearly four decades of football in Spain, since the country's first team was born in Badalona in 1987. [[src:fcfa-historia]]",
+      },
+    },
+    {
+      type: "callout",
+      title: { es: "¿Quieres jugar?", en: "Want to play?" },
+      text: {
+        es: "Edades, licencia, material y cuándo apuntarse a un club: lo explicamos en [[link:articles/como-empezar-a-jugar-futbol-americano-espana|cómo empezar a jugar al fútbol americano en España]].",
+        en: "Ages, licence, equipment and when to join a club: it is all in [[link:articles/como-empezar-a-jugar-futbol-americano-espana|how to start playing American football in Spain]].",
       },
     },
   ],

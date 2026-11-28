@@ -56,7 +56,7 @@ export const equiposFutbolAmericanoMadrid: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "copa-espana", "spanish-flag-bowl", "elf"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -236,6 +236,14 @@ export const equiposFutbolAmericanoMadrid: Article = {
       text: {
         es: "Cada club tiene su ficha con historia, palmarés y fuentes en la [[link:teams/madrid|sección Equipos, dentro de Comunidad de Madrid]]. Si representas a un club madrileño y ves un dato incorrecto o que falta, escríbenos con la fuente y lo corregimos.",
         en: "Every club has its own page with history, honours and sources in the [[link:teams/madrid|Teams section, under Madrid]]. If you represent a Madrid club and spot something wrong or missing, write to us with the source and we will correct it.",
+      },
+    },
+    {
+      type: "callout",
+      title: { es: "¿Quieres jugar?", en: "Want to play?" },
+      text: {
+        es: "Edades, licencia, material y cuándo apuntarse a un club: lo explicamos en [[link:articles/como-empezar-a-jugar-futbol-americano-espana|cómo empezar a jugar al fútbol americano en España]].",
+        en: "Ages, licence, equipment and when to join a club: it is all in [[link:articles/como-empezar-a-jugar-futbol-americano-espana|how to start playing American football in Spain]].",
       },
     },
   ],

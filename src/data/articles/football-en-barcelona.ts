@@ -41,7 +41,7 @@ export const footballEnBarcelona: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "lliga-catalana", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-09-13",
-  updatedAt: "2026-09-13",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-09-13",
@@ -113,6 +113,14 @@ export const footballEnBarcelona: Article = {
       text: {
         es: "Preparamos Annapolis con esta referencia en la cabeza: campos municipales, voluntarios y unos cientos de espectadores. Si el viaje se confirma, compararemos lo que veamos allí con esto, no con la NFL.",
         en: "We are planning Annapolis with this reference in mind: municipal pitches, volunteers and a few hundred spectators. If the trip is confirmed, we will compare what we see there with this, not with the NFL.",
+      },
+    },
+    {
+      type: "callout",
+      title: { es: "¿Quieres jugar?", en: "Want to play?" },
+      text: {
+        es: "Edades, licencia, material y cuándo apuntarse a un club: lo explicamos en [[link:articles/como-empezar-a-jugar-futbol-americano-espana|cómo empezar a jugar al fútbol americano en España]].",
+        en: "Ages, licence, equipment and when to join a club: it is all in [[link:articles/como-empezar-a-jugar-futbol-americano-espana|how to start playing American football in Spain]].",
       },
     },
   ],

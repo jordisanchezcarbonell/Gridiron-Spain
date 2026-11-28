@@ -32,7 +32,7 @@ export const futbolAmericanoMurcia: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -125,6 +125,14 @@ export const futbolAmericanoMurcia: Article = {
         { es: "Grupo y calendario de los Cobras en la LNFA 2 2026-27.", en: "The Cobras' 2026-27 LNFA 2 group and schedule." },
         { es: "Horarios de entrenamiento y cuotas, confirmados por el club.", en: "Training times and fees, confirmed by the club." },
       ],
+    },
+    {
+      type: "callout",
+      title: { es: "¿Quieres jugar?", en: "Want to play?" },
+      text: {
+        es: "Edades, licencia, material y cuándo apuntarse a un club: lo explicamos en [[link:articles/como-empezar-a-jugar-futbol-americano-espana|cómo empezar a jugar al fútbol americano en España]].",
+        en: "Ages, licence, equipment and when to join a club: it is all in [[link:articles/como-empezar-a-jugar-futbol-americano-espana|how to start playing American football in Spain]].",
+      },
     },
   ],
 };

@@ -53,12 +53,13 @@ export const ligaEspanolaFutbolAmericano: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "copa-espana", "spanish-flag-bowl", "lliga-catalana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-10-29",
+  updatedAt: "2026-11-28",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
   readingTimeMinutes: 7,
   sourceIds: [
+    "mefd-deporte-federado-2025",
     "fefa-competiciones",
     "fefa-palmares",
     "fefa-palmares-flag",
@@ -272,9 +273,16 @@ export const ligaEspanolaFutbolAmericano: Article = {
       pending: [
         { es: "Si los partidos de la LNFA 2026-27 se emitirán en televisión o en streaming, y dónde.", en: "Whether 2026-27 LNFA games will be shown on TV or streamed, and where." },
         { es: "Composición y grupos de la LNFA 2 2026-27.", en: "Teams and groups for LNFA 2 2026-27." },
-        { es: "Cuántos clubes y licencias federadas hay en total en España (la FEFA no publica la cifra en las páginas que hemos consultado).", en: "How many clubs and registered players there are in Spain in total (FEFA does not publish the figure on the pages we have checked)." },
         { es: "Sede de la Spanish Bowl XXXIII.", en: "Venue for Spanish Bowl XXXIII." },
       ],
+    },
+    {
+      type: "callout",
+      title: { es: "¿Quieres jugar?", en: "Want to play?" },
+      text: {
+        es: "La estadística oficial del Ministerio cuenta 127 clubes y 4.553 licencias de fútbol americano en 2025. [[src:mefd-deporte-federado-2025]] Cómo sumarte a uno está en [[link:articles/como-empezar-a-jugar-futbol-americano-espana|cómo empezar a jugar al fútbol americano en España]].",
+        en: "The Ministry's official statistics count 127 clubs and 4,553 American football licences in 2025. [[src:mefd-deporte-federado-2025]] How to join one is covered in [[link:articles/como-empezar-a-jugar-futbol-americano-espana|how to start playing American football in Spain]].",
+      },
     },
   ],
 };
