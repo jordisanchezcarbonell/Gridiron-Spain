@@ -72,8 +72,10 @@ export const branding = {
   accentAlt: "#1D7A8C",
   foreground: "#F5F7FA",
   muted: "#8B99AD",
-  // Gridiron Spain is the lead identity, per GRIDIRON-TIKTOK-06 §5.2.
-  wordmark: "GRIDIRON SPAIN",
+  // Primer Down is the lead identity again (editor's decision, 29-11-2026): the
+  // clips carry the same name as the site. Gridiron Spain was the lead brand
+  // from GRIDIRON-TIKTOK-06 §5.2 until then.
+  wordmark: "PRIMER DOWN",
   byline: "futbol americano en españa",
   handle: "primerdown.jordisanchezweb.es",
 } as const;
@@ -211,10 +213,10 @@ export const BUFFER_PUBLISHING_ENABLED = false as const;
  * a script approved under a previous brand can have just this sentence
  * refreshed on replay — it is our own template text, never model output.
  */
-export const ctaLine = "Lo seguimos en Gridiron Spain.";
+export const ctaLine = "Lo seguimos en Primer Down.";
 
 /** CTAs this project has used, newest last. */
 export const KNOWN_CTA_LINES = [
-  "Lo seguimos en Primer Down.",
   "Lo seguimos en Gridiron Spain.",
+  "Lo seguimos en Primer Down.",
 ] as const;

@@ -73,7 +73,7 @@ test("a frame carries background, branding, caption and progress in one image", 
   assert.ok(svg.includes("HISTORIA"), "kicker");
   assert.ok(svg.includes("2/5"), "beat numbering");
   assert.ok(svg.includes(branding.wordmark), "wordmark");
-  assert.equal(branding.wordmark, "GRIDIRON SPAIN", "Gridiron Spain is the lead identity");
+  assert.equal(branding.wordmark, "PRIMER DOWN", "Primer Down is the lead identity");
   assert.ok(svg.includes(branding.byline), "byline");
   assert.ok(svg.includes("Fuente: fefa.es"), "source credit on screen");
   assert.ok(svg.includes("Primera linea") && svg.includes("Segunda linea"), "both caption lines");

@@ -63,7 +63,7 @@ export const SCRIPT_SCHEMA = {
   },
 } as const;
 
-export const SYSTEM_PROMPT = `Escribes guiones de vídeo vertical para Primer Down, un proyecto editorial independiente sobre fútbol americano en España, firmado por Gridiron Spain.
+export const SYSTEM_PROMPT = `Escribes guiones de vídeo vertical para Primer Down, un proyecto editorial independiente sobre fútbol americano en España.
 
 Tu trabajo es convertir material ya investigado en un guion que una persona quiera escuchar entero. Escribes para el oído: alguien está mirando el móvil y te oye hablar.
 

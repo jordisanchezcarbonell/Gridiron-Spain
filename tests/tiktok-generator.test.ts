@@ -278,7 +278,7 @@ test("the scene list opens on a hook and lands on a conclusion plus the CTA", ()
   // Assert against the configured CTA, not a hard-coded brand, so a rebrand
   // does not silently leave this test asserting the old identity.
   assert.ok(scenes.at(-1)!.narration.endsWith(ctaLine));
-  assert.ok(ctaLine.includes("Gridiron Spain"), "the CTA names the lead brand");
+  assert.ok(ctaLine.includes("Primer Down"), "the CTA names the lead brand");
   assert.ok(scenes[0].padBeforeSec > 0 && scenes[0].padAfterSec > 0);
 });
 
@@ -702,7 +702,7 @@ test("an exact event match is caught before similarity is consulted", () => {
 
 test("the CTA is excluded from the narration fingerprint", () => {
   const scenes = toScenes({ hook: "Hook", beats: ["Beat."], conclusion: "Cierre", claims: [] });
-  assert.ok(!narrationOf(scenes).includes("Primer Down"));
+  assert.ok(!narrationOf(scenes).includes(ctaLine));
   assert.notEqual(fingerprintNarration(scenes), "");
 });
 

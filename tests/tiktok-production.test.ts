@@ -205,7 +205,7 @@ test("the hook is short enough to hold a viewer", () => {
 });
 
 test("only a known CTA is swapped on replay", () => {
-  assert.equal(refreshCta("Algo. Lo seguimos en Primer Down."), `Algo. ${ctaLine}`);
+  assert.equal(refreshCta("Algo. Lo seguimos en Gridiron Spain."), `Algo. ${ctaLine}`);
   assert.equal(refreshCta(`Algo. ${ctaLine}`), `Algo. ${ctaLine}`, "already current");
   assert.equal(
     refreshCta("Algo. Síguenos en otra parte."),
@@ -259,8 +259,8 @@ test("every graphic is our own geometry, needing no licence", () => {
 
 // --- branding -------------------------------------------------------------
 
-test("Gridiron Spain is the lead identity, and the CTA agrees with it", () => {
-  assert.equal(branding.wordmark, "GRIDIRON SPAIN");
-  assert.ok(ctaLine.includes("Gridiron Spain"), "the spoken CTA names the same brand");
-  assert.ok(!ctaLine.includes("Primer Down"), "and not the previous one");
+test("Primer Down is the lead identity, and the CTA agrees with it", () => {
+  assert.equal(branding.wordmark, "PRIMER DOWN");
+  assert.ok(ctaLine.includes("Primer Down"), "the spoken CTA names the same brand");
+  assert.ok(!ctaLine.includes("Gridiron Spain"), "and not the previous one");
 });
