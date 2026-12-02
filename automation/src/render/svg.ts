@@ -11,6 +11,7 @@
  */
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import type { Cue, TemplateId } from "../types";
 import { branding, safeArea, safeBox, typography, video } from "../config";
@@ -180,6 +181,71 @@ function textBlock(block: TextBlock, accent: string, panel: boolean): string {
   return out.join("\n");
 }
 
+/**
+ * Optional photo behind the frame, off unless TIKTOK_BG_IMAGE is set.
+ *
+ * The default render stays generated-only. A photo is an editor's explicit
+ * choice per clip, and it is declared as a media asset (see `backgroundAsset`)
+ * so the rights validator still refuses any licence that needs permission.
+ */
+export interface BackgroundPhoto {
+  path: string;
+  license: string;
+  rightsHolder: string;
+  sourceUrl?: string;
+  credit: string;
+}
+
+export function backgroundPhoto(env: NodeJS.ProcessEnv = process.env): BackgroundPhoto | undefined {
+  const file = env.TIKTOK_BG_IMAGE?.trim();
+  if (!file) return undefined;
+  const license = env.TIKTOK_BG_LICENSE?.trim() ?? "";
+  const rightsHolder = env.TIKTOK_BG_HOLDER?.trim() ?? "";
+  return {
+    path: file,
+    license,
+    rightsHolder,
+    sourceUrl: env.TIKTOK_BG_SOURCE?.trim() || undefined,
+    credit: rightsHolder ? `Foto: ${rightsHolder}${license ? ` (${license})` : ""}` : "",
+  };
+}
+
+let photoLayerCache: { key: string; svg: string } | undefined;
+
+/** The photo cropped to the frame, darkened so the type stays legible. */
+function photoLayer(): string {
+  const photo = backgroundPhoto();
+  if (!photo) return "";
+  if (photoLayerCache?.key === photo.path) return photoLayerCache.svg;
+
+  // Cropped and embedded once: librsvg will not load a file outside the SVG's
+  // own directory, and a 1080x1920 JPEG keeps each frame's SVG small.
+  const cropped = path.join(os.tmpdir(), `tiktok-bg-${process.pid}.jpg`);
+  execFileSync(
+    "ffmpeg",
+    [
+      "-y", "-hide_banner", "-loglevel", "error", "-i", photo.path,
+      "-vf", `scale=${video.width}:${video.height}:force_original_aspect_ratio=increase,crop=${video.width}:${video.height}`,
+      "-frames:v", "1", "-q:v", "4", cropped,
+    ],
+    { stdio: "pipe" },
+  );
+  const data = fs.readFileSync(cropped).toString("base64");
+  fs.rmSync(cropped, { force: true });
+
+  const creditY = video.height - safeArea.bottom + 250;
+  const svg = [
+    `  <image x="0" y="0" width="${video.width}" height="${video.height}" href="data:image/jpeg;base64,${data}"/>`,
+    `  <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="${branding.background}" opacity="0.58"/>`,
+    `  <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="url(#bgShade)"/>`,
+    photo.credit
+      ? `  <text x="${safeBox.x}" y="${creditY}" font-family="${typography.stack}" font-size="22" fill="${branding.muted}" opacity="0.8">${escapeXml(photo.credit)}</text>`
+      : "",
+  ].join("\n");
+  photoLayerCache = { key: photo.path, svg };
+  return svg;
+}
+
 function document(body: string): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${video.width}" height="${video.height}">
   <defs>
@@ -188,8 +254,15 @@ function document(body: string): string {
       <stop offset="60%" stop-color="${branding.background}"/>
       <stop offset="100%" stop-color="#070C16"/>
     </linearGradient>
+    <linearGradient id="bgShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05080F" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#05080F" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#05080F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#05080F" stop-opacity="0.8"/>
+    </linearGradient>
   </defs>
   <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="url(#bg)"/>
+${photoLayer()}
 ${body}
 </svg>
 `;

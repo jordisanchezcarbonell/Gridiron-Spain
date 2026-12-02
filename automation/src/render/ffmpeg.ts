@@ -27,7 +27,7 @@ import { createAligner, type AlignerId } from "../align";
 import { alignNarration, alignmentSidecar } from "../align/narration";
 import type { WordAligner } from "../align/types";
 import type { TtsProvider } from "../tts";
-import { frameSvg, rasterize, type FrameSpec } from "./svg";
+import { backgroundPhoto, frameSvg, rasterize, type FrameSpec } from "./svg";
 import { durationOf } from "./probe";
 
 function run(args: string[]): void {
@@ -367,7 +367,15 @@ export async function render(options: RenderOptions): Promise<RenderOutcome> {
  * what lets the rights validator pass without any written permission on file.
  */
 export function generatedAssets(): MediaAsset[] {
+  // A background photo is opt-in (TIKTOK_BG_IMAGE) and declared here with the
+  // licence the editor states, so the rights validator judges it like any
+  // other asset: only self-clearing licences pass without written permission.
+  const photo = backgroundPhoto();
+  const photoAssets: MediaAsset[] = photo
+    ? [{ path: photo.path, license: photo.license, rightsHolder: photo.rightsHolder, sourceUrl: photo.sourceUrl }]
+    : [];
   return [
+    ...photoAssets,
     { path: "generated:gradient-background", license: "generated", rightsHolder: "Gridiron Spain" },
     { path: "generated:field-motif", license: "generated", rightsHolder: "Gridiron Spain" },
     { path: "generated:brand-lockup", license: "generated", rightsHolder: "Gridiron Spain" },
