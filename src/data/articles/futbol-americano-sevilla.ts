@@ -7,14 +7,17 @@ const AI = "[[src:andaluciainformacion-blue-devils-2026]]";
 const EAGLES = "[[src:sevilla-eagles-web-2026]]";
 const FLAG = "[[src:fafa-and-copa-flag-2026]]";
 const DONDE = "[[src:fefa-donde-jugar-2026]]";
+const FINAL = "[[src:fafa-and-copa-final-acta-2026]]";
 
 /**
  * Guide to American football in Seville and Andalusia, from city and
  * federation pages read on 28-11-2026.
  *
- * The Copa de Andalucía final (Jerez Jaguars v Mairena Blue Devils) is played
- * on 29-11-2026: update the "copa" section with the result from the
- * Andalusian federation. No 2026-27 league was found for Sevilla Linces and
+ * The Copa de Andalucía final was played on 29-11-2026: Jerez Jaguars beat
+ * Mairena Blue Devils 33-6. The score and the quarter-by-quarter line come
+ * from the Andalusian federation's match record, read on 01-12-2026; no club
+ * or press report had been found by then, so nothing beyond that record is
+ * stated. No 2026-27 league was found for Sevilla Linces and
  * FEFA's LNFA 2 has no southern group this season; the guide says so rather
  * than guess why.
  */
@@ -50,24 +53,24 @@ export const futbolAmericanoSevilla: Article = {
   relatedCompetitionIds: ["lnfa-2"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-01",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-01",
   readingTimeMinutes: 5,
   sourceIds: [
     "imd-sevilla-san-antonio-drago", "sevilla-ayto-cesped-linces-2025", "linces-nfl-culture-2026",
     "fafa-and-copa-final-2026", "fafa-and-copa-2025-sede", "fafa-and-copa-flag-2026",
     "sevilla-eagles-web-2026", "andaluciainformacion-blue-devils-2026", "fefa-lnfa2-page-2026-27",
-    "fefa-donde-jugar-2026", "mefd-deporte-federado-2025",
+    "fefa-donde-jugar-2026", "mefd-deporte-federado-2025", "fafa-and-copa-final-acta-2026",
   ],
   content: [
     {
       type: "callout",
       title: { es: "Lo esencial", en: "The essentials" },
       text: {
-        es: `En la provincia hay dos clubes de tackle, Sevilla Linces en Torreblanca y Mairena Blue Devils en el Aljarafe, y clubes de flag como Sevilla Eagles. ${IMD} ${COPA} ${FLAG} Los Blue Devils juegan la final de la Copa de Andalucía este domingo 29 de noviembre a las 11:00 en Jerez. ${COPA}`,
-        en: `The province has two tackle clubs, Sevilla Linces in Torreblanca and Mairena Blue Devils in the Aljarafe, and flag clubs such as Sevilla Eagles. ${IMD} ${COPA} ${FLAG} The Blue Devils play the Copa de Andalucía final this Sunday 29 November at 11:00 in Jerez. ${COPA}`,
+        es: `En la provincia hay dos clubes de tackle, Sevilla Linces en Torreblanca y Mairena Blue Devils en el Aljarafe, y clubes de flag como Sevilla Eagles. ${IMD} ${COPA} ${FLAG} Los Blue Devils fueron subcampeones de la Copa de Andalucía de 2026: perdieron la final por 33-6 ante Jerez Jaguars el 29 de noviembre en Jerez. ${FINAL}`,
+        en: `The province has two tackle clubs, Sevilla Linces in Torreblanca and Mairena Blue Devils in the Aljarafe, and flag clubs such as Sevilla Eagles. ${IMD} ${COPA} ${FLAG} The Blue Devils were runners-up in the 2026 Copa de Andalucía: they lost the final 33-6 to Jerez Jaguars on 29 November in Jerez. ${FINAL}`,
       },
     },
 
@@ -96,12 +99,12 @@ export const futbolAmericanoSevilla: Article = {
       },
     },
 
-    { type: "heading", level: 2, id: "copa", text: { es: "Copa de Andalucía: final el 29 de noviembre", en: "Copa de Andalucía: final on 29 November" } },
+    { type: "heading", level: 2, id: "copa", text: { es: "Copa de Andalucía: Jerez Jaguars, campeón", en: "Copa de Andalucía: Jerez Jaguars are champions" } },
     {
       type: "paragraph",
       text: {
-        es: `Cuatro equipos han jugado la Copa de Andalucía de 2026. Los Blue Devils ganaron su semifinal por 33-0 a Granada Lions en Mairena, y Jerez Jaguars venció 39-9 a Almería Barbarians en Viator (Almería). La final entre Jaguars y Blue Devils es el domingo 29 de noviembre a las 11:00 en la Pradera de Chapín, en Jerez de la Frontera. ${COPA}`,
-        en: `Four teams have played the 2026 Copa de Andalucía. The Blue Devils won their semi-final 33-0 against Granada Lions in Mairena, and Jerez Jaguars beat Almería Barbarians 39-9 in Viator (Almería). The final between the Jaguars and the Blue Devils is on Sunday 29 November at 11:00 at Pradera de Chapín, in Jerez de la Frontera. ${COPA}`,
+        es: `Cuatro equipos han jugado la Copa de Andalucía de 2026. Los Blue Devils ganaron su semifinal por 33-0 a Granada Lions en Mairena, y Jerez Jaguars venció 39-9 a Almería Barbarians en Viator (Almería). ${COPA} La final se jugó el domingo 29 de noviembre en el Complejo Deportivo Chapín, en Jerez de la Frontera, y la ganaron los Jaguars por 33-6. Los Blue Devils anotaron sus seis puntos en el primer cuarto; los Jaguars puntuaron en los cuatro (13, 6, 7 y 7). ${FINAL}`,
+        en: `Four teams have played the 2026 Copa de Andalucía. The Blue Devils won their semi-final 33-0 against Granada Lions in Mairena, and Jerez Jaguars beat Almería Barbarians 39-9 in Viator (Almería). ${COPA} The final was played on Sunday 29 November at the Complejo Deportivo Chapín, in Jerez de la Frontera, and the Jaguars won it 33-6. The Blue Devils scored their six points in the first quarter; the Jaguars scored in all four (13, 6, 7 and 7). ${FINAL}`,
       },
     },
 
