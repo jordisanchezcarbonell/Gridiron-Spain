@@ -85,6 +85,11 @@ export const typography = {
   /** Hook headline, and how small it may shrink to fit a long compound word. */
   hookSize: 86,
   hookMinSize: 56,
+  /**
+   * The hook card is also the clip's cover. Below this size the headline is
+   * hard to read on the profile grid, so the evaluator warns about it.
+   */
+  hookCoverMinSize: 70,
   /** Body captions. */
   captionSize: 62,
   captionMinSize: 46,
@@ -213,10 +218,12 @@ export const BUFFER_PUBLISHING_ENABLED = false as const;
  * a script approved under a previous brand can have just this sentence
  * refreshed on replay — it is our own template text, never model output.
  */
-export const ctaLine = "Lo seguimos en Primer Down.";
+export const ctaLine = "Síguenos para más historias en Primer Down.";
 
 /** CTAs this project has used, newest last. */
 export const KNOWN_CTA_LINES = [
   "Lo seguimos en Gridiron Spain.",
   "Lo seguimos en Primer Down.",
+  // Asks for the follow (5-12-2026): thousands of plays, four followers.
+  "Síguenos para más historias en Primer Down.",
 ] as const;

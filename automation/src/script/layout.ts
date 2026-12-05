@@ -63,6 +63,18 @@ export function fitHook(text: string): FittedText {
   return fitText(text, typography.hookSize, typography.hookMinSize, captions.hookMaxLines);
 }
 
+/**
+ * True when a hook fits on a single card at cover size or larger.
+ *
+ * A hook that fails this still renders: it shrinks towards `hookMinSize` and,
+ * past that, is split across two cards, so the cover shows half a sentence.
+ */
+export function hookFitsCover(text: string): boolean {
+  const fitted = fitText(text, typography.hookSize, typography.hookCoverMinSize, captions.hookMaxLines);
+  const width = charsPerLine(fitted.fontSize);
+  return fitted.lines.length <= captions.hookMaxLines && fitted.lines.every((l) => l.length <= width);
+}
+
 /** Fits a body or outro caption. */
 export function fitCaption(text: string): FittedText {
   return fitText(text, typography.captionSize, typography.captionMinSize, captions.maxLines);

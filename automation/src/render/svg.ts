@@ -104,9 +104,19 @@ function kickerRow(spec: FrameSpec, beatLabel?: string): string {
   return parts.join("\n");
 }
 
+/**
+ * Baseline of the wordmark. The lockup's last line sits 86px lower, so this
+ * keeps the whole lockup inside the safe box.
+ *
+ * It used to start 120px *below* the safe box, inside the band TikTok covers
+ * with the caption and username. On the profile grid, which crops the frame to
+ * 3:4, that put the wordmark under the view counter.
+ */
+export const brandLockupBaseY = video.height - safeArea.bottom - 96;
+
 /** Brand lockup, kept above the bottom safe area. */
 function brandLockup(accent: string): string {
-  const baseY = video.height - safeArea.bottom + 120;
+  const baseY = brandLockupBaseY;
   return `  <rect x="${safeBox.x}" y="${baseY - 58}" width="64" height="6" fill="${accent}"/>
   <text x="${safeBox.x}" y="${baseY}" font-family="${typography.stack}" font-weight="bold" font-size="${typography.wordmarkSize}" fill="${branding.foreground}" letter-spacing="6">${escapeXml(branding.wordmark)}</text>
   <text x="${safeBox.x}" y="${baseY + 44}" font-family="${typography.stack}" font-size="${typography.metaSize}" fill="${branding.muted}" letter-spacing="1">${escapeXml(branding.byline)}</text>

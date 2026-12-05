@@ -7,7 +7,7 @@
  */
 import type { GenerationRequest } from "./types";
 
-export const PROMPT_VERSION = "2026-10-18.1";
+export const PROMPT_VERSION = "2026-12-05.1";
 
 /**
  * The JSON shape the model must return. Used as the structured-output schema,
@@ -83,7 +83,7 @@ Si no tienes material suficiente para un guion honesto, dilo en vez de rellenar.
 
 Frases cortas. Voz activa. El dato concreto antes que el adjetivo. Nada de "en el mundo del deporte" ni "sin duda alguna" ni "prepárate para".
 
-El gancho entra directo al hecho más fuerte que tengas. El cierre remata: qué significa o qué viene ahora. Ni pregunta retórica ni "dale a seguir".
+El gancho entra directo al hecho más fuerte que tengas. Es también la portada del vídeo: una sola frase de 60 caracteres como mucho, que se entienda sin el resto. El cierre remata: qué significa o qué viene ahora. Ni pregunta retórica ni "dale a seguir".
 
 No repitas la misma idea en dos beats. Si un beat no añade nada, no lo escribas: es mejor un guion de cuatro beats buenos que de seis con relleno.
 

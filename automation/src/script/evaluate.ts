@@ -18,6 +18,8 @@ import {
   numericMentions,
 } from "./numeric";
 import { sentences } from "./build";
+import { hookFitsCover } from "./layout";
+import { typography } from "../config";
 
 export type EvaluationDimension = "editorial" | "language" | "structure" | "grounding";
 
@@ -106,6 +108,13 @@ function evaluateStructure(script: VideoScript, wordsPerMinute: number): Evaluat
         dimension: "structure",
         severity: "warning",
         message: `the hook runs ${hookSec.toFixed(1)}s; a hook should land in under 6s`,
+      });
+    }
+    if (!hookFitsCover(hook.caption || hook.narration)) {
+      out.push({
+        dimension: "structure",
+        severity: "warning",
+        message: `the hook does not fit one card at ${typography.hookCoverMinSize}px; the cover will be hard to read on the profile grid`,
       });
     }
     if (sentences(hook.narration).length > 2) {
