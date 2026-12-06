@@ -333,6 +333,11 @@ export function frameSvg(cue: Cue, spec: FrameSpec, entry: EntryProgress = { t: 
         `  <text x="${safeBox.centerX}" y="${(centerY + 170).toFixed(0)}" font-family="${typography.stack}" font-size="${typography.sourceSize}" fill="${branding.muted}" text-anchor="middle">${escapeXml(spec.sourceLabel)}</text>`,
       );
     }
+    // The address, large: a caption link is not clickable on TikTok, so the
+    // closing card is where a viewer can read where the rest of the story is.
+    animated.push(
+      `  <text x="${safeBox.centerX}" y="${(centerY + 270).toFixed(0)}" font-family="${typography.stack}" font-weight="bold" font-size="${typography.linkSize}" fill="${spec.accent}" text-anchor="middle">${escapeXml(branding.handle)}</text>`,
+    );
   } else {
     parts.push(kickerRow(spec, beatLabel));
 

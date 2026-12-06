@@ -17,7 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { RenderResult, VideoScript } from "../types";
-import { BUFFER_PUBLISHING_ENABLED } from "../config";
+import { branding, BUFFER_PUBLISHING_ENABLED } from "../config";
 
 /** The payload a Buffer MCP `create_post` call would receive. */
 export interface BufferDraft {
@@ -50,7 +50,7 @@ export class PublishingDisabledError extends Error {
 /** Caption text. Facts come from the script; nothing new is written here. */
 export function buildCaption(script: VideoScript): string {
   const hashtags = ["#futbolamericano", "#primerdown", script.format === "news" ? "#noticias" : "#historia"];
-  return [script.title, "", hashtags.join(" ")].join("\n");
+  return [script.title, "", `Más en ${branding.handle}`, "", hashtags.join(" ")].join("\n");
 }
 
 /** Builds the draft a reviewer can inspect. Pure: no network, no credentials. */

@@ -97,6 +97,8 @@ export const typography = {
   wordmarkSize: 44,
   metaSize: 28,
   sourceSize: 30,
+  /** The site address on the closing card: TikTok has no clickable link, so it must be readable. */
+  linkSize: 46,
   lineHeightRatio: 1.22,
 } as const;
 
