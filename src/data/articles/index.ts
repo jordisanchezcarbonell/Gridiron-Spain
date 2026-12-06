@@ -52,6 +52,7 @@ import { collegeFootballEspanaDondeVer } from "./college-football-espana-donde-v
 import { comoEmpezarAJugar } from "./como-empezar-a-jugar";
 import { futbolAmericanoZaragoza } from "./futbol-americano-zaragoza";
 import { futbolAmericanoSevilla } from "./futbol-americano-sevilla";
+import { cfp2026Cuadro } from "./cfp-2026-cuadro";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -111,4 +112,5 @@ export const articles: Article[] = [
   comoEmpezarAJugar,
   futbolAmericanoZaragoza,
   futbolAmericanoSevilla,
+  cfp2026Cuadro,
 ];
