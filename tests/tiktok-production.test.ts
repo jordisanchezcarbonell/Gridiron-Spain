@@ -75,7 +75,7 @@ test("urgency language is refused when the source cannot support it", () => {
 // --- approved-script replay ----------------------------------------------
 
 async function approvedFixture(dir: string) {
-  const item = collectItems(["news"]).find((i) => i.slug.startsWith("florida"));
+  const item = collectItems(["news"], "2026-10-02").find((i) => i.slug.startsWith("florida"));
   assert.ok(item);
   const spec = FORMATS[item.format];
   const outcome = await new TemplateScriptGenerator(() => "2026-01-01").generate({

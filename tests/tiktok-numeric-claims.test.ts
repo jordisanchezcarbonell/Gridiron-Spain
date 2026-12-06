@@ -22,8 +22,9 @@ import { tts } from "../automation/src/config";
 
 /** The real radar item, unmodified. */
 function floridaRequest(): GenerationRequest {
-  const item = collectItems(["news"]).find((i) => i.slug.startsWith("florida"));
-  assert.ok(item, "the Florida briefing item must still be in research/daily");
+  // Pinned to its briefing: a later story about Florida would otherwise be picked instead.
+  const item = collectItems(["news"], "2026-10-02").find((i) => i.slug.startsWith("florida"));
+  assert.ok(item, "the Florida briefing item must still be in research/daily/2026-10-02.md");
   const spec = FORMATS[item.format];
   return {
     item,

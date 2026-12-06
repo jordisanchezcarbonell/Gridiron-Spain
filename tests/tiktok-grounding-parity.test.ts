@@ -31,8 +31,9 @@ import { isRepairable, repairRequest } from "../automation/src/script/repair";
 import { tts } from "../automation/src/config";
 
 function floridaItem() {
-  const item = collectItems(["news"]).find((i) => i.slug.startsWith("florida"));
-  assert.ok(item, "the Florida briefing item must still be in research/daily");
+  // Pinned to its briefing: a later story about Florida would otherwise be picked instead.
+  const item = collectItems(["news"], "2026-10-02").find((i) => i.slug.startsWith("florida"));
+  assert.ok(item, "the Florida briefing item must still be in research/daily/2026-10-02.md");
   return item;
 }
 
