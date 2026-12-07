@@ -6,10 +6,10 @@ import assert from "node:assert/strict";
 
 import type { RadarItem } from "../automation/src/types";
 import type { GenerationRequest } from "../automation/src/script/generator/types";
-import { assemble, evidenceFor, toScenes, type RawScript } from "../automation/src/script/generator/assemble";
+import { assemble, estimateClipSeconds, evidenceFor, toScenes, type RawScript } from "../automation/src/script/generator/assemble";
 import { closingQuestionProblem, questionsIn } from "../automation/src/script/question";
 import { evaluate } from "../automation/src/script/evaluate";
-import { SCRIPT_SCHEMA, SYSTEM_PROMPT, buildUserPrompt } from "../automation/src/script/generator/prompt";
+import { SCRIPT_SCHEMA, SYSTEM_PROMPT, buildUserPrompt, wordBudget } from "../automation/src/script/generator/prompt";
 import { FORMATS } from "../automation/src/formats";
 import { ctaLine, tts } from "../automation/src/config";
 
@@ -201,4 +201,55 @@ test("the prompt asks for the question, optional, and separates the two hooks", 
   const explainer = buildUserPrompt({ ...request(), item: explainerItem });
   assert.match(explainer, /sin resolverlo/);
   assert.match(explainer, /Un solo arco/);
+});
+
+test("the word budget leaves room for the card pauses and the appended CTA", () => {
+  for (const format of ["news", "explainer"] as const) {
+    const spec = FORMATS[format];
+    const req: GenerationRequest = {
+      ...request(),
+      item: { ...item(), format },
+      minDurationSec: spec.minDurationSec,
+      maxDurationSec: spec.maxDurationSec,
+      targetDurationSec: spec.targetDurationSec,
+    };
+    const budget = wordBudget(req);
+    assert.ok(budget.min < budget.target && budget.target <= budget.max, format);
+
+    const word = (n: number) => Array.from({ length: n }, () => "palabra").join(" ");
+    // Worst case for the ceiling: every beat used and no question, so the CTA is appended.
+    const beats = spec.maxBodyBeats;
+    const per = Math.floor((budget.max - 2) / beats);
+    const longest = toScenes({
+      hook: "Gancho",
+      beats: [...Array.from({ length: beats - 1 }, () => word(per)), word(budget.max - 2 - per * (beats - 1))],
+      conclusion: "Cierre",
+      claims: [],
+    });
+    assert.ok(estimateClipSeconds(longest, tts.rate) <= spec.maxDurationSec, `${format} ceiling fits`);
+
+    // Best case for the floor: one beat and a question, so no CTA.
+    const shortest = toScenes({
+      hook: "Gancho",
+      beats: [word(budget.min - 4)],
+      conclusion: "Cierre",
+      question: "¿Qué opinas?",
+      claims: [],
+    });
+    assert.ok(estimateClipSeconds(shortest, tts.rate) >= spec.minDurationSec, `${format} floor fits`);
+  }
+
+  // The old conversion handed an explainer 104 words for a 45s band.
+  const explainer = wordBudget({
+    ...request(),
+    item: { ...item(), format: "explainer" },
+    minDurationSec: 30,
+    maxDurationSec: 45,
+    targetDurationSec: 35,
+  });
+  assert.ok(explainer.max < 95, `explainer ceiling is ${explainer.max}`);
+});
+
+test("the prompt tells the model to keep the exact scope of a figure", () => {
+  assert.match(SYSTEM_PROMPT, /matiz o la condición exacta de cada cifra/);
 });
