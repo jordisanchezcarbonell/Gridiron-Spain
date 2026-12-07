@@ -415,7 +415,7 @@ export async function runPipeline(options: PipelineOptions): Promise<PipelineRes
     });
     // The opening and closing fades are legitimately dark, so they are excluded
     // from the blank-picture measurement.
-    const probe = probeRender(outcome.videoPath, motion.openFadeSec, motion.closeFadeSec);
+    const probe = probeRender(outcome.videoPath, 0, motion.closeFadeSec);
     const post = report([
       ...pre.warnings,
       ...pendingWarnings,
@@ -796,7 +796,7 @@ export async function renderApproved(options: RenderApprovedOptions): Promise<Pi
     aligner: options.aligner,
     refreshAlignment: options.refreshAlignment,
   });
-  const probe = probeRender(outcome.videoPath, motion.openFadeSec, motion.closeFadeSec);
+  const probe = probeRender(outcome.videoPath, 0, motion.closeFadeSec);
   const post = report([
     ...pre.warnings,
     ...validateOutput(script, probe),

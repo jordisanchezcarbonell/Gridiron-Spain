@@ -180,8 +180,11 @@ export const motion = {
   transitionSec: 0.2,
   /** How long a card's caption takes to settle into place. */
   entrySec: 0.32,
-  /** Fade from/to black at the clip edges. */
-  openFadeSec: 0.4,
+  /**
+   * Fade to black at the end. There is no fade *from* black (8-12-2026): the
+   * first frame is the cover on the profile grid and the half second in which
+   * a viewer decides to stay, so the hook is on screen, whole, from frame 0.
+   */
   closeFadeSec: 0.5,
 } as const;
 

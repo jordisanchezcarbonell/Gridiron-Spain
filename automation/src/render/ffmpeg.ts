@@ -281,7 +281,7 @@ export async function render(options: RenderOptions): Promise<RenderOutcome> {
   cues.forEach((cue, i) => {
     const stem = String(i + 1).padStart(3, "0");
     const cueSeconds = Math.max(0.3, cue.endSec - cue.startSec);
-    const animated = Math.min(entryFrames, Math.floor(cueSeconds * video.fps) - 1);
+    const animated = entryFrameCount(i, cueSeconds, entryFrames);
 
     for (let f = 0; f < animated; f++) {
       const png = rasterize(
@@ -309,19 +309,13 @@ export async function render(options: RenderOptions): Promise<RenderOutcome> {
   fs.writeFileSync(listPath, `${listLines.join("\n")}\n`, "utf8");
 
   const videoPath = path.join(outDir, `${script.slug}.mp4`);
-  const fadeOutStart = Math.max(0, totalSec - motion.closeFadeSec);
   run([
     "-y", "-hide_banner", "-loglevel", "error",
     "-f", "concat", "-safe", "0", "-i", listPath,
     "-i", narrationPath,
     "-i", srtPath,
     "-map", "0:v", "-map", "1:a", "-map", "2:s",
-    "-vf", [
-      `fps=${video.fps}`,
-      `fade=t=in:st=0:d=${motion.openFadeSec}`,
-      `fade=t=out:st=${fadeOutStart.toFixed(3)}:d=${motion.closeFadeSec}`,
-      "format=yuv420p",
-    ].join(","),
+    "-vf", videoFilters(totalSec).join(","),
     "-c:v", "libx264",
     "-preset", "medium",
     "-crf", "20",
@@ -385,5 +379,26 @@ export function generatedAssets(): MediaAsset[] {
     // no broadcast stills, so nothing here needs a licence.
     { path: "generated:scoreboard", license: "generated", rightsHolder: "Gridiron Spain" },
     { path: "generated:rank-ladder", license: "generated", rightsHolder: "Gridiron Spain" },
+  ];
+}
+
+/**
+ * Frames a cue spends animating in before it holds.
+ *
+ * The first cue gets none. It is the hook: frame 0 is the cover on the profile
+ * grid, and a caption still fading in there is a cover nobody can read.
+ */
+export function entryFrameCount(cueIndex: number, cueSeconds: number, entryFrames: number): number {
+  if (cueIndex === 0) return 0;
+  return Math.max(0, Math.min(entryFrames, Math.floor(cueSeconds * video.fps) - 1));
+}
+
+/** The video filter chain. It closes on a fade to black and opens on none. */
+export function videoFilters(totalSec: number): string[] {
+  const fadeOutStart = Math.max(0, totalSec - motion.closeFadeSec);
+  return [
+    `fps=${video.fps}`,
+    `fade=t=out:st=${fadeOutStart.toFixed(3)}:d=${motion.closeFadeSec}`,
+    "format=yuv420p",
   ];
 }

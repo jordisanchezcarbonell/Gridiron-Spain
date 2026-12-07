@@ -46,3 +46,14 @@ test("the closing card shows the site address large, and only the closing card",
   const hook = frameSvg({ ...cue, kind: "hook" }, spec);
   assert.equal(hook.includes(large), false, "the cover stays clean");
 });
+
+test("the hook is on screen, whole, from the first frame", async () => {
+  const { entryFrameCount, videoFilters } = await import("../automation/src/render/ffmpeg");
+  assert.equal(entryFrameCount(0, 4, 10), 0, "the first card does not animate in");
+  assert.equal(entryFrameCount(1, 4, 10), 10, "later cards still do");
+  assert.equal(entryFrameCount(1, 0.2, 10), 5, "a short card animates for less than it lasts");
+
+  const filters = videoFilters(30);
+  assert.ok(!filters.some((f) => f.includes("fade=t=in")), "no fade from black over the cover");
+  assert.ok(filters.some((f) => f.startsWith("fade=t=out:st=29.500")), "the clip still closes on a fade");
+});
