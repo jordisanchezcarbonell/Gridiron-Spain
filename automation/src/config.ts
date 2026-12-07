@@ -32,7 +32,7 @@ export const video = {
   minDurationSec: 20,
   /**
    * Below this a clip is broken, not merely short, and is always rejected.
-   * The format bands (NEWS 20-45s, EXPLAINER 30-75s) sit above it.
+   * The format bands (NEWS 20-45s, EXPLAINER 30-45s) sit above it.
    */
   absoluteMinDurationSec: 15,
 } as const;

@@ -7,7 +7,7 @@
  */
 import type { GenerationRequest } from "./types";
 
-export const PROMPT_VERSION = "2026-12-05.1";
+export const PROMPT_VERSION = "2026-12-07.2";
 
 /**
  * The JSON shape the model must return. Used as the structured-output schema,
@@ -21,7 +21,7 @@ export const SCRIPT_SCHEMA = {
     hook: {
       type: "string",
       description:
-        "Opening line, spoken first. One sentence. States what happened or poses the question the clip answers. No preamble and no greeting.",
+        "Opening line, spoken first. One sentence. NEWS: the fact itself. EXPLAINER: the contrast or turn in the evidence, with its resolution held back for the beats. No preamble and no greeting.",
     },
     beats: {
       type: "array",
@@ -35,6 +35,11 @@ export const SCRIPT_SCHEMA = {
       type: "string",
       description:
         "Closing line that lands the clip. States the takeaway or what happens next. Never a question, never a call to subscribe.",
+    },
+    question: {
+      type: "string",
+      description:
+        "Optional. One opinion or choice question, spoken after the conclusion, that anyone can answer without knowing the sport. Opens with ¿ and closes with ?. No numbers and no name the evidence does not mention. Omit it when no honest one fits.",
     },
     claims: {
       type: "array",
@@ -83,9 +88,17 @@ Si no tienes material suficiente para un guion honesto, dilo en vez de rellenar.
 
 Frases cortas. Voz activa. El dato concreto antes que el adjetivo. Nada de "en el mundo del deporte" ni "sin duda alguna" ni "prepárate para".
 
-El gancho entra directo al hecho más fuerte que tengas. Es también la portada del vídeo: una sola frase de 60 caracteres como mucho, que se entienda sin el resto. El cierre remata: qué significa o qué viene ahora. Ni pregunta retórica ni "dale a seguir".
+El gancho es también la portada del vídeo: una sola frase de 60 caracteres como mucho, que se entienda sin el resto. Cómo entra depende del formato, y te lo digo en cada encargo. En ningún caso se gana tensión añadiendo algo que la evidencia no diga: si el material no tiene un contraste, entra por el hecho y ya está.
 
-No repitas la misma idea en dos beats. Si un beat no añade nada, no lo escribas: es mejor un guion de cuatro beats buenos que de seis con relleno.
+Cuando la evidencia tenga un vínculo real con algo que conoce quien no sigue este deporte (la NFL, el Bernabéu, un club o un nombre famoso), entra por ahí. Si no lo tiene, no lo fuerces ni lo traigas de fuera.
+
+Un guion cuenta una sola historia. No resumas todo el material: elige el hilo más fuerte y deja fuera lo demás, aunque sea cierto. Un guion atropellado es peor que uno que se calla cosas.
+
+El cierre remata: qué significa o qué viene ahora. No es una pregunta ni un "dale a seguir".
+
+Después del cierre puedes dejar una pregunta en \`question\`, para que la gente comente. Será lo último que se oiga. Tiene que poder contestarla cualquiera, sepa o no de fútbol americano: una opinión ("¿Crees que…?") o una elección ("¿Con cuál te quedas…?"). Nunca una pregunta de conocimiento ("¿Lo sabías?", "¿Conocías a…?", "¿Te suenan…?"): la respuesta de casi todos es "no" y nadie comenta eso. La pregunta no afirma nada: sin cifras y sin nombres que no estén en la evidencia. Si no sale una pregunta honesta, no pongas ninguna.
+
+No repitas la misma idea en dos beats. Si un beat no añade nada, no lo escribas: es mejor un guion de tres beats buenos que de cinco con relleno.
 
 ## Idioma
 
@@ -102,8 +115,8 @@ export function buildUserPrompt(request: GenerationRequest): string {
 
   const formatBrief =
     item.format === "news"
-      ? "Formato NEWS: una noticia de ahora. Entra por el hecho más reciente y cierra con lo que está en juego."
-      : "Formato EXPLAINER: una historia o curiosidad. Entra por el detalle que engancha y cierra con por qué importa.";
+      ? "Formato NEWS: una noticia de ahora. El gancho es el hecho: el marcador, el fichaje, lo que ha pasado. Cierra con lo que está en juego."
+      : "Formato EXPLAINER: una historia o curiosidad. El gancho es la contradicción o el giro más llamativo que haya en la evidencia, sin resolverlo: el desenlace llega en el segundo o tercer beat, no en la primera frase. Un solo arco, de principio a fin. Cierra con por qué importa.";
 
   const evidenceBlock = evidence
     .map((e) => `[${e.index}] ${e.text}\n    (origen: ${e.origin})`)

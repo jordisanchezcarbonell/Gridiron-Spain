@@ -20,6 +20,7 @@ import {
 import { sentences } from "./build";
 import { hookFitsCover } from "./layout";
 import { typography } from "../config";
+import { closingQuestionProblem, questionsIn } from "./question";
 
 export type EvaluationDimension = "editorial" | "language" | "structure" | "grounding";
 
@@ -221,6 +222,15 @@ function evaluateEditorial(pkg: EditorialPackage): EvaluationFinding[] {
       severity: "warning",
       message: `${inferences.length} of ${pkg.claims.length} claims are inference rather than sourced fact`,
     });
+  }
+
+  // The closing question is not a claim, so nothing else audits it. Judged on
+  // the finished narration, not on what the generator says it wrote.
+  const outro = pkg.script.scenes.find((s) => s.kind === "outro");
+  const grounding = [pkg.script.title, ...pkg.evidence.map((e) => e.text)];
+  for (const question of questionsIn(outro?.narration ?? "")) {
+    const problem = closingQuestionProblem(question, grounding);
+    if (problem) out.push({ dimension: "editorial", severity: "error", message: problem });
   }
 
   // The hook has to actually be about the story.

@@ -259,6 +259,7 @@ function coerce(value: unknown): RawScript | undefined {
   return {
     hook: v.hook,
     conclusion: v.conclusion,
+    ...(typeof v.question === "string" && v.question.trim() ? { question: v.question } : {}),
     beats: v.beats.filter((b): b is string => typeof b === "string"),
     claims: v.claims
       .filter((c): c is Record<string, unknown> => Boolean(c) && typeof c === "object")

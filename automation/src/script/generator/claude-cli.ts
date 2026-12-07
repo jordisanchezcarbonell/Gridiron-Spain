@@ -525,7 +525,13 @@ function coerce(value: unknown): CoercionResult {
   if (claims.length === 0) return { diagnosis: "declares no usable claims" };
 
   return {
-    script: { hook: v.hook as string, conclusion: v.conclusion as string, beats, claims },
+    script: {
+      hook: v.hook as string,
+      conclusion: v.conclusion as string,
+      ...(typeof v.question === "string" && v.question.trim() ? { question: v.question } : {}),
+      beats,
+      claims,
+    },
     diagnosis: "ok",
   };
 }

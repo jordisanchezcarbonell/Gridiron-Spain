@@ -64,9 +64,11 @@ export const FORMATS: Record<ClipFormat, FormatSpec> = {
     template: "explainer",
     label: "EXPLAINER — curiosidades e historias",
     source: "research/**/*.md (long-form research, excluding daily)",
-    targetDurationSec: 50,
+    // 30-45s (7-12-2026): at 50-75s the stories plateaued at ~700 plays. One
+    // arc per clip, told short, rather than the whole research file.
+    targetDurationSec: 35,
     minDurationSec: 30,
-    maxDurationSec: 75,
+    maxDurationSec: 45,
     maxBodyBeats: 5,
     wordsPerBeat: 20,
     kicker: "HISTORIA",

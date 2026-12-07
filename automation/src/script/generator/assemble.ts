@@ -7,6 +7,7 @@
 import crypto from "node:crypto";
 import type { Scene, VideoScript } from "../../types";
 import { ctaLine, timing } from "../../config";
+import { closingQuestionProblem } from "../question";
 import { formatSpec } from "../../formats";
 import { generatedAssets } from "../../render/ffmpeg";
 import { sentences } from "../build";
@@ -29,6 +30,8 @@ export interface RawScript {
   hook: string;
   beats: string[];
   conclusion: string;
+  /** Optional opinion question spoken after the conclusion. Never a claim. */
+  question?: string;
   claims: Claim[];
 }
 
@@ -149,6 +152,20 @@ export function checkGrounding(claims: Claim[], request: GenerationRequest): Gro
   return problems;
 }
 
+/**
+ * The closing card: the conclusion, then either the question or the fixed CTA.
+ *
+ * Never both (7-12-2026): a question is only worth asking if it is the last
+ * thing heard, and asking for the follow after it talks over the reply. A clip
+ * with no question still closes on the CTA, at the end of the line, which is
+ * where replaying an approved script looks for it.
+ */
+function outroText(raw: RawScript): string {
+  const conclusion = raw.conclusion.trim().replace(/[.!?…]?$/, ".");
+  const question = raw.question?.replace(/\s+/g, " ").trim();
+  return `${conclusion} ${question || ctaLine}`;
+}
+
 /** Builds the scene list the renderer consumes. */
 export function toScenes(raw: RawScript): Scene[] {
   const beats = raw.beats.map((b) => b.trim()).filter(Boolean);
@@ -174,8 +191,8 @@ export function toScenes(raw: RawScript): Scene[] {
     {
       id: "outro",
       kind: "outro" as const,
-      narration: `${raw.conclusion.trim().replace(/[.!?…]?$/, ".")} ${ctaLine}`,
-      caption: `${raw.conclusion.trim().replace(/[.!?…]?$/, ".")} ${ctaLine}`,
+      narration: outroText(raw),
+      caption: outroText(raw),
       padBeforeSec: 0,
       padAfterSec: timing.outroHoldSec,
     },
@@ -222,6 +239,16 @@ export function assemble(options: AssembleOptions): GenerationOutcome {
   const structural = validateRaw(raw);
   if (structural) {
     return { ok: false, reason: "malformed-output", detail: structural, usage: usage ?? undefined };
+  }
+
+  if (raw.question?.trim()) {
+    const problem = closingQuestionProblem(raw.question, [
+      item.title,
+      ...request.evidence.map((e) => e.text),
+    ]);
+    if (problem) {
+      return { ok: false, reason: "malformed-output", detail: problem, usage: usage ?? undefined };
+    }
   }
 
   const grounding = checkGrounding(raw.claims, request);

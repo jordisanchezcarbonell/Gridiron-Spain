@@ -288,7 +288,7 @@ test("the formats carry the requested bands", () => {
   assert.equal(FORMATS.news.minDurationSec, 20);
   assert.equal(FORMATS.news.maxDurationSec, 45);
   assert.equal(FORMATS.explainer.minDurationSec, 30);
-  assert.equal(FORMATS.explainer.maxDurationSec, 75);
+  assert.equal(FORMATS.explainer.maxDurationSec, 45);
 });
 
 test("duration estimation counts narration plus the renderer's padding", () => {

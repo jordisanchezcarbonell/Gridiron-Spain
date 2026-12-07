@@ -109,7 +109,7 @@ test("the two templates are visually distinguishable", () => {
   assert.equal(FORMATS.news.minDurationSec, 20);
   assert.equal(FORMATS.news.maxDurationSec, 45);
   assert.equal(FORMATS.explainer.minDurationSec, 30);
-  assert.equal(FORMATS.explainer.maxDurationSec, 75);
+  assert.equal(FORMATS.explainer.maxDurationSec, 45);
   for (const spec of Object.values(FORMATS)) {
     assert.ok(spec.minDurationSec < spec.targetDurationSec);
     assert.ok(spec.targetDurationSec < spec.maxDurationSec);
@@ -288,9 +288,9 @@ test("a clip outside its format band is an error in both directions", () => {
     "error",
   );
 
-  // EXPLAINER: 30-75s.
+  // EXPLAINER: 30-45s.
   assert.equal(
-    validateOutput(script({ format: "explainer" }), probe({ durationSec: 60 })).find(
+    validateOutput(script({ format: "explainer" }), probe({ durationSec: 40 })).find(
       (i) => i.rule === "duration",
     ),
     undefined,
@@ -302,7 +302,7 @@ test("a clip outside its format band is an error in both directions", () => {
     "error",
   );
   assert.equal(
-    validateOutput(script({ format: "explainer" }), probe({ durationSec: 80 })).find(
+    validateOutput(script({ format: "explainer" }), probe({ durationSec: 50 })).find(
       (i) => i.rule === "duration",
     )?.severity,
     "error",
