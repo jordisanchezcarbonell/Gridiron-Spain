@@ -1,6 +1,9 @@
 /**
- * Read-only parser for the long-form research corpus (`research/**`, excluding
- * `research/daily/` which the briefing parser owns).
+ * Read-only parser for long-form research documents.
+ *
+ * By default it reads `research/stories/` and nothing else: the explainer
+ * format is cut only from stories written to be told. The reference sheets in
+ * the rest of `research/` are never a fallback when the stories run out.
  *
  * These files already carry the contract the curiosities format needs in their
  * front matter — `id`, `name`, `confidence`, `url`, `last_researched` — so the
@@ -194,8 +197,8 @@ export function parseResearchDoc(docPath: string, raw: string): RadarItem | unde
   };
 }
 
-/** Research documents, excluding the daily briefings. */
-export function listResearchDocs(dir: string = paths.researchDir): string[] {
+/** Markdown documents under `dir` (the stories by default), skipping any `daily/`. */
+export function listResearchDocs(dir: string = paths.storiesDir): string[] {
   if (!fs.existsSync(dir)) return [];
   const out: string[] = [];
   const walk = (current: string) => {
@@ -213,7 +216,7 @@ export function listResearchDocs(dir: string = paths.researchDir): string[] {
   return out.sort();
 }
 
-export function readResearchDocs(dir: string = paths.researchDir): RadarItem[] {
+export function readResearchDocs(dir: string = paths.storiesDir): RadarItem[] {
   return listResearchDocs(dir)
     .map((p) => parseResearchDoc(p, fs.readFileSync(p, "utf8")))
     .filter((item): item is RadarItem => item !== undefined);

@@ -131,7 +131,21 @@ export interface PipelineResult {
   selection: Selection;
   produced: ProducedClip[];
   rejected: RejectedClip[];
+  /** Things the editor has to know about the run that are not a clip. */
+  notices: string[];
   dryRun: boolean;
+}
+
+export const NO_NEW_STORIES = "No hay historias nuevas disponibles en research/stories/";
+
+/**
+ * Says so when a run asked for stories and there were none left to cut. The
+ * reader never falls back to the reference sheets, so an empty queue has to be
+ * reported rather than look like a run that simply chose nothing.
+ */
+export function storyQueueNotices(formats: ClipFormat[], selection: Selection): string[] {
+  if (!formats.includes("explainer")) return [];
+  return selection.candidates.some((c) => c.item.format === "explainer") ? [] : [NO_NEW_STORIES];
 }
 
 /** Collects radar items for the requested formats. Read-only. */
@@ -475,6 +489,7 @@ export async function runPipeline(options: PipelineOptions): Promise<PipelineRes
     selection,
     produced,
     rejected,
+    notices: storyQueueNotices(options.formats, selection),
     dryRun: options.dryRun === true,
   };
 }
@@ -606,8 +621,9 @@ function alignmentWarnings(outcome: {
 export function formatReport(result: PipelineResult): string {
   const lines: string[] = [];
   lines.push(
-    `Radar: ${result.scanned.news} news items, ${result.scanned.explainer} research items scanned.`,
+    `Radar: ${result.scanned.news} news items, ${result.scanned.explainer} stories scanned.`,
   );
+  for (const notice of result.notices) lines.push(`AVISO: ${notice}`);
   lines.push(
     `Engine: ${result.generator.id}${result.generator.model ? ` (${result.generator.model})` : ""}` +
       (result.generator.fellBackFrom
@@ -732,6 +748,7 @@ export async function renderApproved(options: RenderApprovedOptions): Promise<Pi
 
   const emptyResult = (rejectedIssues: ValidationIssue[]): PipelineResult => ({
     scanned: { news: 0, explainer: 0 },
+    notices: [],
     generator: { id: "approved-replay", model: editorial.model },
     spend: { inputTokens: 0, outputTokens: 0, spentUsd: 0, limitUsd: 0 },
     generations: { used: 0, limit: 0, stoppedAtLimit: false, repairs: 0 },
@@ -820,6 +837,7 @@ export async function renderApproved(options: RenderApprovedOptions): Promise<Pi
 
   return {
     scanned: { news: 0, explainer: 0 },
+    notices: [],
     generator: { id: `approved-replay (${editorial.generator})`, model: editorial.model },
     spend: { inputTokens: 0, outputTokens: 0, spentUsd: 0, limitUsd: 0 },
     generations: { used: 0, limit: 0, stoppedAtLimit: false, repairs: 0 },

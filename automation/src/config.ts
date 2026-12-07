@@ -12,8 +12,15 @@ export const repoRoot = path.resolve(here, "..", "..");
 export const paths = {
   /** Read-only: the content radar's output directory. */
   radarDir: path.join(repoRoot, "research", "daily"),
-  /** Read-only: long-form research the explainer format draws on. */
+  /** Read-only: the whole long-form research corpus. */
   researchDir: path.join(repoRoot, "research"),
+  /**
+   * Read-only: the only place the explainer format reads from (7-12-2026).
+   * Club, team and game files under the rest of `research/` are reference
+   * sheets: mostly fact tables, and not kept current. Scripts cut from them
+   * came out as filler, or narrated a partnership that had already ended.
+   */
+  storiesDir: path.join(repoRoot, "research", "stories"),
   /** Generated artifacts. Gitignored. */
   outDir: path.join(repoRoot, "out", "tiktok"),
   /** Committed dedup ledger, so dedup survives clean checkouts. */
