@@ -246,6 +246,71 @@
       "scriptFingerprint": "b6be0966a35ce1fd",
       "narration": "España ganó 87 a 0 y batió su récord de anotación La selección española de fútbol americano ganó 87 a 0 a Georgia en Jaca el 24 de octubre de 2026. Ese 87 a 0 es la mayor anotación de la selección española en un partido oficial. Seis días antes había ganado 59 a 0 al equipo de desarrollo de Gran Bretaña en Coventry. España lidera su grupo del Europeo B con 146 puntos a favor y ninguno en contra. El ascenso al Grupo A, la máxima categoría europea, se decide en octubre de 2027.",
       "generator": "template"
+    },
+    {
+      "slug": "cfp-2026-campeon-juega-fuera",
+      "title": "El vigente campeón universitario empieza el Playoff jugando fuera",
+      "briefingDate": "2026-12-07",
+      "contentHash": "b8cb73ccf1ee",
+      "producedAt": "2026-12-07",
+      "videoPath": "out/tiktok-dic08/cfp-2026-campeon-juega-fuera.mp4",
+      "format": "explainer",
+      "eventKey": "2026-12-07:bbe9421ed2",
+      "scriptFingerprint": "872148cad8643406",
+      "narration": "El campeón vigente arranca el Playoff como visitante Indiana es el vigente campeón universitario y acaba de ganar la Big Ten por segunda vez seguida. Aun así, en el cuadro del Playoff es solo el número 9 de 12. Y en primera ronda juega en casa el mejor clasificado. Le toca visitar a BYU, el número 8. Si gana, en cuartos le espera Georgia, el número 1.",
+      "generator": "claude-cli"
+    },
+    {
+      "slug": "cfp-2026-ultimo-de-doce",
+      "title": "Este es el último Playoff universitario con doce equipos",
+      "briefingDate": "2026-12-07",
+      "contentHash": "5668165034ac",
+      "producedAt": "2026-12-07",
+      "videoPath": "out/tiktok-dic08/cfp-2026-ultimo-de-doce.mp4",
+      "format": "explainer",
+      "eventKey": "2026-12-07:84273a2f7d",
+      "scriptFingerprint": "ff6c7e2065585c50",
+      "narration": "Alabama, fuera del último Playoff previsto de doce El College Football Playoff empieza el 18 de diciembre con doce equipos. Los dos primeros que se han quedado fuera son USC y Alabama, ambos con nueve victorias y tres derrotas. Dentro están los campeones de cinco conferencias, como Wake Forest o Boise State. Pero es el último previsto con doce. En 2027 el cuadro pasa a veinticuatro equipos, el doble.",
+      "generator": "claude-cli"
+    },
+    {
+      "slug": "georgia-gana-34-17-a-texas-la-ultima-final-de-la-sec-y-suma",
+      "title": "Georgia gana 34-17 a Texas la última final de la SEC y suma tres títulos seguidos",
+      "briefingDate": "2026-12-06",
+      "contentHash": "0eb07ab18cbd",
+      "producedAt": "2026-12-07",
+      "videoPath": "out/tiktok-dic08/georgia-gana-34-17-a-texas-la-ultima-final-de-la-sec-y-suma.mp4",
+      "format": "news",
+      "eventKey": "2026-12-06:ad3bde285a",
+      "scriptFingerprint": "5d6155788958815f",
+      "narration": "Georgia gana 34-17 a Texas la final de la SEC. Fue el 5 de diciembre, en el Mercedes-Benz Stadium de Atlanta. Es su tercer título de conferencia consecutivo. Gunner Stockton completó 20 de 25 pases para 255 yardas. Y según CBS Sports, es la última final de la SEC que se juega. Georgia se queda con la última.",
+      "generator": "claude-cli"
+    },
+    {
+      "slug": "lnfa2-2025-26",
+      "title": "LNFA 2 2025-2026",
+      "briefingDate": "2026-10-02",
+      "contentHash": "6546c8feaadd",
+      "producedAt": "2026-12-07",
+      "videoPath": "out/tiktok-dic08/lnfa2-2025-26.mp4",
+      "format": "explainer",
+      "eventKey": "2026-10-02:84c89281ce",
+      "scriptFingerprint": "a96df5134fd4214c",
+      "narration": "Veintinueve equipos inscritos y solo uno podía subir. Es la LNFA 2: cinco grupos según las ligas territoriales. El premio es uno: el campeón asciende a la LNFA Serie A. Ese billete fue para Alcobendas Cavaliers, su segundo título. Alcorcón Smilodons se quedó con el subcampeonato. El MVP de la final: Pablo Vázquez.",
+      "generator": "claude-cli"
+    },
+    {
+      "slug": "wake-forest-gana-34-31-a-miami-y-es-campeon-de-la-acc",
+      "title": "Wake Forest gana 34-31 a Miami y es campeón de la ACC",
+      "briefingDate": "2026-12-06",
+      "contentHash": "c23921e7f4e7",
+      "producedAt": "2026-12-07",
+      "videoPath": "out/tiktok-dic08/wake-forest-gana-34-31-a-miami-y-es-campeon-de-la-acc.mp4",
+      "format": "news",
+      "eventKey": "2026-12-06:153a34334c",
+      "scriptFingerprint": "b7a47481eb16f734",
+      "narration": "Wake Forest gana 34-31 a Miami y es campeón de la ACC La final se jugó el 5 de diciembre en Charlotte. Connor Calvert la decidió a 1:49 del final, con un field goal de 45 yardas. El MVP fue Gio Lopez: lanzó para 206 yardas y dos touchdowns, y corrió 82 yardas con otro touchdown. Wake Forest termina 12-1. Miami se queda en 11-2.",
+      "generator": "claude-cli"
     }
   ]
 }
