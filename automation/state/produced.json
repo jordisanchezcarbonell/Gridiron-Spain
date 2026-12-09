@@ -311,6 +311,19 @@
       "scriptFingerprint": "b7a47481eb16f734",
       "narration": "Wake Forest gana 34-31 a Miami y es campeón de la ACC La final se jugó el 5 de diciembre en Charlotte. Connor Calvert la decidió a 1:49 del final, con un field goal de 45 yardas. El MVP fue Gio Lopez: lanzó para 206 yardas y dos touchdowns, y corrió 82 yardas con otro touchdown. Wake Forest termina 12-1. Miami se queda en 11-2.",
       "generator": "claude-cli"
+    },
+    {
+      "slug": "cfp-2026-cuatro-descansan",
+      "title": "Cuatro equipos se saltan la primera ronda del Playoff universitario",
+      "briefingDate": "2026-12-07",
+      "contentHash": "8ab0dbcfbfad",
+      "producedAt": "2026-12-09",
+      "videoPath": "out/tiktok-dic08/cfp-2026-cuatro-descansan.mp4",
+      "format": "explainer",
+      "eventKey": "2026-12-07:df7b6edaea",
+      "scriptFingerprint": "af6498ff8c0797c6",
+      "narration": "Doce llegan al Playoff y cuatro no juegan la primera ronda Los cuatro primeros cabezas de serie descansan: Georgia, Utah, Notre Dame y Wake Forest. Los otros ocho se eliminan entre ellos el 18 y el 19 de diciembre, en casa del mejor clasificado de cada cruce. Y los que descansan tienen otro premio: eligen en qué bowl juegan sus cuartos de final. Georgia ya ha dicho que jugará el Peach Bowl.",
+      "generator": "claude-cli"
     }
   ]
 }
