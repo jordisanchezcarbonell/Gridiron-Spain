@@ -50,16 +50,16 @@ export const futbolAmericanoZaragoza: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-femenina"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 5,
   sourceIds: [
     "hurricanes-web-2026", "hurricanes-tarifas-2026-27", "fafa-licencias-2026-27",
     "fafa-copa-aragon-final-2026", "fafa-copa-aragon-semifinal-2026", "fafa-liga-aragonesa-2027",
     "fafa-juegos-escolares-2026-27", "fefa-lnfa-page-2026-27", "fefa-donde-jugar-2026",
-    "fefa-team-hurricanes", "fefa-femenina-page-2026-27", "fefa-flag-bowl-2026",
+    "hurricanes-calendario-2026-27", "fefa-team-hurricanes", "fefa-femenina-page-2026-27", "fefa-flag-bowl-2026",
     "fefa-calendario-2026-27", "mefd-deporte-federado-2025",
   ],
   content: [
@@ -126,8 +126,8 @@ export const futbolAmericanoZaragoza: Article = {
     {
       type: "paragraph",
       text: {
-        es: `El equipo femenino juega en casa dos veces: el sábado 16 de enero a las 15:00 contra Valencia Firebats, antes del partido masculino, y el sábado 20 de marzo a las 17:00 contra Barberà Rookies. ${FEM} Las fechas pueden cambiar; cada semana las repasamos en la [[link:agenda|agenda]].`,
-        en: `The women's team play at home twice: on Saturday 16 January at 15:00 against Valencia Firebats, before the men's game, and on Saturday 20 March at 17:00 against Barberà Rookies. ${FEM} Dates can change; we review them every week in the [[link:agenda|schedule]].`,
+        es: `El equipo femenino juega en casa dos veces: el sábado 16 de enero a las 15:00 contra Valencia Firebats, antes del partido masculino, y el sábado 20 de marzo a las 17:00 contra Barberà Rookies. ${FEM} Ojo con el primero: el calendario del propio club lo sitúa el 23 de enero, una semana después de lo que dice la federación. [[src:hurricanes-calendario-2026-27]] Las fechas pueden cambiar; cada semana las repasamos en la [[link:agenda|agenda]].`,
+        en: `The women's team play at home twice: on Saturday 16 January at 15:00 against Valencia Firebats, before the men's game, and on Saturday 20 March at 17:00 against Barberà Rookies. ${FEM} One caveat on the first: the club's own calendar puts it on 23 January, a week later than the federation says. [[src:hurricanes-calendario-2026-27]] Dates can change; we review them every week in the [[link:agenda|schedule]].`,
       },
     },
 
@@ -187,7 +187,8 @@ export const futbolAmericanoZaragoza: Article = {
       topic: { es: "Lo que no hemos podido confirmar", en: "What we could not confirm" },
       pending: [
         { es: "Días, horas y lugar de entrenamiento de los Hurricanes: el club no los publica.", en: "The Hurricanes' training days, times and venue: the club does not publish them." },
-        { es: "El marcador de la semifinal de Copa: la federación aragonesa da 2-28 y el club, 8-28.", en: "The cup semi-final score: the Aragonese federation gives 2-28 and the club 8-28." },
+        { es: "El marcador de la semifinal de Copa: la federación aragonesa da 2-28 y el club, 8-28. A 9 de diciembre ninguno de los dos lo ha corregido.", en: "The cup semi-final score: the Aragonese federation gives 2-28 and the club 8-28. As of 9 December neither has corrected it." },
+        { es: "La fecha del primer partido en casa del equipo femenino: 16 de enero según la FEFA, 23 de enero según el calendario del club.", en: "The date of the women's first home game: 16 January according to FEFA, 23 January according to the club's calendar." },
         { es: "Campo, competición y contacto de Zaragoza Lions, Zaragoza Sparrows y Cuarte de Huerva Stars.", en: "Ground, competition and contact for Zaragoza Lions, Zaragoza Sparrows and Cuarte de Huerva Stars." },
         { es: "Si hay clubes en Huesca o Teruel: no hemos encontrado ninguno.", en: "Whether there are clubs in Huesca or Teruel: we found none." },
       ],

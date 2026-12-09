@@ -5,11 +5,12 @@ const MP_DAZN = "[[src:mundoplus-dazn-ncaa-2026]]";
 const MP_DISNEY = "[[src:mundoplus-disney-ncaa-2026]]";
 const ESPN = "[[src:espn-disney-plus-expansion-2026]]";
 const CFP = "[[src:fox-cfp-calendario-2026-27]] [[src:fbschedules-cfp-2026-27]]";
+const CUADRO = "[[src:ncaa-cfp-2026-27-schedule]] [[src:espn-cfp-bowl-schedule-2026-27]]";
 
 /**
  * How to watch college football from Spain. The rights picture is recent
  * (DAZN's NCAA channel launched in August 2026) and partly unclear: no
- * official page read on 28-11-2026 says which service shows the College
+ * official page read on 28-11-2026 or 9-12-2026 says which service shows the College
  * Football Playoff in Spain. Say so until one does.
  */
 export const collegeFootballEspanaDondeVer: Article = {
@@ -56,15 +57,16 @@ export const collegeFootballEspanaDondeVer: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 4,
   sourceIds: [
     "dazn-ncaa-college-sports-2026", "mundoplus-dazn-ncaa-2026", "dazn-ncaa-semana-13-2026",
     "mundoplus-disney-ncaa-2026", "espn-disney-plus-expansion-2026",
     "fox-cfp-calendario-2026-27", "fbschedules-cfp-2026-27",
+    "ncaa-cfp-2026-27-schedule", "espn-cfp-bowl-schedule-2026-27",
   ],
   content: [
     {
@@ -121,15 +123,15 @@ export const collegeFootballEspanaDondeVer: Article = {
     {
       type: "paragraph",
       text: {
-        es: `El Playoff lo juegan 12 equipos, que se conocerán el domingo 6 de diciembre. Las horas son las anunciadas en Estados Unidos, convertidas a hora peninsular. ${CFP}`,
-        en: `The Playoff is contested by 12 teams, to be announced on Sunday 6 December. Times are those announced in the United States, converted to mainland Spanish time. ${CFP}`,
+        es: `El Playoff lo juegan 12 equipos, que se conocieron el domingo 6 de diciembre: Georgia, Utah, Notre Dame y Wake Forest descansan en la primera ronda. Las horas son las anunciadas en Estados Unidos, convertidas a hora peninsular. ${CFP} ${CUADRO}`,
+        en: `The Playoff is contested by 12 teams, announced on Sunday 6 December: Georgia, Utah, Notre Dame and Wake Forest sit out the first round. Times are those announced in the United States, converted to mainland Spanish time. ${CFP} ${CUADRO}`,
       },
     },
     {
       type: "list",
       items: [
-        { es: "Primera ronda, en los estadios de los equipos mejor clasificados: sábado 19 de diciembre a las 02:00, las 18:00 y las 21:30, y domingo 20 a la 01:30.", en: "First round, at the higher seeds' stadiums: Saturday 19 December at 02:00, 18:00 and 21:30, and Sunday 20 at 01:30." },
-        { es: "Cuartos de final: Fiesta Bowl, jueves 31 de diciembre a la 01:30. Peach, Cotton y Rose Bowl, viernes 1 de enero a las 18:00 y las 22:00, y sábado 2 a las 02:00.", en: "Quarter-finals: Fiesta Bowl, Thursday 31 December at 01:30. Peach, Cotton and Rose Bowls, Friday 1 January at 18:00 and 22:00, and Saturday 2 at 02:00." },
+        { es: "Primera ronda, en el estadio del equipo mejor clasificado: Indiana en BYU, sábado 19 de diciembre a las 02:00; Iowa en Tennessee, a las 18:00; Boise State en Texas, a las 21:30, y Texas Tech en Miami, domingo 20 a la 01:30.", en: "First round, at the higher seed's stadium: Indiana at BYU, Saturday 19 December at 02:00; Iowa at Tennessee at 18:00; Boise State at Texas at 21:30, and Texas Tech at Miami, Sunday 20 at 01:30." },
+        { es: "Cuartos de final: Fiesta Bowl (Utah), jueves 31 de diciembre a la 01:30. Cotton Bowl (Notre Dame), viernes 1 de enero a las 18:00; Peach Bowl (Georgia), a las 22:00, y Rose Bowl (Wake Forest), sábado 2 a las 02:00.", en: "Quarter-finals: Fiesta Bowl (Utah), Thursday 31 December at 01:30. Cotton Bowl (Notre Dame), Friday 1 January at 18:00; Peach Bowl (Georgia) at 22:00, and Rose Bowl (Wake Forest), Saturday 2 at 02:00." },
         { es: "Semifinales: Orange Bowl, viernes 15 de enero a la 01:30. Sugar Bowl, sábado 16 de enero a la 01:30.", en: "Semi-finals: Orange Bowl, Friday 15 January at 01:30. Sugar Bowl, Saturday 16 January at 01:30." },
         { es: "Final: martes 26 de enero de 2027 a la 01:30, en el Allegiant Stadium de Las Vegas.", en: "Final: Tuesday 26 January 2027 at 01:30, at Allegiant Stadium in Las Vegas." },
       ],
@@ -137,8 +139,8 @@ export const collegeFootballEspanaDondeVer: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Qué bowl del 1 de enero ocupa cada horario se decide el día de la selección. Para entender el formato y por qué importan los rankings, tienes [[link:articles/que-es-el-college-football|qué es el college football]] y nuestros [[link:rankings|rankings]].",
-        en: "Which 1 January bowl takes which slot is decided on Selection Day. To understand the format and why the rankings matter, see [[link:articles/que-es-el-college-football|what college football is]] and our [[link:rankings|rankings]].",
+        es: "El cuadro completo, con los doce equipos y el rival que espera a cada ganador, está en [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|nuestra guía del Playoff]]. Para entender el formato y por qué importan los rankings, tienes [[link:articles/que-es-el-college-football|qué es el college football]] y nuestros [[link:rankings|rankings]].",
+        en: "The full bracket, with the twelve teams and the opponent waiting for each winner, is in [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|our Playoff guide]]. To understand the format and why the rankings matter, see [[link:articles/que-es-el-college-football|what college football is]] and our [[link:rankings|rankings]].",
       },
     },
 

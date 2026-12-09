@@ -7,12 +7,13 @@ const SEMI = "[[src:fefa-copa-espana-2026-semifinal]]";
 const FINAL25 = "[[src:fefa-copa-espana-2025-final]]";
 const LNFA = "[[src:fefa-lnfa-2025-26]]";
 const DRACS = "[[src:dracs-cronica-copa-catalana-2026]]";
+const ENTRADAS = "[[src:dracs-entradas-final-copa-espana-2026]] [[src:beatick-final-copa-espana-2026]]";
 
 /**
- * Preview of the 2026 Copa de España final. Written three weeks ahead: the
- * kick-off time is disputed between FEFA and the Dracs, and tickets, broadcast
- * and squads are not published. Update the "what we don't know" section, with
- * sources, as each one is announced.
+ * Preview of the 2026 Copa de España final. Written three weeks ahead. Updated
+ * on 9 December 2026: the Dracs' ticket post settles the kick-off at 17:00 (the
+ * time FEFA always gave) and tickets are on sale. Broadcast and squads are still
+ * not published: update the "what we don't know" section as each is announced.
  */
 export const copaEspana2026Previa: Article = {
   id: "copa-espana-2026-previa",
@@ -22,12 +23,12 @@ export const copaEspana2026Previa: Article = {
     en: "2026 Copa de España final: the Dracs defend their title against a Voltors side that had never come this far",
   },
   subtitle: {
-    es: "Badalona Dracs y Mallorca Voltors juegan el 19 de diciembre en Montigalà. Los Dracs buscan su noveno título; los Voltors, el primero de su historia en una final nacional.",
-    en: "Badalona Dracs and Mallorca Voltors meet on 19 December at Montigalà. The Dracs are chasing a ninth title; the Voltors, their first in a first national final.",
+    es: "Badalona Dracs y Mallorca Voltors juegan el 19 de diciembre a las 17:00 en Montigalà. Los Dracs buscan su noveno título; los Voltors, el primero de su historia en una final nacional.",
+    en: "Badalona Dracs and Mallorca Voltors meet on 19 December at 17:00 at Montigalà. The Dracs are chasing a ninth title; the Voltors, their first in a first national final.",
   },
   excerpt: {
-    es: "Fecha, campo, cómo llega cada equipo, sus últimos enfrentamientos y lo que todavía no se sabe de la final, con cada dato enlazado a su fuente.",
-    en: "Date, venue, how each team arrives, their recent meetings and what is still unknown about the final, with every fact linked to its source.",
+    es: "Fecha, hora, entradas, cómo llega cada equipo, sus últimos enfrentamientos y lo que todavía no se sabe de la final, con cada dato enlazado a su fuente.",
+    en: "Date, kick-off, tickets, how each team arrives, their recent meetings and what is still unknown about the final, with every fact linked to its source.",
   },
   seo: {
     title: {
@@ -35,8 +36,8 @@ export const copaEspana2026Previa: Article = {
       en: "2026 Copa de España final: Badalona Dracs v Mallorca Voltors",
     },
     description: {
-      es: "Previa de la final de la Copa de España de fútbol americano: Badalona Dracs - Mallorca Voltors, 19 de diciembre de 2026 en Montigalà. Cómo llegan, antecedentes y datos pendientes.",
-      en: "Preview of the Copa de España American football final: Badalona Dracs v Mallorca Voltors, 19 December 2026 at Montigalà. Form, recent meetings and what is still to be confirmed.",
+      es: "Previa de la final de la Copa de España de fútbol americano: Badalona Dracs - Mallorca Voltors, 19 de diciembre de 2026 a las 17:00 en Montigalà. Entradas a 10 euros, cómo llegan y antecedentes.",
+      en: "Preview of the Copa de España American football final: Badalona Dracs v Mallorca Voltors, 19 December 2026 at 17:00 at Montigalà. Tickets at 10 euros, form and recent meetings.",
     },
   },
   heroImage: {
@@ -58,16 +59,17 @@ export const copaEspana2026Previa: Article = {
   relatedCompetitionIds: ["copa-espana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 4,
   sourceIds: [
     "fefa-copa-espana-resultados", "fefa-evento-final-copa-espana-2026", "fefa-copa-espana-2026-previa",
     "fefa-copa-espana-2026-semifinal", "fefa-copa-espana-2025-final", "fefa-copa-espana-2025-semifinal",
     "fefa-lnfa-2025-26", "fefa-spanish-bowl-2026", "dracs-cronica-copa-catalana-2026",
     "fcfa-cronica-copa-catalana-2026", "dracs-montigala-2026",
+    "dracs-entradas-final-copa-espana-2026", "beatick-final-copa-espana-2026",
   ],
   content: [
     {
@@ -83,7 +85,8 @@ export const copaEspana2026Previa: Article = {
       type: "list",
       items: [
         { es: `Sábado 19 de diciembre de 2026, Camp Municipal de Montigalà (Badalona). ${EVENTO}`, en: `Saturday 19 December 2026, Camp Municipal de Montigalà (Badalona). ${EVENTO}` },
-        { es: `Hora sin cerrar: el calendario de la FEFA dice 17:00 y la crónica de los Dracs, 19:00. ${EVENTO} ${DRACS}`, en: `Kick-off not settled: FEFA's calendar says 17:00 and the Dracs' own report says 19:00. ${EVENTO} ${DRACS}` },
+        { es: `Hora: 17:00. Es la que da el calendario de la FEFA y la que anuncian los Dracs al poner las entradas a la venta, el 9 de diciembre; su crónica del 22 de noviembre hablaba de las 19:00. ${EVENTO} ${ENTRADAS} ${DRACS}`, en: `Kick-off: 17:00. That is the time on FEFA's calendar and the one the Dracs give in putting tickets on sale on 9 December; their report of 22 November had said 19:00. ${EVENTO} ${ENTRADAS} ${DRACS}` },
+        { es: `Entradas: 10 euros la general en grada cubierta, a la venta por internet en la plataforma de los Dracs, con aforo limitado a 650 personas. Cada compra permite añadir una invitación gratis (2x1). ${ENTRADAS}`, en: `Tickets: 10 euros for general admission in the covered stand, on sale online on the Dracs' ticketing platform, with capacity limited to 650. Each purchase can add one free invitation (2-for-1). ${ENTRADAS}` },
         { es: `Solo tres equipos se han inscrito. Los Dracs, campeones vigentes, esperaban directamente en la final. ${PREVIA}`, en: `Only three teams entered. The Dracs, as holders, went straight into the final. ${PREVIA}` },
         { es: `La Copa se juega sin jugadores «imports», es decir, sin los fichajes extranjeros que sí compiten en la liga. ${PREVIA}`, en: `The Copa is played without "imports", the foreign signings who do play in the league. ${PREVIA}` },
       ],
@@ -143,9 +146,8 @@ export const copaEspana2026Previa: Article = {
     {
       type: "list",
       items: [
-        { es: `La hora definitiva: 17:00 según la FEFA, 19:00 según los Dracs. ${EVENTO} ${DRACS}`, en: `The final kick-off time: 17:00 according to FEFA, 19:00 according to the Dracs. ${EVENTO} ${DRACS}` },
-        { es: "Las entradas. A 28 de noviembre no están a la venta. Como referencia, para la final de la Copa Catalana en el mismo campo costaban 7 euros por internet y 10 en taquilla. [[src:dracs-montigala-2026]]", en: "Tickets. As of 28 November they are not on sale. For reference, for the Copa Catalana final at the same ground they cost 7 euros online and 10 at the gate. [[src:dracs-montigala-2026]]" },
-        { es: "Si habrá retransmisión: ni la federación ni los clubes han anunciado ninguna.", en: "Whether it will be broadcast: neither the federation nor the clubs have announced anything." },
+        { es: `Si habrá taquilla el día del partido y a qué precio: la página de venta solo da el precio por internet. ${ENTRADAS} Para la final de la Copa Catalana, en el mismo campo, las entradas costaban 7 euros por internet y 10 en taquilla. [[src:dracs-montigala-2026]]`, en: `Whether tickets will be sold at the gate and at what price: the sales page only gives the online price. ${ENTRADAS} For the Copa Catalana final at the same ground, tickets cost 7 euros online and 10 at the gate. [[src:dracs-montigala-2026]]` },
+        { es: "Si habrá retransmisión: a 9 de diciembre, ni la federación ni los clubes han anunciado ninguna.", en: "Whether it will be broadcast: as of 9 December, neither the federation nor the clubs have announced anything." },
         { es: "Las plantillas de los dos equipos para la final, que no se han publicado.", en: "Both teams' squads for the final, which have not been published." },
       ],
     },

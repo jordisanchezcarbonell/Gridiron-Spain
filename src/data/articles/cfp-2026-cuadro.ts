@@ -4,6 +4,7 @@ const NCAA = "[[src:ncaa-cfp-2026-27-schedule]]";
 const NBC = "[[src:nbc-cfp-2026-27-bracket]]";
 const YAHOO = "[[src:yahoo-cfp-2026-27-bracket]]";
 const BRACKET = `${NCAA} ${NBC} ${YAHOO}`;
+const SLOTS = "[[src:ncaa-cfp-2026-27-schedule]] [[src:espn-cfp-bowl-schedule-2026-27]]";
 
 export const cfp2026Cuadro: Article = {
   id: "cfp-2026-cuadro",
@@ -49,15 +50,16 @@ export const cfp2026Cuadro: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-06",
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-06",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 4,
   sourceIds: [
     "ncaa-cfp-2026-27-schedule",
     "nbc-cfp-2026-27-bracket",
     "yahoo-cfp-2026-27-bracket",
+    "espn-cfp-bowl-schedule-2026-27",
     "acc-wake-forest-miami-2026",
     "cbs-georgia-texas-sec-2026",
     "espn-indiana-ucla-big-ten-2026",
@@ -134,41 +136,24 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Los cuatro cruces, con el equipo local en segundo lugar y el rival que espera al ganador en cuartos. ${BRACKET}`,
-        en: `The four matchups, with the home team listed second and the opponent waiting for the winner in the quarterfinals. ${BRACKET}`,
+        es: `Los cuatro cruces por orden de horario, con el equipo local en segundo lugar, la hora peninsular española y el rival que espera al ganador en cuartos. El reparto de horarios se publicó el 7 de diciembre. ${BRACKET} ${SLOTS}`,
+        en: `The four matchups in kick-off order, with the home team listed second, the time in mainland Spain and the opponent waiting for the winner in the quarterfinals. The slots were assigned on 7 December. ${BRACKET} ${SLOTS}`,
       },
     },
     {
       type: "list",
       items: [
-        { es: "Boise State (12) en Texas (5). El ganador juega contra Wake Forest (4).", en: "Boise State (12) at Texas (5). The winner plays Wake Forest (4)." },
-        { es: "Indiana (9) en BYU (8). El ganador juega contra Georgia (1).", en: "Indiana (9) at BYU (8). The winner plays Georgia (1)." },
-        { es: "Iowa (11) en Tennessee (6). El ganador juega contra Notre Dame (3).", en: "Iowa (11) at Tennessee (6). The winner plays Notre Dame (3)." },
-        { es: "Texas Tech (10) en Miami (7). El ganador juega contra Utah (2).", en: "Texas Tech (10) at Miami (7). The winner plays Utah (2)." },
+        { es: "Indiana (9) en BYU (8): madrugada del viernes 18 al sábado 19 de diciembre, 02:00 (viernes, 20:00 hora del Este). El ganador juega contra Georgia (1).", en: "Indiana (9) at BYU (8): early hours of Saturday 19 December, 02:00 (Friday, 8 p.m. Eastern). The winner plays Georgia (1)." },
+        { es: "Iowa (11) en Tennessee (6): sábado 19 de diciembre, 18:00 (12:00 hora del Este). El ganador juega contra Notre Dame (3).", en: "Iowa (11) at Tennessee (6): Saturday 19 December, 18:00 (12 p.m. Eastern). The winner plays Notre Dame (3)." },
+        { es: "Boise State (12) en Texas (5): sábado 19 de diciembre, 21:30 (15:30 hora del Este). El ganador juega contra Wake Forest (4).", en: "Boise State (12) at Texas (5): Saturday 19 December, 21:30 (3:30 p.m. Eastern). The winner plays Wake Forest (4)." },
+        { es: "Texas Tech (10) en Miami (7): madrugada del sábado 19 al domingo 20 de diciembre, 01:30 (sábado, 19:30 hora del Este). El ganador juega contra Utah (2).", en: "Texas Tech (10) at Miami (7): early hours of Sunday 20 December, 01:30 (Saturday, 7:30 p.m. Eastern). The winner plays Utah (2)." },
       ],
     },
     {
       type: "paragraph",
       text: {
-        es: `Si Texas Tech gana en Miami, se repetirá en cuartos la final de la Big 12 contra Utah. Hay cuatro horarios, uno el viernes y tres el sábado. En hora peninsular española: ${NCAA}`,
-        en: `If Texas Tech win at Miami, the quarterfinal will be a rematch of the Big 12 Championship against Utah. There are four slots, one on Friday and three on Saturday. In mainland Spanish time: ${NCAA}`,
-      },
-    },
-    {
-      type: "list",
-      items: [
-        { es: "Madrugada del viernes 18 al sábado 19 de diciembre, 02:00 (viernes, 20:00 hora del Este).", en: "Early hours of Saturday 19 December, 02:00 (Friday, 8 p.m. Eastern)." },
-        { es: "Sábado 19 de diciembre, 18:00 (12:00 hora del Este).", en: "Saturday 19 December, 18:00 (12 p.m. Eastern)." },
-        { es: "Sábado 19 de diciembre, 21:30 (15:30 hora del Este).", en: "Saturday 19 December, 21:30 (3:30 p.m. Eastern)." },
-        { es: "Madrugada del sábado 19 al domingo 20 de diciembre, 01:30 (sábado, 19:30 hora del Este).", en: "Early hours of Sunday 20 December, 01:30 (Saturday, 7:30 p.m. Eastern)." },
-      ],
-    },
-    {
-      type: "callout",
-      title: { es: "Qué falta por saber", en: "What is still unknown" },
-      text: {
-        es: "Las fuentes consultadas el 6 de diciembre dan los cuatro cruces y los cuatro horarios, pero no qué partido va en cada horario. Lo añadiremos cuando se publique.",
-        en: "The sources checked on 6 December give the four matchups and the four slots, but not which game goes in which slot. We will add it once it is published.",
+        es: "Si Texas Tech gana en Miami, se repetirá en cuartos la final de la Big 12 contra Utah.",
+        en: "If Texas Tech win at Miami, the quarterfinal will be a rematch of the Big 12 Championship against Utah.",
       },
     },
 
@@ -181,15 +166,17 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Los cuartos se juegan en cuatro bowls. Los equipos que descansan eligen en cuál juegan; el entrenador de Georgia, Kirby Smart, ya ha dicho que su equipo jugará el Peach Bowl, y los otros tres están por anunciar. ${NBC} ${NCAA}`,
-        en: `The quarterfinals are played at four bowls. The teams with a bye choose which one they play in; Georgia coach Kirby Smart has already said his team will play the Peach Bowl, and the other three are yet to be announced. ${NBC} ${NCAA}`,
+        es: `Los cuartos se juegan en cuatro bowls, y los equipos que descansan eligen en cuál juegan. ${NBC} Ya está decidido: Utah va al Fiesta Bowl, Notre Dame al Cotton Bowl, Georgia al Peach Bowl y Wake Forest al Rose Bowl. ${SLOTS}`,
+        en: `The quarterfinals are played at four bowls, and the teams with a bye choose which one they play in. ${NBC} That is now settled: Utah go to the Fiesta Bowl, Notre Dame to the Cotton Bowl, Georgia to the Peach Bowl and Wake Forest to the Rose Bowl. ${SLOTS}`,
       },
     },
     {
       type: "list",
       items: [
-        { es: "Cuartos: Fiesta Bowl, madrugada del miércoles 30 al jueves 31 de diciembre, 01:30 en España.", en: "Quarterfinal: Fiesta Bowl, early hours of Thursday 31 December, 01:30 in Spain." },
-        { es: "Cuartos: Peach Bowl, Cotton Bowl y Rose Bowl, el viernes 1 de enero. Horas por anunciar.", en: "Quarterfinals: Peach Bowl, Cotton Bowl and Rose Bowl, on Friday 1 January. Times to be announced." },
+        { es: "Cuartos, Fiesta Bowl: Utah (2) contra Miami o Texas Tech, madrugada del miércoles 30 al jueves 31 de diciembre, 01:30 en España.", en: "Quarterfinal, Fiesta Bowl: Utah (2) v Miami or Texas Tech, early hours of Thursday 31 December, 01:30 in Spain." },
+        { es: "Cuartos, Cotton Bowl: Notre Dame (3) contra Tennessee o Iowa, viernes 1 de enero, 18:00 en España.", en: "Quarterfinal, Cotton Bowl: Notre Dame (3) v Tennessee or Iowa, Friday 1 January, 18:00 in Spain." },
+        { es: "Cuartos, Peach Bowl: Georgia (1) contra BYU o Indiana, viernes 1 de enero, 22:00 en España.", en: "Quarterfinal, Peach Bowl: Georgia (1) v BYU or Indiana, Friday 1 January, 22:00 in Spain." },
+        { es: "Cuartos, Rose Bowl: Wake Forest (4) contra Texas o Boise State, madrugada del viernes 1 al sábado 2 de enero, 02:00 en España.", en: "Quarterfinal, Rose Bowl: Wake Forest (4) v Texas or Boise State, early hours of Saturday 2 January, 02:00 in Spain." },
         { es: "Semifinal: Orange Bowl, madrugada del jueves 14 al viernes 15 de enero, 01:30 en España.", en: "Semifinal: Orange Bowl, early hours of Friday 15 January, 01:30 in Spain." },
         { es: "Semifinal: Sugar Bowl, madrugada del viernes 15 al sábado 16 de enero, 01:30 en España.", en: "Semifinal: Sugar Bowl, early hours of Saturday 16 January, 01:30 in Spain." },
         { es: "Final: Allegiant Stadium de Las Vegas, madrugada del lunes 25 al martes 26 de enero, 01:30 en España.", en: "Final: Allegiant Stadium in Las Vegas, early hours of Tuesday 26 January, 01:30 in Spain." },

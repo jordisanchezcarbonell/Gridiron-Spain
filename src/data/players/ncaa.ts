@@ -1,31 +1,35 @@
 import type { PlayerSpotlight } from "@/types";
 
-const HEISMAN = ["nbc-heisman-odds-week13-2026", "si-heisman-odds-week13-2026"];
-const BOARD = ["espn-reid-rankings-2027-oct", "tsn-reid-rankings-2027-oct"];
+const HEISMAN = ["espn-heisman-odds-2026-12-08", "espn-heisman-finalists-2026", "yahoo-heisman-finalists-2026"];
+const BOARD = ["espn-reid-rankings-2027-dec", "br-reid-rankings-2027-dec"];
 
 /**
- * Heisman race as priced by DraftKings on 22 Nov 2026 (via NBC Sports). NBC now prices
- * only two names; SI (FanDuel) agrees on Smith's -450 and on both stat lines.
- * Odds, not votes. Stats only where both articles agree.
+ * The four Heisman finalists (announced 7 Dec 2026; ceremony 12 Dec) as priced by
+ * DraftKings on 8 Dec 2026, via ESPN: NBC Sports published no odds piece that week.
+ * ESPN quotes 10-1, 130-1 and 200-1; they are written here in the American format.
+ * Odds, not votes. Stats only where ESPN and Yahoo agree: Mensah's passing yards
+ * are left out because the sources differ (3,970 and 3,977).
  */
 const heisman: [string, string, string, string, string, string][] = [
   // [name, position, school, odds, stats es, stats en]
-  ["Jeremiah Smith", "WR", "Ohio State", "-450", "86 recepciones, 1.482 yardas y 17 touchdowns", "86 catches, 1,482 yards and 17 touchdowns"],
-  ["Devon Dampier", "QB", "Utah", "+500", "2.535 yardas de pase y 35 touchdowns, 24 de pase y 11 de carrera", "2,535 passing yards and 35 touchdowns, 24 passing and 11 rushing"],
+  ["Jeremiah Smith", "WR", "Ohio State", "-2000", "94 recepciones, 1.572 yardas y 20 touchdowns", "94 catches, 1,572 yards and 20 touchdowns"],
+  ["Devon Dampier", "QB", "Utah", "+1000", "3.329 yardas de pase y 45 touchdowns, 33 de pase y 12 de carrera", "3,329 passing yards and 45 touchdowns, 33 passing and 12 rushing"],
+  ["Gio Lopez", "QB", "Wake Forest", "+13000", "3.123 yardas de pase y 37 touchdowns, 25 de pase y 12 de carrera", "3,123 passing yards and 37 touchdowns, 25 passing and 12 rushing"],
+  ["Darian Mensah", "QB", "Miami (Fla.)", "+20000", "36 pases de touchdown y 4 intercepciones", "36 touchdown passes and 4 interceptions"],
 ];
 
-/** Jordan Reid's ESPN top-50 rankings for the 2027 Draft (1 Oct 2026), top 10. Analyst opinion. */
+/** Jordan Reid's ESPN top-50 rankings for the 2027 Draft (updated 2 Dec 2026), top 10. Analyst opinion. */
 const board: [string, string, string][] = [
   ["Jeremiah Smith", "WR", "Ohio State"],
   ["Leonard Moore", "CB", "Notre Dame"],
   ["Colin Simmons", "EDGE", "Texas"],
-  ["Will Echoles", "DT", "Ole Miss"],
-  ["Dylan Stewart", "EDGE", "South Carolina"],
-  ["Jordan Seaton", "OT", "LSU"],
-  ["Yhonzae Pierre", "EDGE", "Alabama"],
+  ["Chris Cole", "LB", "Georgia"],
+  ["Drew Mestemaker", "QB", "Oklahoma State"],
   ["Charlie Becker", "WR", "Indiana"],
-  ["Trevor Goosby", "OT", "Texas"],
-  ["Jadan Baugh", "RB", "Florida"],
+  ["Xavier Gilliam", "DT", "Tennessee"],
+  ["Dylan Stewart", "EDGE", "South Carolina"],
+  ["Ellis Robinson IV", "CB", "Georgia"],
+  ["Ashton Hampton", "CB", "Clemson"],
 ];
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -39,8 +43,8 @@ export const ncaaPlayers: PlayerSpotlight[] = [
     league: "NCAA FBS",
     group: "ncaa-star",
     note: {
-      es: `Cuota ${odds} para el Heisman en DraftKings (22 nov).${es ? ` Lleva ${es} en 2026.` : ""}`,
-      en: `${odds} Heisman odds at DraftKings (22 Nov).${en ? ` ${en[0].toUpperCase()}${en.slice(1)} in 2026.` : ""}`,
+      es: `Finalista del Heisman, que se entrega el 12 de diciembre. Cuota ${odds} en DraftKings (8 dic).${es ? ` Lleva ${es} en 2026.` : ""}`,
+      en: `Heisman finalist; the trophy is awarded on 12 December. ${odds} at DraftKings (8 Dec).${en ? ` ${en[0].toUpperCase()}${en.slice(1)} in 2026.` : ""}`,
     },
     sourceIds: HEISMAN,
     verificationStatus: "partial",
@@ -53,8 +57,8 @@ export const ncaaPlayers: PlayerSpotlight[] = [
     league: "NCAA FBS",
     group: "ncaa-prospect",
     note: {
-      es: `N.º ${i + 1} en el ranking de Jordan Reid (ESPN) para el Draft de 2027, publicado el 1 de octubre de 2026.`,
-      en: `No. ${i + 1} in Jordan Reid's (ESPN) 2027 Draft rankings, published 1 October 2026.`,
+      es: `N.º ${i + 1} en el ranking de Jordan Reid (ESPN) para el Draft de 2027, actualizado el 2 de diciembre de 2026.`,
+      en: `No. ${i + 1} in Jordan Reid's (ESPN) 2027 Draft rankings, updated 2 December 2026.`,
     },
     sourceIds: BOARD,
     verificationStatus: "partial",

@@ -17,8 +17,10 @@ const FLAG = "[[src:fefa-reglamento-flag-2023]]";
  * Deliberately left out because no source was found: FEFA's own 2026-27
  * licence prices, anything from the Catalan federation (it publishes no
  * regulations or fees), and a total "cost of starting" figure. Madrid's fees
- * come from a circular that was pending assembly approval: keep that caveat
- * until the approval is published.
+ * come from a circular that was pending assembly approval; the minutes of the
+ * assembly of 19-09-2026 (read on 9-12-2026) record the fees as approved but
+ * list no amounts, so the article says exactly that. FEFA's 2026-27 insurance
+ * rates were added on 9-12-2026; they are not the licence price.
  */
 export const comoEmpezarAJugar: Article = {
   id: "como-empezar-a-jugar",
@@ -52,10 +54,10 @@ export const comoEmpezarAJugar: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-femenina", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 6,
   sourceIds: [
     "fefa-bases-generales-2026-27", "fefa-reglamento-licencias-2022", "fefa-reglas-tackle-2025-26",
@@ -63,6 +65,7 @@ export const comoEmpezarAJugar: Article = {
     "fefa-reglamento-flag-2023", "fefa-nfl-acuerdo-2026", "fmfa-circular-2-2026-27", "fmfa-circular-6-2026-27",
     "mefd-deporte-federado-2025", "valencia-giants-jugar", "madrid-capitals-web-2026",
     "granada-lions-senior-2026", "marca-futbol-americano-espana-2026",
+    "fmfa-acta-asamblea-2026-09-19", "fefa-seguro-2026-27",
   ],
   content: [
     {
@@ -126,8 +129,8 @@ export const comoEmpezarAJugar: Article = {
     {
       type: "paragraph",
       text: {
-        es: `El precio cambia según la comunidad. La única tarifa de 2026-27 que hemos encontrado publicada es la de Madrid, con una advertencia: la circular dice que los importes quedaban sujetos a la aprobación de la asamblea de septiembre, y no hemos visto publicada esa aprobación. ${FMFA2}`,
-        en: `The price varies by region. The only 2026-27 fee list we found published is Madrid's, with a caveat: the circular says the amounts were subject to approval by the September assembly, and we have not seen that approval published. ${FMFA2}`,
+        es: `El precio cambia según la comunidad. La única tarifa de 2026-27 que hemos encontrado publicada es la de Madrid, que la circular dejaba sujeta a la aprobación de la asamblea de septiembre. ${FMFA2} El acta de esa asamblea, del 19 de septiembre, recoge que las tarifas federativas se aprobaron con cinco votos a favor, uno en contra y tres abstenciones, aunque no detalla los importes. [[src:fmfa-acta-asamblea-2026-09-19]]`,
+        en: `The price varies by region. The only 2026-27 fee list we found published is Madrid's, which the circular left subject to approval by the September assembly. ${FMFA2} The minutes of that assembly, held on 19 September, record that the federation's fees were approved by five votes to one with three abstentions, although they do not list the amounts. [[src:fmfa-acta-asamblea-2026-09-19]]`,
       },
     },
     {
@@ -143,8 +146,8 @@ export const comoEmpezarAJugar: Article = {
     {
       type: "paragraph",
       text: {
-        es: "A la licencia se suma la cuota del club, que cada uno fija por su cuenta. La federación española no tiene publicados sus precios de 2026-27: el documento enlazado en su web es el de 2024-25. Pregunta siempre al club por el total antes de inscribirte.",
-        en: "On top of the licence comes the club fee, which each club sets itself. The Spanish federation has not published its 2026-27 prices: the document linked on its website is the 2024-25 one. Always ask the club for the total before signing up.",
+        es: "A la licencia se suma la cuota del club, que cada uno fija por su cuenta. La federación española no tiene publicados sus precios de licencia de 2026-27: el documento enlazado en su web es el de 2024-25. Sí ha comunicado a los clubes las tarifas del seguro de accidentes para esta temporada, un 12 % más altas que las anteriores: 47,04 euros en flag júnior, 80,64 en flag sénior, 115,36 en tackle júnior y 263,20 en tackle sénior. [[src:fefa-seguro-2026-27]] Pregunta siempre al club por el total antes de inscribirte.",
+        en: "On top of the licence comes the club fee, which each club sets itself. The Spanish federation has not published its 2026-27 licence prices: the document linked on its website is the 2024-25 one. It has told clubs the accident-insurance rates for this season, 12% higher than before: 47.04 euros for junior flag, 80.64 for senior flag, 115.36 for junior tackle and 263.20 for senior tackle. [[src:fefa-seguro-2026-27]] Always ask the club for the total before signing up.",
       },
     },
 
@@ -232,8 +235,8 @@ export const comoEmpezarAJugar: Article = {
     {
       type: "list",
       items: [
-        { es: "Los precios de licencia de la federación española para 2026-27 y los de las federaciones que no los publican, entre ellas la catalana.", en: "The Spanish federation's licence prices for 2026-27 and those of federations that do not publish them, the Catalan one among them." },
-        { es: "Si la asamblea de la federación madrileña aprobó sin cambios las tarifas de su circular de julio.", en: "Whether the Madrid federation's assembly approved the fees in its July circular unchanged." },
+        { es: "Los precios de licencia de la federación española para 2026-27 (solo ha publicado las tarifas del seguro) y los de las federaciones que no los publican, entre ellas la catalana.", en: "The Spanish federation's licence prices for 2026-27 (it has only published the insurance rates) and those of federations that do not publish them, the Catalan one among them." },
+        { es: "Si las tarifas que aprobó la asamblea de la federación madrileña son, sin cambios, las de su circular de julio: el acta no da los importes y la circular no se ha actualizado.", en: "Whether the fees the Madrid federation's assembly approved are, unchanged, those in its July circular: the minutes give no amounts and the circular has not been updated." },
         { es: "Si el reconocimiento médico es obligatorio en todas las comunidades.", en: "Whether a medical examination is mandatory in every region." },
       ],
     },

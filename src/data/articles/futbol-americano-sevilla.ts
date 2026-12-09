@@ -7,7 +7,7 @@ const AI = "[[src:andaluciainformacion-blue-devils-2026]]";
 const EAGLES = "[[src:sevilla-eagles-web-2026]]";
 const FLAG = "[[src:fafa-and-copa-flag-2026]]";
 const DONDE = "[[src:fefa-donde-jugar-2026]]";
-const FINAL = "[[src:fafa-and-copa-final-acta-2026]]";
+const FINAL = "[[src:fafa-and-copa-final-acta-2026]] [[src:fafa-and-copa-campeon-2026]]";
 
 /**
  * Guide to American football in Seville and Andalusia, from city and
@@ -15,9 +15,10 @@ const FINAL = "[[src:fafa-and-copa-final-acta-2026]]";
  *
  * The Copa de Andalucía final was played on 29-11-2026: Jerez Jaguars beat
  * Mairena Blue Devils 33-6. The score and the quarter-by-quarter line come
- * from the Andalusian federation's match record, read on 01-12-2026; no club
- * or press report had been found by then, so nothing beyond that record is
- * stated. No 2026-27 league was found for Sevilla Linces and
+ * from the Andalusian federation's match record, read on 01-12-2026. On
+ * 09-12-2026 the federation's own news item of 1 December was added as a
+ * second document for the 33-6 (same publisher: still no club or press
+ * report), so nothing beyond those two is stated. No 2026-27 league was found for Sevilla Linces and
  * FEFA's LNFA 2 has no southern group this season; the guide says so rather
  * than guess why.
  */
@@ -53,16 +54,16 @@ export const futbolAmericanoSevilla: Article = {
   relatedCompetitionIds: ["lnfa-2"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-01",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-01",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 5,
   sourceIds: [
     "imd-sevilla-san-antonio-drago", "sevilla-ayto-cesped-linces-2025", "linces-nfl-culture-2026",
     "fafa-and-copa-final-2026", "fafa-and-copa-2025-sede", "fafa-and-copa-flag-2026",
     "sevilla-eagles-web-2026", "andaluciainformacion-blue-devils-2026", "fefa-lnfa2-page-2026-27",
-    "fefa-donde-jugar-2026", "mefd-deporte-federado-2025", "fafa-and-copa-final-acta-2026",
+    "fefa-donde-jugar-2026", "mefd-deporte-federado-2025", "fafa-and-copa-final-acta-2026", "fafa-and-copa-campeon-2026",
   ],
   content: [
     {

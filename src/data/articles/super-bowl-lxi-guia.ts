@@ -5,36 +5,38 @@ const ESPN = "[[src:espn-super-bowl-lxi-guide]]";
 const MEDIASET = "[[src:madrid26-mediaset-season-launch]]";
 const LX_TV = "[[src:mediaset-super-bowl-lx-2026]]";
 const DAZN = "[[src:dazn-game-pass-precio-2026]]";
+const HORA = "[[src:nfl-super-bowl-lxi-pregame]]";
 const LX = "[[src:espn-super-bowl-lx-resultado]] [[src:cbs-super-bowl-historial]]";
 
 /**
- * Evergreen guide, written eleven weeks ahead. The kick-off time is not
- * official yet: update the "hora" section and the summary as soon as the NFL
- * or Mediaset publish it, and add the two teams after 31 January 2027.
+ * Evergreen guide, written eleven weeks ahead. The NFL published the kick-off
+ * time (6:30 p.m. ET, 00:30 in mainland Spain) and the anthem singer on
+ * 7 December 2026. Still to add: Mediaset's channel and commentators, and the
+ * two teams after 31 January 2027.
  */
 export const superBowlLxiGuia: Article = {
   id: "super-bowl-lxi-guia",
   slug: "super-bowl-2027-fecha-horario-espana-donde-verla",
   title: {
-    es: "Super Bowl 2027: fecha, a qué hora es en España y dónde verla gratis",
-    en: "Super Bowl 2027: date, what time it is in Spain and where to watch it free",
+    es: "Super Bowl 2027: a las 00:30 en España. Fecha, hora y dónde verla gratis",
+    en: "Super Bowl 2027: 00:30 Spanish time. Date, kick-off and where to watch it free",
   },
   subtitle: {
-    es: "La Super Bowl LXI se juega el domingo 14 de febrero de 2027 en el SoFi Stadium de Los Ángeles. En España será de madrugada y se podrá ver en abierto en Mediaset.",
-    en: "Super Bowl LXI is played on Sunday 14 February 2027 at SoFi Stadium in Los Angeles. In Spain it will be in the early hours and free-to-air on Mediaset.",
+    es: "La Super Bowl LXI se juega el domingo 14 de febrero de 2027 en el SoFi Stadium de Los Ángeles. En España empieza a las 00:30 de la madrugada del domingo al lunes y se podrá ver en abierto en Mediaset.",
+    en: "Super Bowl LXI is played on Sunday 14 February 2027 at SoFi Stadium in Los Angeles. In Spain it kicks off at 00:30, overnight from Sunday to Monday, and will be free-to-air on Mediaset.",
   },
   excerpt: {
-    es: "Cuándo es, a qué hora empieza en horario peninsular, qué canales la dan en España, quién actúa en el descanso y qué queda por confirmar. Con fuentes.",
-    en: "When it is, what time it starts in Spain, which channels show it, who plays the halftime show and what is still to be confirmed. With sources.",
+    es: "Cuándo es, a qué hora empieza en horario peninsular (00:30), qué canales la dan en España, quién actúa en el descanso y qué queda por confirmar. Con fuentes.",
+    en: "When it is, what time it starts in Spain (00:30), which channels show it, who plays the halftime show and what is still to be confirmed. With sources.",
   },
   seo: {
     title: {
-      es: "Super Bowl 2027: fecha, hora en España y dónde verla",
-      en: "Super Bowl 2027: date, time in Spain and where to watch",
+      es: "Super Bowl 2027: hora en España (00:30), fecha y dónde verla",
+      en: "Super Bowl 2027: time in Spain (00:30), date and where to watch",
     },
     description: {
-      es: "La Super Bowl LXI es el domingo 14 de febrero de 2027 en el SoFi Stadium. Hora en España, dónde verla gratis (Mediaset) y de pago (DAZN), y el descanso con Jay-Z.",
-      en: "Super Bowl LXI is on Sunday 14 February 2027 at SoFi Stadium. Time in Spain, where to watch free (Mediaset) and paid (DAZN), and the Jay-Z halftime show.",
+      es: "La Super Bowl LXI es el domingo 14 de febrero de 2027 en el SoFi Stadium y empieza a las 00:30 del lunes 15, hora española. Dónde verla gratis (Mediaset) y de pago (DAZN), el himno con Mariah Carey y el descanso con Jay-Z.",
+      en: "Super Bowl LXI is on Sunday 14 February 2027 at SoFi Stadium and kicks off at 00:30 on Monday 15 Spanish time. Where to watch free (Mediaset) and paid (DAZN), Mariah Carey's anthem and the Jay-Z halftime show.",
     },
   },
   heroImage: {
@@ -56,13 +58,13 @@ export const superBowlLxiGuia: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-09",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-09",
   readingTimeMinutes: 4,
   sourceIds: [
-    "nfl-important-dates-2026-27", "espn-super-bowl-lxi-guide", "nfl-halftime-jay-z-lxi",
+    "nfl-important-dates-2026-27", "nfl-super-bowl-lxi-pregame", "espn-super-bowl-lxi-guide", "nfl-halftime-jay-z-lxi",
     "madrid26-mediaset-season-launch", "mediaset-super-bowl-lx-2026", "dazn-game-pass-precio-2026",
     "dazn-nfl-game-pass-2026", "espn-super-bowl-lx-resultado", "cbs-super-bowl-historial",
   ],
@@ -71,8 +73,8 @@ export const superBowlLxiGuia: Article = {
       type: "callout",
       title: { es: "Lo esencial", en: "The essentials" },
       text: {
-        es: `Domingo 14 de febrero de 2027, SoFi Stadium (Inglewood, Los Ángeles). En España, madrugada del domingo al lunes; la hora exacta aún no es oficial. Gratis en Mediaset y, de pago, en DAZN. ${NFL} ${MEDIASET} ${DAZN}`,
-        en: `Sunday 14 February 2027, SoFi Stadium (Inglewood, Los Angeles). In Spain, overnight from Sunday to Monday; the exact time is not official yet. Free on Mediaset and, paid, on DAZN. ${NFL} ${MEDIASET} ${DAZN}`,
+        es: `Domingo 14 de febrero de 2027, SoFi Stadium (Inglewood, Los Ángeles). En España empieza a las 00:30 de la madrugada del domingo 14 al lunes 15 (23:30 del domingo en Canarias). Gratis en Mediaset y, de pago, en DAZN. ${NFL} ${HORA} ${MEDIASET} ${DAZN}`,
+        en: `Sunday 14 February 2027, SoFi Stadium (Inglewood, Los Angeles). In Spain it kicks off at 00:30, overnight from Sunday 14 to Monday 15 (23:30 on Sunday in the Canary Islands). Free on Mediaset and, paid, on DAZN. ${NFL} ${HORA} ${MEDIASET} ${DAZN}`,
       },
     },
 
@@ -96,15 +98,15 @@ export const superBowlLxiGuia: Article = {
     {
       type: "paragraph",
       text: {
-        es: `La NFL todavía no ha publicado la hora de inicio. ${NFL} ${ESPN} Lo seguro es que en España será de madrugada, entre el domingo 14 y el lunes 15 de febrero. Como referencia, la emisión de la Super Bowl LX en Cuatro arrancó a las 00:30, hora peninsular. ${LX_TV} En Canarias es una hora menos.`,
-        en: `The NFL has not yet published the kick-off time. ${NFL} ${ESPN} What is certain is that in Spain it will be overnight, between Sunday 14 and Monday 15 February. For reference, Cuatro's broadcast of Super Bowl LX began at 00:30 mainland Spanish time. ${LX_TV} The Canary Islands are one hour behind.`,
+        es: `El partido empieza a las 18:30, hora del Este de Estados Unidos, según anunció la NFL el 7 de diciembre. ${HORA} En la España peninsular son las 00:30 del lunes 15 de febrero, seis horas más; en Canarias, las 23:30 del domingo 14. La ceremonia previa arranca poco después de las 18:00 del Este, las 00:00 en la Península. ${HORA} Es la misma hora a la que empezó la emisión de la Super Bowl LX en Cuatro el año pasado. ${LX_TV}`,
+        en: `Kick-off is at 6:30 p.m. Eastern Time, the NFL announced on 7 December. ${HORA} In mainland Spain that is 00:30 on Monday 15 February, six hours ahead; in the Canary Islands, 23:30 on Sunday 14. The opening ceremony starts shortly after 6 p.m. Eastern, midnight in mainland Spain. ${HORA} It is the same time at which Cuatro's broadcast of Super Bowl LX began last year. ${LX_TV}`,
       },
     },
     {
       type: "paragraph",
       text: {
-        es: "Actualizaremos esta página en cuanto la hora sea oficial.",
-        en: "We will update this page as soon as the time is official.",
+        es: "Mediaset todavía no ha dicho a qué hora empieza su emisión ni en qué canal.",
+        en: "Mediaset has not yet said what time its broadcast starts or on which channel.",
       },
     },
 
@@ -124,12 +126,12 @@ export const superBowlLxiGuia: Article = {
       },
     },
 
-    { type: "heading", level: 2, id: "descanso", text: { es: "Quién actúa en el descanso", en: "Who plays the halftime show" } },
+    { type: "heading", level: 2, id: "descanso", text: { es: "Quién actúa en el descanso y quién canta el himno", en: "Who plays the halftime show and who sings the anthem" } },
     {
       type: "paragraph",
       text: {
-        es: `Jay-Z encabezará el espectáculo del descanso, según ha anunciado la NFL. [[src:nfl-halftime-jay-z-lxi]] Quién cantará el himno todavía no se ha anunciado. En Estados Unidos, el partido lo emiten ESPN y ABC. ${ESPN}`,
-        en: `Jay-Z will headline the halftime show, the NFL has announced. [[src:nfl-halftime-jay-z-lxi]] The national anthem singer has not been announced yet. In the United States the game airs on ESPN and ABC. ${ESPN}`,
+        es: `Jay-Z encabezará el espectáculo del descanso, según ha anunciado la NFL. [[src:nfl-halftime-jay-z-lxi]] Antes del partido, Mariah Carey cantará el himno de Estados Unidos, Lainey Wilson «America the Beautiful» y John Legend «Lift Every Voice and Sing». ${HORA} En Estados Unidos, el partido lo emiten ESPN y ABC. ${ESPN}`,
+        en: `Jay-Z will headline the halftime show, the NFL has announced. [[src:nfl-halftime-jay-z-lxi]] Before the game, Mariah Carey will sing the US national anthem, Lainey Wilson 'America the Beautiful' and John Legend 'Lift Every Voice and Sing'. ${HORA} In the United States the game airs on ESPN and ABC. ${ESPN}`,
       },
     },
 
@@ -146,10 +148,8 @@ export const superBowlLxiGuia: Article = {
     {
       type: "list",
       items: [
-        { es: "La hora oficial de inicio.", en: "The official kick-off time." },
         { es: "Los dos equipos, que saldrán de las finales de conferencia del 31 de enero.", en: "The two teams, decided in the conference championships on 31 January." },
-        { es: "El canal de Mediaset y sus comentaristas para la final.", en: "Mediaset's channel and commentators for the final." },
-        { es: "Quién interpreta el himno.", en: "Who performs the national anthem." },
+        { es: "El canal de Mediaset, la hora a la que empieza su emisión y sus comentaristas para la final.", en: "Mediaset's channel, the time its broadcast starts and its commentators for the final." },
       ],
     },
   ],
