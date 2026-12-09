@@ -46,3 +46,18 @@ export function localizedRedirects(): Redirect[] {
   }
   return rules;
 }
+
+/**
+ * Short campaign entrances: `/tt` (the link in the TikTok profile) serves the
+ * home page under its own path, so the visits show up as `/es/tt` in the
+ * analytics instead of vanishing among the direct ones. The proxy adds the
+ * locale first (`/tt` -> `/es/tt`); the canonical of the page stays `/es`.
+ */
+export const CAMPAIGN_ENTRANCES = ["tt"] as const;
+
+export function campaignRewrites(): Rewrite[] {
+  return CAMPAIGN_ENTRANCES.map((slug) => ({
+    source: `/:lang(${LOCALES.join("|")})/${slug}`,
+    destination: "/:lang",
+  }));
+}
