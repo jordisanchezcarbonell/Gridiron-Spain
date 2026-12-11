@@ -324,6 +324,19 @@
       "scriptFingerprint": "af6498ff8c0797c6",
       "narration": "Doce llegan al Playoff y cuatro no juegan la primera ronda Los cuatro primeros cabezas de serie descansan: Georgia, Utah, Notre Dame y Wake Forest. Los otros ocho se eliminan entre ellos el 18 y el 19 de diciembre, en casa del mejor clasificado de cada cruce. Y los que descansan tienen otro premio: eligen en qué bowl juegan sus cuartos de final. Georgia ya ha dicho que jugará el Peach Bowl.",
       "generator": "claude-cli"
+    },
+    {
+      "slug": "copa-andalucia-2026-jaguars",
+      "title": "Ganó la semifinal 33 a 0 y perdió la final 33 a 6",
+      "briefingDate": "2026-12-11",
+      "contentHash": "69a79f195615",
+      "producedAt": "2026-12-11",
+      "videoPath": "out/tiktok-2026-12-11/copa-andalucia-2026-jaguars.mp4",
+      "format": "explainer",
+      "eventKey": "2026-12-11:39f1ae18f4",
+      "scriptFingerprint": "ba789e95abe7e216",
+      "narration": "Ganó la semifinal 33 a 0 y perdió la final 33 a 6 Cuatro equipos jugaron la Copa de Andalucía 2026 de fútbol americano. Los Mairena Blue Devils ganaron su semifinal en Mairena por 33 a 0. La final fue el 29 de noviembre en Jerez, ante Jerez Jaguars. Los Blue Devils anotaron seis puntos en el primer cuarto y ninguno más. Los Jaguars puntuaron en los cuatro cuartos y ganaron 33 a 6.",
+      "generator": "template"
     }
   ]
 }
