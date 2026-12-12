@@ -27,7 +27,7 @@ import { createAligner, type AlignerId } from "../align";
 import { alignNarration, alignmentSidecar } from "../align/narration";
 import type { WordAligner } from "../align/types";
 import type { TtsProvider } from "../tts";
-import { backgroundPhoto, frameSvg, rasterize, type FrameSpec } from "./svg";
+import { backgroundPhoto, frameSvg, photoDimAt, rasterize, type FrameSpec } from "./svg";
 import { durationOf } from "./probe";
 
 function run(args: string[]): void {
@@ -278,14 +278,24 @@ export async function render(options: RenderOptions): Promise<RenderOutcome> {
   const listLines: string[] = [];
   let lastPng = "";
 
+  // With a photo, the opening frames are drawn one by one so the photo can be
+  // shown clean and then darkened; `elapsed` is the frame list's own clock.
+  const hasPhoto = backgroundPhoto() !== undefined;
+  let elapsed = 0;
+
   cues.forEach((cue, i) => {
     const stem = String(i + 1).padStart(3, "0");
     const cueSeconds = Math.max(0.3, cue.endSec - cue.startSec);
     const animated = entryFrameCount(i, cueSeconds, entryFrames);
+    const opening = hasPhoto ? photoOpenFrameCount(elapsed, cueSeconds) : 0;
+    const single = Math.max(animated, opening);
 
-    for (let f = 0; f < animated; f++) {
+    for (let f = 0; f < single; f++) {
       const png = rasterize(
-        frameSvg(cue, frameSpec, { t: (f + 1) / animated }),
+        frameSvg(cue, frameSpec, {
+          t: animated > 0 ? Math.min(1, (f + 1) / animated) : 1,
+          photoDim: hasPhoto ? photoDimAt(elapsed + f / video.fps) : undefined,
+        }),
         path.join(workDir, `frame-${stem}-${String(f).padStart(2, "0")}.png`),
       );
       listLines.push(`file '${png.replace(/'/g, "'\\''")}'`);
@@ -294,13 +304,17 @@ export async function render(options: RenderOptions): Promise<RenderOutcome> {
     }
 
     const held = rasterize(
-      frameSvg(cue, frameSpec, { t: 1 }),
+      frameSvg(cue, frameSpec, {
+        t: 1,
+        photoDim: hasPhoto ? photoDimAt(elapsed + single / video.fps) : undefined,
+      }),
       path.join(workDir, `frame-${stem}-hold.png`),
     );
-    const holdSeconds = Math.max(0.04, cueSeconds - animated / video.fps);
+    const holdSeconds = Math.max(0.04, cueSeconds - single / video.fps);
     listLines.push(`file '${held.replace(/'/g, "'\\''")}'`);
     listLines.push(`duration ${holdSeconds.toFixed(4)}`);
     lastPng = held;
+    elapsed += single / video.fps + holdSeconds;
   });
 
   // The concat demuxer drops the final entry's duration unless the last file
@@ -391,6 +405,16 @@ export function generatedAssets(): MediaAsset[] {
 export function entryFrameCount(cueIndex: number, cueSeconds: number, entryFrames: number): number {
   if (cueIndex === 0) return 0;
   return Math.max(0, Math.min(entryFrames, Math.floor(cueSeconds * video.fps) - 1));
+}
+
+/**
+ * Frames of a cue that fall inside the photo opening and so are drawn one by
+ * one. Zero once the opening is over; never the cue's last frame, which holds.
+ */
+export function photoOpenFrameCount(elapsedSec: number, cueSeconds: number): number {
+  const remaining = motion.photoOpenHoldSec + motion.photoOpenFadeSec - elapsedSec;
+  if (remaining <= 0) return 0;
+  return Math.max(0, Math.min(Math.ceil(remaining * video.fps), Math.floor(cueSeconds * video.fps) - 1));
 }
 
 /** The video filter chain. It closes on a fade to black and opens on none. */

@@ -51,3 +51,21 @@ test("a photo whose licence needs permission, or has none stated, is refused", (
     assert.equal(validateMediaRights(generatedAssets()).length, 1),
   );
 });
+
+test("with a photo the clip opens on it clean, then darkens to the normal level", async () => {
+  const { PHOTO_DIM, photoDimAt } = await import("../automation/src/render/svg");
+  const { photoOpenFrameCount } = await import("../automation/src/render/ffmpeg");
+  const { motion, video } = await import("../automation/src/config");
+  const openSec = motion.photoOpenHoldSec + motion.photoOpenFadeSec;
+
+  assert.equal(photoDimAt(0), 0, "frame 0 shows the photo undarkened");
+  assert.equal(photoDimAt(motion.photoOpenHoldSec), 0);
+  const mid = photoDimAt(motion.photoOpenHoldSec + motion.photoOpenFadeSec / 2);
+  assert.ok(mid > 0 && mid < PHOTO_DIM, "it ramps rather than cuts");
+  assert.equal(photoDimAt(openSec), PHOTO_DIM);
+  assert.equal(photoDimAt(30), PHOTO_DIM, "the rest of the clip is as dark as before");
+
+  assert.equal(photoOpenFrameCount(0, 4), Math.ceil(openSec * video.fps));
+  assert.equal(photoOpenFrameCount(0, 0.5), 14, "a short first cue keeps its last frame as the hold");
+  assert.equal(photoOpenFrameCount(openSec, 4), 0, "nothing is drawn frame by frame after the opening");
+});

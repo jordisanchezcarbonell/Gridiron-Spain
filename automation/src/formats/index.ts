@@ -66,8 +66,11 @@ export const FORMATS: Record<ClipFormat, FormatSpec> = {
     source: "research/**/*.md (long-form research, excluding daily)",
     // 30-45s (7-12-2026): at 50-75s the stories plateaued at ~700 plays. One
     // arc per clip, told short, rather than the whole research file.
+    // Floor lowered from 30s to 15s (12-12-2026): watch time on the 30-45s
+    // clips was 2-5s, so a two-beat story may now go out short instead of
+    // being padded to the old floor. The target is unchanged.
     targetDurationSec: 35,
-    minDurationSec: 30,
+    minDurationSec: 15,
     maxDurationSec: 45,
     maxBodyBeats: 5,
     wordsPerBeat: 20,

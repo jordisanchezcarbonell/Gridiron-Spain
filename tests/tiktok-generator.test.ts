@@ -287,7 +287,7 @@ test("the scene list opens on a hook and lands on a conclusion plus the CTA", ()
 test("the formats carry the requested bands", () => {
   assert.equal(FORMATS.news.minDurationSec, 20);
   assert.equal(FORMATS.news.maxDurationSec, 45);
-  assert.equal(FORMATS.explainer.minDurationSec, 30);
+  assert.equal(FORMATS.explainer.minDurationSec, 15);
   assert.equal(FORMATS.explainer.maxDurationSec, 45);
 });
 

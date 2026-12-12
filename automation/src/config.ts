@@ -39,7 +39,7 @@ export const video = {
   minDurationSec: 20,
   /**
    * Below this a clip is broken, not merely short, and is always rejected.
-   * The format bands (NEWS 20-45s, EXPLAINER 30-45s) sit above it.
+   * The format bands (NEWS 20-45s, EXPLAINER 15-45s) start at or above it.
    */
   absoluteMinDurationSec: 15,
 } as const;
@@ -180,6 +180,14 @@ export const motion = {
   transitionSec: 0.2,
   /** How long a card's caption takes to settle into place. */
   entrySec: 0.32,
+  /**
+   * With a background photo, the clip opens on the photo itself (12-12-2026):
+   * it is shown undarkened for `photoOpenHoldSec`, then darkens to its normal
+   * level over `photoOpenFadeSec`. The hook is on screen throughout. Without
+   * a photo neither value has any effect.
+   */
+  photoOpenHoldSec: 0.7,
+  photoOpenFadeSec: 0.4,
   /**
    * Fade to black at the end. There is no fade *from* black (8-12-2026): the
    * first frame is the cover on the profile grid and the half second in which

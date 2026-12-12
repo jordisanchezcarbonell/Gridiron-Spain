@@ -108,7 +108,7 @@ test("the two templates are visually distinguishable", () => {
   // carries ~40 words per story, a research document carries far more.
   assert.equal(FORMATS.news.minDurationSec, 20);
   assert.equal(FORMATS.news.maxDurationSec, 45);
-  assert.equal(FORMATS.explainer.minDurationSec, 30);
+  assert.equal(FORMATS.explainer.minDurationSec, 15);
   assert.equal(FORMATS.explainer.maxDurationSec, 45);
   for (const spec of Object.values(FORMATS)) {
     assert.ok(spec.minDurationSec < spec.targetDurationSec);
@@ -288,7 +288,7 @@ test("a clip outside its format band is an error in both directions", () => {
     "error",
   );
 
-  // EXPLAINER: 30-45s.
+  // EXPLAINER: 15-45s (the floor was 30s until 12-12-2026).
   assert.equal(
     validateOutput(script({ format: "explainer" }), probe({ durationSec: 40 })).find(
       (i) => i.rule === "duration",
@@ -296,7 +296,13 @@ test("a clip outside its format band is an error in both directions", () => {
     undefined,
   );
   assert.equal(
-    validateOutput(script({ format: "explainer" }), probe({ durationSec: 27 })).find(
+    validateOutput(script({ format: "explainer" }), probe({ durationSec: 18 })).find(
+      (i) => i.rule === "duration",
+    ),
+    undefined,
+  );
+  assert.equal(
+    validateOutput(script({ format: "explainer" }), probe({ durationSec: 13 })).find(
       (i) => i.rule === "duration",
     )?.severity,
     "error",

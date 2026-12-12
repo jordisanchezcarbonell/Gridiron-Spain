@@ -89,14 +89,9 @@ export function validateMediaRights(assets: MediaAsset[]): ValidationIssue[] {
 }
 
 /**
- * Target band is 30-60s. Over the maximum is always an error: the clip would be
- * cut by the platform or lose the viewer.
- *
- * Under the target is an error for EXPLAINER, which draws on long-form research
- * and has the material to fill it. For NEWS it is a *warning* down to the
- * absolute floor: a radar briefing carries ~40 words per story, which narrates
- * to under 30s, and inflating the pauses to reach the target produces a slower,
- * worse clip. The shortfall is reported on every run rather than hidden.
+ * Each format carries its own band (see `FORMATS`). Over the maximum is always
+ * an error: the clip would be cut by the platform or lose the viewer. Under the
+ * format's minimum, or under the absolute floor, is an error too.
  */
 export function validateDuration(script: VideoScript, measuredSec: number): ValidationIssue[] {
   const spec = formatSpec(script.format);

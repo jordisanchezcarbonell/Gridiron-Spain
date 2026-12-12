@@ -14,7 +14,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import type { Cue, TemplateId } from "../types";
-import { branding, safeArea, safeBox, typography, video } from "../config";
+import { branding, motion, safeArea, safeBox, typography, video } from "../config";
 import { graphicFor } from "./graphics";
 
 /** XML-escapes text so quotes and ampersands in headlines cannot break the SVG. */
@@ -52,6 +52,11 @@ export interface FrameSpec {
  */
 export interface EntryProgress {
   t: number;
+  /**
+   * Overlay opacity on the background photo for this frame. Defaults to the
+   * full `PHOTO_DIM`; only the opening frames of a clip pass less.
+   */
+  photoDim?: number;
 }
 
 /**
@@ -220,13 +225,43 @@ export function backgroundPhoto(env: NodeJS.ProcessEnv = process.env): Backgroun
   };
 }
 
-let photoLayerCache: { key: string; svg: string } | undefined;
+/** How dark the overlay on the photo is once the clip is under way. */
+export const PHOTO_DIM = 0.58;
 
-/** The photo cropped to the frame, darkened so the type stays legible. */
-function photoLayer(): string {
+/**
+ * Overlay opacity on the background photo at `tSec` into the clip: none while
+ * the photo is held clean at the opening, then a linear ramp to `PHOTO_DIM`.
+ */
+export function photoDimAt(tSec: number): number {
+  const { photoOpenHoldSec: hold, photoOpenFadeSec: fade } = motion;
+  if (tSec <= hold) return 0;
+  if (fade <= 0 || tSec >= hold + fade) return PHOTO_DIM;
+  return (PHOTO_DIM * (tSec - hold)) / fade;
+}
+
+let photoLayerCache: { key: string; data: string } | undefined;
+
+/**
+ * The photo cropped to the frame, darkened by `dim` so the type stays legible.
+ * The top and bottom shade is always there: the kicker and the brand lockup
+ * sit on it even while the middle of the photo is shown clean.
+ */
+function photoLayer(dim: number): string {
   const photo = backgroundPhoto();
   if (!photo) return "";
-  if (photoLayerCache?.key === photo.path) return photoLayerCache.svg;
+  const creditY = video.height - safeArea.bottom + 250;
+  const layer = (data: string): string =>
+    [
+      `  <image x="0" y="0" width="${video.width}" height="${video.height}" href="data:image/jpeg;base64,${data}"/>`,
+      dim > 0
+        ? `  <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="${branding.background}" opacity="${dim.toFixed(3)}"/>`
+        : "",
+      `  <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="url(#bgShade)"/>`,
+      photo.credit
+        ? `  <text x="${safeBox.x}" y="${creditY}" font-family="${typography.stack}" font-size="22" fill="${branding.muted}" opacity="0.8">${escapeXml(photo.credit)}</text>`
+        : "",
+    ].join("\n");
+  if (photoLayerCache?.key === photo.path) return layer(photoLayerCache.data);
 
   // Cropped and embedded once: librsvg will not load a file outside the SVG's
   // own directory, and a 1080x1920 JPEG keeps each frame's SVG small.
@@ -243,20 +278,11 @@ function photoLayer(): string {
   const data = fs.readFileSync(cropped).toString("base64");
   fs.rmSync(cropped, { force: true });
 
-  const creditY = video.height - safeArea.bottom + 250;
-  const svg = [
-    `  <image x="0" y="0" width="${video.width}" height="${video.height}" href="data:image/jpeg;base64,${data}"/>`,
-    `  <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="${branding.background}" opacity="0.58"/>`,
-    `  <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="url(#bgShade)"/>`,
-    photo.credit
-      ? `  <text x="${safeBox.x}" y="${creditY}" font-family="${typography.stack}" font-size="22" fill="${branding.muted}" opacity="0.8">${escapeXml(photo.credit)}</text>`
-      : "",
-  ].join("\n");
-  photoLayerCache = { key: photo.path, svg };
-  return svg;
+  photoLayerCache = { key: photo.path, data };
+  return layer(data);
 }
 
-function document(body: string): string {
+function document(body: string, photoDim: number): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${video.width}" height="${video.height}">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
@@ -272,7 +298,7 @@ function document(body: string): string {
     </linearGradient>
   </defs>
   <rect x="0" y="0" width="${video.width}" height="${video.height}" fill="url(#bg)"/>
-${photoLayer()}
+${photoLayer(photoDim)}
 ${body}
 </svg>
 `;
@@ -379,7 +405,7 @@ export function frameSvg(cue: Cue, spec: FrameSpec, entry: EntryProgress = { t: 
   );
 
   parts.push(brandLockup(spec.accent));
-  return document(parts.join("\n"));
+  return document(parts.join("\n"), entry.photoDim ?? PHOTO_DIM);
 }
 
 /** True when an SVG rasteriser is installed. */
