@@ -54,7 +54,7 @@ export const comoEmpezarAJugar: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-femenina", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-12",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-09",
@@ -88,8 +88,8 @@ export const comoEmpezarAJugar: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Para encontrar el tuyo, mira el [[link:map|mapa de clubes]] o las guías por zona: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]] y [[link:articles/futbol-americano-murcia|Murcia]].",
-        en: "To find yours, check the [[link:map|club map]] or the area guides: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]] and [[link:articles/futbol-americano-murcia|Murcia]].",
+        es: "Para encontrar el tuyo, mira el [[link:map|mapa de clubes]] o las guías por zona: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]], [[link:articles/futbol-americano-murcia|Murcia]], [[link:articles/futbol-americano-zaragoza|Zaragoza]], [[link:articles/futbol-americano-sevilla|Sevilla]] y [[link:articles/futbol-americano-mallorca|Mallorca]].",
+        en: "To find yours, check the [[link:map|club map]] or the area guides: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]], [[link:articles/futbol-americano-murcia|Murcia]], [[link:articles/futbol-americano-zaragoza|Zaragoza]], [[link:articles/futbol-americano-sevilla|Seville]] and [[link:articles/futbol-americano-mallorca|Mallorca]].",
       },
     },
 
