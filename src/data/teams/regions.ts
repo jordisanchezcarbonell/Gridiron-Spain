@@ -21,11 +21,11 @@ export const regionalTeams: Team[] = [
     categories: ["senior-men"],
     currentCompetitions: [
       {
-        competitionId: "lnfa",
-        season: "2025-26",
-        tier: "Serie A · Conferencia Oeste",
+        competitionId: "lnfa-2",
+        season: "2026-27",
+        tier: "Grupo Norte",
         verificationStatus: "verified",
-        sourceIds: ["fefa-team-mariners", "fefa-lnfa-mariners-descenso-2026"],
+        sourceIds: ["fefa-lnfa2-page-2026-27"],
       },
     ],
     venue: {
@@ -91,6 +91,7 @@ export const regionalTeams: Team[] = [
       "mariners-historia",
       "wiki-mariners-es",
       "fefa-lnfa-mariners-descenso-2026",
+      "fefa-lnfa2-page-2026-27",
       "fefa-calendario-2026-27",
       "fefa-palmares",
       "osm-nominatim",
@@ -98,8 +99,8 @@ export const regionalTeams: Team[] = [
     verificationStatus: "partial",
     lastVerifiedAt: "2026-10-18",
     researchNotes: {
-      es: "Año 2001 = primer partido (12-04-2001) según la web del club; inscripción formal como club en octubre de 2002 según Wikipedia. Competición 2026-27 (LNFA 2) pendiente de que FEFA publique la composición. FEFA no lista web; gijonmariners.com está activa.",
-      en: "2001 = first game (12 Apr 2001) per club site; formal registration Oct 2002 per Wikipedia. 2026-27 LNFA 2 placement pending FEFA publication. FEFA lists no website; gijonmariners.com is live.",
+      es: "Año 2001 = primer partido (12-04-2001) según la web del club; inscripción formal como club en octubre de 2002 según Wikipedia. Competición 2026-27: grupo Norte de la LNFA 2, según la página de la FEFA consultada el 12-12-2026. FEFA no lista web; gijonmariners.com está activa.",
+      en: "2001 = first game (12 Apr 2001) per club site; formal registration Oct 2002 per Wikipedia. 2026-27 competition: LNFA 2 North group, per the FEFA page checked on 12 Dec 2026. FEFA lists no website; gijonmariners.com is live.",
     },
   },
   {

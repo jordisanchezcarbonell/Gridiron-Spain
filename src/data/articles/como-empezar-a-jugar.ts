@@ -88,8 +88,8 @@ export const comoEmpezarAJugar: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Para encontrar el tuyo, mira el [[link:map|mapa de clubes]] o las guías por zona: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]], [[link:articles/futbol-americano-murcia|Murcia]], [[link:articles/futbol-americano-zaragoza|Zaragoza]], [[link:articles/futbol-americano-sevilla|Sevilla]] y [[link:articles/futbol-americano-mallorca|Mallorca]].",
-        en: "To find yours, check the [[link:map|club map]] or the area guides: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]], [[link:articles/futbol-americano-murcia|Murcia]], [[link:articles/futbol-americano-zaragoza|Zaragoza]], [[link:articles/futbol-americano-sevilla|Seville]] and [[link:articles/futbol-americano-mallorca|Mallorca]].",
+        es: "Para encontrar el tuyo, mira el [[link:map|mapa de clubes]] o las guías por zona: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]], [[link:articles/futbol-americano-murcia|Murcia]], [[link:articles/futbol-americano-zaragoza|Zaragoza]], [[link:articles/futbol-americano-sevilla|Sevilla]], [[link:articles/futbol-americano-mallorca|Mallorca]] y [[link:articles/futbol-americano-asturias-cantabria-pais-vasco|Asturias, Cantabria y País Vasco]].",
+        en: "To find yours, check the [[link:map|club map]] or the area guides: [[link:articles/equipos-futbol-americano-madrid|Madrid]], [[link:articles/football-en-barcelona|Barcelona]], [[link:articles/futbol-americano-valencia|Valencia]], [[link:articles/futbol-americano-murcia|Murcia]], [[link:articles/futbol-americano-zaragoza|Zaragoza]], [[link:articles/futbol-americano-sevilla|Seville]], [[link:articles/futbol-americano-mallorca|Mallorca]] and [[link:articles/futbol-americano-asturias-cantabria-pais-vasco|Asturias, Cantabria and the Basque Country]].",
       },
     },
 

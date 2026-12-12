@@ -55,6 +55,7 @@ import { futbolAmericanoSevilla } from "./futbol-americano-sevilla";
 import { cfp2026Cuadro } from "./cfp-2026-cuadro";
 import { finde20261128 } from "./finde-2026-11-28";
 import { futbolAmericanoMallorca } from "./futbol-americano-mallorca";
+import { futbolAmericanoNorte } from "./futbol-americano-norte";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -117,4 +118,5 @@ export const articles: Article[] = [
   cfp2026Cuadro,
   finde20261128,
   futbolAmericanoMallorca,
+  futbolAmericanoNorte,
 ];
