@@ -53,7 +53,7 @@ export const ligaEspanolaFutbolAmericano: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "copa-espana", "spanish-flag-bowl", "lliga-catalana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-13",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -150,8 +150,8 @@ export const ligaEspanolaFutbolAmericano: Article = {
     {
       type: "paragraph",
       text: {
-        es: "La LNFA 2 es la segunda categoría nacional. En 2025-26 la FEFA anunció 29 equipos en cinco grupos basados en las ligas territoriales: aragonesa, valenciana, andaluza, catalana y madrileña. La fase regular empezó el 13-14 de diciembre de 2025 y la fase final la jugaron ocho equipos: el primero de cada grupo, el segundo de la Liga Catalana y los dos mejores segundos del resto. [[src:fefa-lnfa2-2025-26]] La final se jugó en junio de 2026. [[src:fefa-lnfa2-final-2026]]",
-        en: "LNFA 2 is the second national tier. In 2025-26 FEFA announced 29 teams in five groups based on the territorial leagues: Aragonese, Valencian, Andalusian, Catalan and Madrid. The regular season started on 13-14 December 2025 and eight teams reached the play-offs: each group winner, the Catalan League runner-up and the two best other runners-up. [[src:fefa-lnfa2-2025-26]] The final was played in June 2026. [[src:fefa-lnfa2-final-2026]]",
+        es: "La LNFA 2 es la segunda categoría nacional. En 2025-26 la FEFA anunció 29 equipos en cinco grupos basados en las ligas territoriales: aragonesa, valenciana, andaluza, catalana y madrileña. La fase regular empezó el 13-14 de diciembre de 2025 y la fase final la jugaron ocho equipos: el primero de cada grupo, el segundo de la Liga Catalana y los dos mejores segundos del resto. [[src:fefa-lnfa2-2025-26]] La final se jugó en junio de 2026. [[src:fefa-lnfa2-final-2026]] El calendario de la temporada siguiente, jornada a jornada, está en [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|LNFA 2 2026-27: calendario completo, grupos y equipos]].",
+        en: "LNFA 2 is the second national tier. In 2025-26 FEFA announced 29 teams in five groups based on the territorial leagues: Aragonese, Valencian, Andalusian, Catalan and Madrid. The regular season started on 13-14 December 2025 and eight teams reached the play-offs: each group winner, the Catalan League runner-up and the two best other runners-up. [[src:fefa-lnfa2-2025-26]] The final was played in June 2026. [[src:fefa-lnfa2-final-2026]] The following season's schedule, round by round, is in [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|LNFA 2 2026-27: full schedule, groups and teams]].",
       },
     },
     { type: "heading", level: 2, id: "ligas-regionales", text: { es: "Las ligas regionales", en: "The regional leagues" } },

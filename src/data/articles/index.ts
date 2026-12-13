@@ -58,6 +58,7 @@ import { finde20261128 } from "./finde-2026-11-28";
 import { futbolAmericanoMallorca } from "./futbol-americano-mallorca";
 import { futbolAmericanoNorte } from "./futbol-americano-norte";
 import { futbolAmericanoGranada } from "./futbol-americano-granada";
+import { lnfa2Calendario202627 } from "./lnfa-2-2026-27-calendario";
 
 /**
  * Article registry. Add a new file per article and register it here.
@@ -122,5 +123,6 @@ export const articles: Article[] = [
   futbolAmericanoMallorca,
   futbolAmericanoNorte,
   futbolAmericanoGranada,
+  lnfa2Calendario202627,
   armyGanaANavy2026,
 ];
