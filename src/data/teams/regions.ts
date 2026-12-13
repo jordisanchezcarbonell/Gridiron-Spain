@@ -117,13 +117,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "junior", "youth"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Madrileña",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-smilodons"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Madrid", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -177,6 +171,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     sourceIds: [
+      "fefa-lnfa2-page-2026-27",
       "fefa-team-smilodons",
       "smilodons-historia",
       "fefa-lnfa2-2025-26",
@@ -402,13 +397,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Norte",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-penguins"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Norte", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -443,6 +432,7 @@ export const regionalTeams: Team[] = [
     ],
     honours: [],
     sourceIds: [
+      "fefa-lnfa2-page-2026-27",
       "fefa-team-penguins",
       "penguins-web",
       "fefa-lnfa2-2025-26",
@@ -785,13 +775,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Norte",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-coyotes"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Norte", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -845,7 +829,7 @@ export const regionalTeams: Team[] = [
       { title: { es: "Subcampeón LNFA Junior", en: "LNFA Junior runner-up" }, year: 2017, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
       { title: { es: "Campeón de la Liga Norte (FEFAPA)", en: "Liga Norte champion (FEFAPA)" }, year: 2019, sourceIds: ["coyotes-historia-archivo", "wiki-coyotes-es"], verificationStatus: "verified" },
     ],
-    sourceIds: ["fefa-team-coyotes", "wiki-coyotes-es", "coyotes-historia-archivo", "fefa-lnfa2-2025-26", "fefa-palmares", "osm-nominatim"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-coyotes", "wiki-coyotes-es", "coyotes-historia-archivo", "fefa-lnfa2-2025-26", "fefa-palmares", "osm-nominatim"],
     verificationStatus: "partial",
     lastVerifiedAt: "2026-10-02",
     researchNotes: {
@@ -867,13 +851,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Norte",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-bisons"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Norte", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -906,7 +884,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     honours: [],
-    sourceIds: ["fefa-team-bisons", "wiki-bisons-es", "fefa-lnfa2-2025-26", "osm-nominatim"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-bisons", "wiki-bisons-es", "fefa-lnfa2-2025-26", "osm-nominatim"],
     verificationStatus: "partial",
     lastVerifiedAt: "2026-10-02",
     researchNotes: {
@@ -1463,13 +1441,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Catalana",
-        verificationStatus: "unverified",
-        sourceIds: ["fefa-lnfa2-2025-26"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -1504,7 +1476,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     honours: [],
-    sourceIds: ["fefa-lnfa2-2025-26", "ducs-el-club", "platjadaro-guia-entitats", "fefa-copa-cuartos-2023", "osm-nominatim"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-lnfa2-2025-26", "ducs-el-club", "platjadaro-guia-entitats", "fefa-copa-cuartos-2023", "osm-nominatim"],
     verificationStatus: "partial",
     lastVerifiedAt: "2026-10-02",
     researchNotes: {
@@ -1526,13 +1498,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "junior"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Madrileña",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-goldbats"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Madrid", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -1571,6 +1537,7 @@ export const regionalTeams: Team[] = [
     ],
     honours: [],
     sourceIds: [
+      "fefa-lnfa2-page-2026-27",
       "fefa-team-goldbats",
       "fefa-lnfa2-2025-26",
       "historias-deporte-pinteno-goldbats",
@@ -1600,13 +1567,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle"],
     categories: ["senior-men", "junior"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Madrileña",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-jabatos"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Madrid", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -1648,7 +1609,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     honours: [],
-    sourceIds: ["fefa-team-jabatos", "fefa-lnfa2-2025-26", "trescantos-jabatos", "fefa-palmares", "osm-nominatim"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-jabatos", "fefa-lnfa2-2025-26", "trescantos-jabatos", "fefa-palmares", "osm-nominatim"],
     verificationStatus: "partial",
     lastVerifiedAt: "2026-10-02",
     researchNotes: {

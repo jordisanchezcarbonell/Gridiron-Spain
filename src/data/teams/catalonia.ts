@@ -170,7 +170,7 @@ export const cataloniaTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "junior", "youth"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Catalana", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: { es: "CEM Bon Pastor", en: "CEM Bon Pastor" },
@@ -204,7 +204,7 @@ export const cataloniaTeams: Team[] = [
       { title: { es: "Campeón Spanish Flag Bowl Open", en: "Spanish Flag Bowl Open champion" }, competitionId: "spanish-flag-bowl", year: 2025, sourceIds: ["fefa-palmares-flag"], verificationStatus: "verified" },
       { title: { es: "Campeón LNFA Cadete (como Bocs/Pagesos)", en: "LNFA Cadete champion (as Bocs/Pagesos)" }, year: 2025, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["fefa-team-pagesos", "pagesos-web", "spanishbowl-pagesos-2025", "fcfa-pagesos", "fefa-palmares", "fefa-palmares-flag", "fefa-lnfa2-2025-26"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-pagesos", "pagesos-web", "spanishbowl-pagesos-2025", "fcfa-pagesos", "fefa-palmares", "fefa-palmares-flag", "fefa-lnfa2-2025-26"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
     researchNotes: {
@@ -294,7 +294,7 @@ export const cataloniaTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "senior-women", "junior", "youth"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Catalana", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
       { competitionId: "lnfa-femenina", season: "2025-26", verificationStatus: "verified", sourceIds: ["fefa-femenina-2025-26"] },
     ],
     venue: {
@@ -321,7 +321,7 @@ export const cataloniaTeams: Team[] = [
     honours: [
       { title: { es: "Campeón LNFA Cadete", en: "LNFA Cadete champion" }, year: 2016, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["bufals-historia", "fcfa-historia", "fefa-team-bufals", "fcfa-bufals", "fefa-palmares", "fefa-lnfa2-2025-26", "fefa-femenina-2025-26"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "bufals-historia", "fcfa-historia", "fefa-team-bufals", "fcfa-bufals", "fefa-palmares", "fefa-lnfa2-2025-26", "fefa-femenina-2025-26"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
     researchNotes: {
@@ -343,7 +343,7 @@ export const cataloniaTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "junior", "youth"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Catalana", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: { es: "CEM Bon Pastor (según FEFA)", en: "CEM Bon Pastor (per FEFA)" },
@@ -370,7 +370,7 @@ export const cataloniaTeams: Team[] = [
       { title: { es: "Campeón LNFA 2", en: "LNFA 2 champion" }, competitionId: "lnfa-2", year: 2004, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
       { title: { es: "Campeón LNFA 2", en: "LNFA 2 champion" }, competitionId: "lnfa-2", year: 2005, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["uroloki-web", "fefa-team-uroloki", "fcfa-uroloki", "fefa-palmares", "fefa-lnfa2-2025-26"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "uroloki-web", "fefa-team-uroloki", "fcfa-uroloki", "fefa-palmares", "fefa-lnfa2-2025-26"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
     researchNotes: { es: "Campo: FEFA indica Bon Pastor y FCFA el Camp Municipal Menorca. Título de 2003 por confirmar.", en: "Ground: FEFA lists Bon Pastor, FCFA lists Camp Municipal Menorca. 2003 title to confirm." },
@@ -390,7 +390,7 @@ export const cataloniaTeams: Team[] = [
     categories: ["senior-men", "senior-women", "junior", "youth"],
     currentCompetitions: [
       { competitionId: "lnfa-femenina", season: "2025-26", verificationStatus: "verified", sourceIds: ["fefa-femenina-final-2026"] },
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Catalana", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: { es: "Complex Poliesportiu Can Llobet", en: "Complex Poliesportiu Can Llobet" },
@@ -426,7 +426,7 @@ export const cataloniaTeams: Team[] = [
       })),
       { title: { es: "Campeón LNFA Junior", en: "LNFA Junior champion" }, year: 2006, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["enciclopedia-rookies", "fefa-team-rookies", "fcfa-rookies", "fefa-palmares", "fefa-femenina-final-2026", "fefa-lnfa2-2025-26"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "enciclopedia-rookies", "fefa-team-rookies", "fcfa-rookies", "fefa-palmares", "fefa-femenina-final-2026", "fefa-lnfa2-2025-26"],
     verificationStatus: "verified",
     lastVerifiedAt: V,
   },
@@ -444,7 +444,7 @@ export const cataloniaTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "junior", "youth"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Catalana", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: { es: "Camp Municipal d'Esports d'Argentona", en: "Camp Municipal d'Esports d'Argentona" },
@@ -471,7 +471,7 @@ export const cataloniaTeams: Team[] = [
       { title: { es: "Campeón LNFA Junior", en: "LNFA Junior champion" }, year: 2010, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
       { title: { es: "Campeón LNFA Cadete (como Bocs/Pagesos)", en: "LNFA Cadete champion (as Bocs/Pagesos)" }, year: 2025, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["esportiu-maresme-bocs-2021", "enciclopedia-bocs", "fefa-team-bocs", "fcfa-bocs", "fefa-palmares", "fefa-lnfa2-2025-26"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "esportiu-maresme-bocs-2021", "enciclopedia-bocs", "fefa-team-bocs", "fcfa-bocs", "fefa-palmares", "fefa-lnfa2-2025-26"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
     researchNotes: { es: "Año de fundación: 1990 (enciclopedia.cat) frente a 1992 (prensa local y FEFA).", en: "Founding year: 1990 (enciclopedia.cat) vs 1992 (local press and FEFA)." },
@@ -490,7 +490,7 @@ export const cataloniaTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Catalana", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: { es: "Camp de Futbol Municipal Reddis", en: "Camp de Futbol Municipal Reddis" },
@@ -539,7 +539,7 @@ export const cataloniaTeams: Team[] = [
       })),
       { title: { es: "Subcampeón LNFA (Spanish Bowl)", en: "LNFA runner-up (Spanish Bowl)" }, competitionId: "lnfa", year: 2017, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["enciclopedia-imperials", "wiki-reus-imperials-en", "diaritarragona-imperials-final-2017", "fefa-team-imperials", "fcfa-imperials", "reus-esport-reddis", "fefa-palmares", "fefa-lnfa2-2025-26"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "enciclopedia-imperials", "wiki-reus-imperials-en", "diaritarragona-imperials-final-2017", "fefa-team-imperials", "fcfa-imperials", "reus-esport-reddis", "fefa-palmares", "fefa-lnfa2-2025-26"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
     researchNotes: { es: "Coordenadas del campo Reddis pendientes; categorías inferiores y flag por confirmar. Las ocho ligas y dos copas catalanas solo constan en Wikipedia: no están en el palmarés de la FEFA y por eso quedan en la historia y no en el palmarés de la ficha. Wikipedia tampoco recoge el título de LNFA 2 de 2007 que sí da la FEFA.", en: "Reddis field coordinates pending; youth and flag sections to confirm. The eight Catalan leagues and two cups appear only in Wikipedia: they are absent from the FEFA honours list, so they stay in the history rather than in this entry's honours. Wikipedia also omits the 2007 LNFA 2 title that FEFA does record." },

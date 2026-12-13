@@ -193,7 +193,7 @@ export const madridTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "senior-women"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2025-26", tier: "Conferencia Madrileña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2025-26"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Madrid", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: { es: "Campo de Rugby Los Arbolitos (Vallecas)", en: "Campo de Rugby Los Arbolitos (Vallecas)" },
@@ -235,7 +235,7 @@ export const madridTeams: Team[] = [
     honours: [
       { title: { es: "Campeón Spanish Flag Bowl Femenina", en: "Spanish Flag Bowl Women's champion" }, competitionId: "spanish-flag-bowl", year: 2025, sourceIds: ["fefa-palmares-flag"], verificationStatus: "verified" },
     ],
-    sourceIds: ["fefa-team-capitals", "capitals-web", "fefa-lnfa2-page-2025-26", "fefa-palmares-flag"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-capitals", "capitals-web", "fefa-lnfa2-page-2025-26", "fefa-palmares-flag"],
     verificationStatus: "partial",
     lastVerifiedAt: V,
     researchNotes: { es: "La FEFA sí tiene ficha del club: a 21-10-2026 /equipos/madrid-capitals/ responde con calendario y clasificación, así que la nota anterior («no tiene ficha») queda corregida. Coordenadas del campo pendientes.", en: "FEFA does have a club page: as of 21 October 2026 /equipos/madrid-capitals/ returns a calendar and standings, so the earlier note (\"no page\") is corrected. Field coordinates pending." },
