@@ -25,6 +25,7 @@ import { previa20261017 } from "./previa-2026-10-17";
 import { ncaaJornadaHistorica20261017 } from "./ncaa-jornada-historica-2026-10-17";
 import { antesDe1988 } from "./antes-de-1988";
 import { armyNavyPlayoff24_2027 } from "./army-navy-game-playoff-24-equipos-2027";
+import { armyGanaANavy2026 } from "./army-gana-a-navy-27-24-2026";
 import { finde20261017 } from "./finde-2026-10-17";
 import { finde20261024 } from "./finde-2026-10-24";
 import { finde20261031 } from "./finde-2026-10-31";
@@ -119,4 +120,5 @@ export const articles: Article[] = [
   finde20261128,
   futbolAmericanoMallorca,
   futbolAmericanoNorte,
+  armyGanaANavy2026,
 ];
