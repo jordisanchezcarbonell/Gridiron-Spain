@@ -55,6 +55,7 @@ import { futbolAmericanoZaragoza } from "./futbol-americano-zaragoza";
 import { futbolAmericanoSevilla } from "./futbol-americano-sevilla";
 import { cfp2026Cuadro } from "./cfp-2026-cuadro";
 import { finde20261128 } from "./finde-2026-11-28";
+import { finde20261212 } from "./finde-2026-12-12";
 import { futbolAmericanoMallorca } from "./futbol-americano-mallorca";
 import { futbolAmericanoNorte } from "./futbol-americano-norte";
 import { futbolAmericanoGranada } from "./futbol-americano-granada";
@@ -125,4 +126,5 @@ export const articles: Article[] = [
   futbolAmericanoGranada,
   lnfa2Calendario202627,
   armyGanaANavy2026,
+  finde20261212,
 ];

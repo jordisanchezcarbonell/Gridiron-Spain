@@ -6,6 +6,7 @@ const COPA = "[[src:fafa-and-copa-final-2026]]";
 const AI = "[[src:andaluciainformacion-blue-devils-2026]]";
 const EAGLES = "[[src:sevilla-eagles-web-2026]]";
 const FLAG = "[[src:fafa-and-copa-flag-2026]]";
+const FLAG_FINAL = "[[src:fafa-and-copa-flag-campeon-2026]] [[src:historiadeportiva-copa-flag-2026]]";
 const DONDE = "[[src:fefa-donde-jugar-2026]]";
 const FINAL = "[[src:fafa-and-copa-final-acta-2026]] [[src:fafa-and-copa-campeon-2026]]";
 
@@ -54,16 +55,17 @@ export const futbolAmericanoSevilla: Article = {
   relatedCompetitionIds: ["lnfa-2"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-16",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-09",
+  lastVerifiedAt: "2026-12-16",
   readingTimeMinutes: 5,
   sourceIds: [
     "imd-sevilla-san-antonio-drago", "sevilla-ayto-cesped-linces-2025", "linces-nfl-culture-2026",
     "fafa-and-copa-final-2026", "fafa-and-copa-2025-sede", "fafa-and-copa-flag-2026",
     "sevilla-eagles-web-2026", "andaluciainformacion-blue-devils-2026", "fefa-lnfa2-page-2026-27",
     "fefa-donde-jugar-2026", "mefd-deporte-federado-2025", "fafa-and-copa-final-acta-2026", "fafa-and-copa-campeon-2026",
+    "fafa-and-copa-flag-campeon-2026", "historiadeportiva-copa-flag-2026",
   ],
   content: [
     {
@@ -120,8 +122,8 @@ export const futbolAmericanoSevilla: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Eagles y C.D. Híspalis están entre los 14 equipos de la VII Copa Andaluza de Flag, que se juega el sábado 12 de diciembre en Alfacar (Granada). ${FLAG} La federación española lista además a Aljarafe Harriers como club de flag. ${DONDE} Cómo se juega está en [[link:articles/reglas-flag-football|nuestra guía de flag football]].`,
-        en: `The Eagles and C.D. Híspalis are among the 14 teams in the 7th Andalusian Flag Cup, played on Saturday 12 December in Alfacar (Granada). ${FLAG} The Spanish federation also lists Aljarafe Harriers as a flag club. ${DONDE} How the game works is in [[link:articles/reglas-flag-football|our flag football guide]].`,
+        es: `Sevilla Eagles es el campeón de la VII Copa Andaluza de Flag: el sábado 12 de diciembre de 2026 ganó 13-12 la final a Alfacar Angels en Alfacar (Granada), en un torneo de 14 equipos. C.D. Híspalis, el otro club sevillano, fue tercero. ${FLAG_FINAL} La federación española lista además a Aljarafe Harriers como club de flag. ${DONDE} Cómo se juega está en [[link:articles/reglas-flag-football|nuestra guía de flag football]].`,
+        en: `Sevilla Eagles are the champions of the 7th Andalusian Flag Cup: on Saturday 12 December 2026 they beat Alfacar Angels 13-12 in the final in Alfacar (Granada), in a 14-team tournament. C.D. Híspalis, the other Seville club, finished third. ${FLAG_FINAL} The Spanish federation also lists Aljarafe Harriers as a flag club. ${DONDE} How the game works is in [[link:articles/reglas-flag-football|our flag football guide]].`,
       },
     },
 

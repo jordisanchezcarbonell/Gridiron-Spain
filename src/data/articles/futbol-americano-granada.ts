@@ -16,7 +16,8 @@ const DONDE = "[[src:fefa-donde-jugar-2026]]";
  * Two things are deliberately not stated: the Lions' current ground (the
  * team entry has it as unconfirmed) and how the "Copa Andaluza" the Lions
  * won in March 2026 relates to the Copa de Andalucía played in the autumn.
- * The result of the flag cup held in Alfacar on 12-12-2026 is pending.
+ * The result of the flag cup held in Alfacar on 12-12-2026 was added on
+ * 16-12-2026 from the federation and Historia Deportiva.
  */
 export const futbolAmericanoGranada: Article = {
   id: "futbol-americano-granada",
@@ -50,7 +51,7 @@ export const futbolAmericanoGranada: Article = {
   relatedCompetitionIds: ["lnfa-2", "lnfa-femenina"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-13",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-16",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-13",
@@ -68,6 +69,8 @@ export const futbolAmericanoGranada: Article = {
     "fafa-and-copa-final-acta-2026",
     "fafa-and-copa-campeon-2026",
     "fafa-and-copa-flag-2026",
+    "fafa-and-copa-flag-campeon-2026",
+    "historiadeportiva-copa-flag-2026",
     "fefa-donde-jugar-2026",
     "fefa-lnfa2-page-2026-27",
     "fefa-team-valkirias",
@@ -147,8 +150,8 @@ export const futbolAmericanoGranada: Article = {
     {
       type: "paragraph",
       text: {
-        es: `La provincia acogió la VII Copa Andaluza de Flag, convocada para el sábado 12 de diciembre de 2026 en Alfacar con 14 equipos. ${FLAG} La federación española lista además clubes de flag en Granada. ${DONDE} Cómo se juega está en nuestra guía de las [[link:articles/reglas-flag-football|reglas del flag football]].`,
-        en: `The province hosted the seventh Copa Andaluza de Flag, scheduled for Saturday 12 December 2026 in Alfacar with 14 teams. ${FLAG} The Spanish federation also lists flag clubs in Granada. ${DONDE} How the game is played is in our guide to the [[link:articles/reglas-flag-football|rules of flag football]].`,
+        es: `La provincia acogió el sábado 12 de diciembre de 2026 la VII Copa Andaluza de Flag, con 14 equipos en Alfacar. ${FLAG} El anfitrión, Alfacar Angels, llegó a la final y la perdió por un punto, 13-12, ante Sevilla Eagles. [[src:fafa-and-copa-flag-campeon-2026]] [[src:historiadeportiva-copa-flag-2026]] La federación española lista además clubes de flag en Granada. ${DONDE} Cómo se juega está en nuestra guía de las [[link:articles/reglas-flag-football|reglas del flag football]].`,
+        en: `The province hosted the seventh Copa Andaluza de Flag on Saturday 12 December 2026, with 14 teams in Alfacar. ${FLAG} The hosts, Alfacar Angels, reached the final and lost it by a point, 13-12, to Sevilla Eagles. [[src:fafa-and-copa-flag-campeon-2026]] [[src:historiadeportiva-copa-flag-2026]] The Spanish federation also lists flag clubs in Granada. ${DONDE} How the game is played is in our guide to the [[link:articles/reglas-flag-football|rules of flag football]].`,
       },
     },
 
@@ -159,7 +162,7 @@ export const futbolAmericanoGranada: Article = {
         { es: "El campo actual de los Granada Lions: en nuestra ficha figuran con sede en Maracena, pero no hemos confirmado el estadio con una fuente.", en: "The Granada Lions' current ground: our team entry has them based in Maracena, but we have not confirmed the stadium with a source." },
         { es: "Calendario de los Lions en la temporada 2026-27 y formato de la Liga Andaluza.", en: "The Lions' 2026-27 schedule and the format of the Liga Andaluza." },
         { es: "La relación entre la Copa Andaluza de marzo de 2026 y la que terminó en noviembre de 2026.", en: "How the March 2026 Copa Andaluza relates to the one that ended in November 2026." },
-        { es: "Resultado de la VII Copa Andaluza de Flag del 12 de diciembre de 2026 y nombres de los clubes de flag granadinos.", en: "The result of the seventh Copa Andaluza de Flag on 12 December 2026, and the names of Granada's flag clubs." },
+        { es: "La lista completa de los clubes de flag granadinos.", en: "The full list of Granada's flag clubs." },
         { es: "En qué competición juegan las Valkirias en 2026-27 y su año de fundación.", en: "Which competition the Valkirias play in for 2026-27, and their founding year." },
         { es: "Horarios de entrenamiento, categorías abiertas y cuotas, confirmados por cada club.", en: "Training times, open age groups and fees, confirmed by each club." },
       ],

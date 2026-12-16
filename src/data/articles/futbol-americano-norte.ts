@@ -64,7 +64,7 @@ export const futbolAmericanoNorte: Article = {
   relatedCompetitionIds: ["lnfa-2", "lnfa", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-12",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-16",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-12",
@@ -95,8 +95,8 @@ export const futbolAmericanoNorte: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: `En el norte hay cuatro clubes documentados: Gijón Mariners en [[link:teams/asturias|Asturias]], Cantabria Bisons y Berserkers Torrelavega en [[link:teams/cantabria|Cantabria]] y Coyotes Santurtzi en el [[link:teams/pais-vasco|País Vasco]]. Mariners, Bisons y Coyotes juegan en 2026-27 el grupo Norte de la LNFA 2, la segunda categoría, que empieza el 9 de enero de 2027. ${L2} Antes, el domingo 13 de diciembre de 2026, los Mariners juegan la final de la Copa de Aragón en Zaragoza. ${COPA_FINAL}`,
-        en: `There are four documented clubs in the north: Gijón Mariners in [[link:teams/asturias|Asturias]], Cantabria Bisons and Berserkers Torrelavega in [[link:teams/cantabria|Cantabria]], and Coyotes Santurtzi in the [[link:teams/pais-vasco|Basque Country]]. In 2026-27 the Mariners, Bisons and Coyotes play in the North group of LNFA 2, the second tier, which starts on 9 January 2027. ${L2} Before that, on Sunday 13 December 2026, the Mariners play the Copa de Aragón final in Zaragoza. ${COPA_FINAL}`,
+        es: `En el norte hay cuatro clubes documentados: Gijón Mariners en [[link:teams/asturias|Asturias]], Cantabria Bisons y Berserkers Torrelavega en [[link:teams/cantabria|Cantabria]] y Coyotes Santurtzi en el [[link:teams/pais-vasco|País Vasco]]. Mariners, Bisons y Coyotes juegan en 2026-27 el grupo Norte de la LNFA 2, la segunda categoría, que empieza el 9 de enero de 2027. ${L2} Antes, los Mariners llegaron a la final de la Copa de Aragón, convocada para el domingo 13 de diciembre de 2026 en Zaragoza. ${COPA_FINAL}`,
+        en: `There are four documented clubs in the north: Gijón Mariners in [[link:teams/asturias|Asturias]], Cantabria Bisons and Berserkers Torrelavega in [[link:teams/cantabria|Cantabria]], and Coyotes Santurtzi in the [[link:teams/pais-vasco|Basque Country]]. In 2026-27 the Mariners, Bisons and Coyotes play in the North group of LNFA 2, the second tier, which starts on 9 January 2027. ${L2} Before that, the Mariners reached the Copa de Aragón final, scheduled for Sunday 13 December 2026 in Zaragoza. ${COPA_FINAL}`,
       },
     },
 
@@ -152,8 +152,8 @@ export const futbolAmericanoNorte: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Su próximo partido es una final. El domingo 13 de diciembre de 2026, a las 12:00, juegan la final de la Copa de Aragón contra los [[link:teams/zaragoza-hurricanes|Zaragoza Hurricanes]] en el CDM Movera, en Zaragoza. Llegaron a ella porque su rival no se presentó a la semifinal. ${COPA_FINAL} Los detalles del partido están en la guía del [[link:articles/futbol-americano-zaragoza|fútbol americano en Zaragoza]].`,
-        en: `Their next game is a final. On Sunday 13 December 2026, at 12:00, they play the Copa de Aragón final against the [[link:teams/zaragoza-hurricanes|Zaragoza Hurricanes]] at CDM Movera in Zaragoza. They reached it because their opponents did not turn up for the semi-final. ${COPA_FINAL} Details of the game are in our guide to [[link:articles/futbol-americano-zaragoza|American football in Zaragoza]].`,
+        es: `Son finalistas de la Copa de Aragón de 2026. La final estaba convocada para el domingo 13 de diciembre, a las 12:00, contra los [[link:teams/zaragoza-hurricanes|Zaragoza Hurricanes]] en el CDM Movera, en Zaragoza. Llegaron a ella porque su rival no se presentó a la semifinal. ${COPA_FINAL} A 16 de diciembre no hemos encontrado el resultado publicado. Más sobre el rival, en la guía del [[link:articles/futbol-americano-zaragoza|fútbol americano en Zaragoza]].`,
+        en: `They are 2026 Copa de Aragón finalists. The final was scheduled for Sunday 13 December, at 12:00, against the [[link:teams/zaragoza-hurricanes|Zaragoza Hurricanes]] at CDM Movera in Zaragoza. They reached it because their opponents did not turn up for the semi-final. ${COPA_FINAL} As of 16 December we have not found the result published. There is more on their opponents in our guide to [[link:articles/futbol-americano-zaragoza|American football in Zaragoza]].`,
       },
     },
     {
@@ -223,7 +223,7 @@ export const futbolAmericanoNorte: Article = {
       type: "placeholder",
       topic: { es: "Lo que aún falta", en: "Still to confirm" },
       pending: [
-        { es: "El resultado de la final de la Copa de Aragón del 13 de diciembre de 2026: esta guía se actualizará cuando se juegue.", en: "The result of the Copa de Aragón final on 13 December 2026: this guide will be updated once it is played." },
+        { es: "El resultado de la final de la Copa de Aragón del 13 de diciembre de 2026: no lo hemos encontrado publicado a 16 de diciembre.", en: "The result of the Copa de Aragón final on 13 December 2026: as of 16 December we have not found it published." },
         { es: "Horarios y campos de los partidos del grupo Norte de la LNFA 2, que la federación aún no ha fijado.", en: "Kick-off times and venues for the LNFA 2 North group games, which the federation has not yet set." },
         { es: "En qué competición juegan los Berserkers Torrelavega en 2026-27 y su año de fundación.", en: "Which competition Berserkers Torrelavega play in for 2026-27, and their founding year." },
         { es: "Si las Gijón Mariners Girls, las Gijón Foxes 82 y las Oviedo Madbulls siguen activas: solo las tenemos en el palmarés de la federación.", en: "Whether Gijón Mariners Girls, Gijón Foxes 82 and Oviedo Madbulls are still active: we only have them in the federation's roll of honour." },

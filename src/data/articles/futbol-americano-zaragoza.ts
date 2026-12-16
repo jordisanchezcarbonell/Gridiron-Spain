@@ -15,8 +15,9 @@ const DONDE = "[[src:fefa-donde-jugar-2026]]";
  * Open points: the 22-11-2026 cup semi-final score (FAFA 2-28, club 8-28) is
  * deliberately not stated; FEFA lists no stadium for the Hurricanes' home
  * games; training days are not published; nothing is known about Zaragoza
- * Lions, Sparrows or Cuarte Stars beyond FEFA's club list. After the Copa de
- * Aragón final on 13-12-2026, update the "copa" section with the result.
+ * Lions, Sparrows or Cuarte Stars beyond FEFA's club list. On 16-12-2026 the
+ * Copa de Aragón final result (13-12-2026) was still not published anywhere
+ * we could read: update the "copa" section when it is.
  */
 export const futbolAmericanoZaragoza: Article = {
   id: "futbol-americano-zaragoza",
@@ -26,8 +27,8 @@ export const futbolAmericanoZaragoza: Article = {
     en: "American football in Zaragoza: the Hurricanes, where to watch them and how to join",
   },
   subtitle: {
-    es: "Los Zaragoza Hurricanes juegan en la máxima categoría masculina y femenina. Sus partidos en casa de 2027, la final de la Copa de Aragón del 13 de diciembre, cuánto cuesta jugar y dónde hay flag para niños.",
-    en: "Zaragoza Hurricanes play in the men's and women's top flights. Their 2027 home games, the Copa de Aragón final on 13 December, what it costs to play and where children can play flag.",
+    es: "Los Zaragoza Hurricanes juegan en la máxima categoría masculina y femenina. Sus partidos en casa de 2027, la Copa de Aragón, cuánto cuesta jugar y dónde hay flag para niños.",
+    en: "Zaragoza Hurricanes play in the men's and women's top flights. Their 2027 home games, the Copa de Aragón, what it costs to play and where children can play flag.",
   },
   excerpt: {
     es: "Guía del fútbol americano en Zaragoza y Aragón: los Hurricanes, su calendario en casa en la LNFA 2026-27, la Copa de Aragón, cuotas y licencias publicadas, el flag escolar y los demás clubes.",
@@ -50,10 +51,10 @@ export const futbolAmericanoZaragoza: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-femenina"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-16",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-09",
+  lastVerifiedAt: "2026-12-16",
   readingTimeMinutes: 5,
   sourceIds: [
     "hurricanes-web-2026", "hurricanes-tarifas-2026-27", "fafa-licencias-2026-27",
@@ -67,8 +68,8 @@ export const futbolAmericanoZaragoza: Article = {
       type: "callout",
       title: { es: "Lo esencial", en: "The essentials" },
       text: {
-        es: `El club de referencia es Zaragoza Hurricanes, que juega en Movera y compite en la LNFA masculina y en la femenina. ${LNFA} ${FEM} Próxima cita en casa: la final de la Copa de Aragón contra Gijón Mariners, el domingo 13 de diciembre a las 12:00. [[src:fafa-copa-aragon-final-2026]] La liga empieza el 16 de enero.`,
-        en: `The leading club is Zaragoza Hurricanes, who play in Movera and compete in both the men's and the women's LNFA. ${LNFA} ${FEM} Next home date: the Copa de Aragón final against Gijón Mariners, on Sunday 13 December at 12:00. [[src:fafa-copa-aragon-final-2026]] The league starts on 16 January.`,
+        es: `El club de referencia es Zaragoza Hurricanes, que juega en Movera y compite en la LNFA masculina y en la femenina. ${LNFA} ${FEM} Próxima cita en casa: el estreno en la liga contra Valencia Firebats, el sábado 16 de enero a las 18:30. ${LNFA}`,
+        en: `The leading club is Zaragoza Hurricanes, who play in Movera and compete in both the men's and the women's LNFA. ${LNFA} ${FEM} Next home date: the league opener against Valencia Firebats, on Saturday 16 January at 18:30. ${LNFA}`,
       },
     },
 
@@ -97,12 +98,12 @@ export const futbolAmericanoZaragoza: Article = {
       },
     },
 
-    { type: "heading", level: 2, id: "copa", text: { es: "Final de la Copa de Aragón: 13 de diciembre", en: "Copa de Aragón final: 13 December" } },
+    { type: "heading", level: 2, id: "copa", text: { es: "Copa de Aragón: finalistas en 2026", en: "Copa de Aragón: 2026 finalists" } },
     {
       type: "paragraph",
       text: {
-        es: "Los Hurricanes ganaron su semifinal en el campo de los Santurtzi Coyotes el 22 de noviembre. [[src:fafa-copa-aragon-semifinal-2026]] Su rival será Gijón Mariners, que pasó por la incomparecencia de su oponente. La final se juega el domingo 13 de diciembre a las 12:00 en Movera, según la federación aragonesa. [[src:fafa-copa-aragon-final-2026]]",
-        en: "The Hurricanes won their semi-final away to the Santurtzi Coyotes on 22 November. [[src:fafa-copa-aragon-semifinal-2026]] Their opponents will be Gijón Mariners, who went through when their rivals failed to appear. The final is on Sunday 13 December at 12:00 in Movera, according to the Aragonese federation. [[src:fafa-copa-aragon-final-2026]]",
+        es: "Los Hurricanes ganaron su semifinal en el campo de los Santurtzi Coyotes el 22 de noviembre. [[src:fafa-copa-aragon-semifinal-2026]] Su rival en la final era Gijón Mariners, que pasó por la incomparecencia de su oponente. La federación aragonesa la convocó para el domingo 13 de diciembre a las 12:00 en Movera. [[src:fafa-copa-aragon-final-2026]] A 16 de diciembre no hemos encontrado el resultado publicado; lo añadiremos cuando lo esté.",
+        en: "The Hurricanes won their semi-final away to the Santurtzi Coyotes on 22 November. [[src:fafa-copa-aragon-semifinal-2026]] Their opponents in the final were Gijón Mariners, who went through when their rivals failed to appear. The Aragonese federation scheduled it for Sunday 13 December at 12:00 in Movera. [[src:fafa-copa-aragon-final-2026]] As of 16 December we have not found the result published; we will add it once it is.",
       },
     },
 
@@ -187,7 +188,8 @@ export const futbolAmericanoZaragoza: Article = {
       topic: { es: "Lo que no hemos podido confirmar", en: "What we could not confirm" },
       pending: [
         { es: "Días, horas y lugar de entrenamiento de los Hurricanes: el club no los publica.", en: "The Hurricanes' training days, times and venue: the club does not publish them." },
-        { es: "El marcador de la semifinal de Copa: la federación aragonesa da 2-28 y el club, 8-28. A 9 de diciembre ninguno de los dos lo ha corregido.", en: "The cup semi-final score: the Aragonese federation gives 2-28 and the club 8-28. As of 9 December neither has corrected it." },
+        { es: "El resultado de la final de la Copa de Aragón del 13 de diciembre: no aparece en la federación aragonesa ni en las webs de los dos clubes.", en: "The result of the Copa de Aragón final on 13 December: it is not on the Aragonese federation's site or either club's." },
+        { es: "El marcador de la semifinal de Copa: la federación aragonesa da 2-28 y el club, 8-28. A 16 de diciembre ninguno de los dos lo ha corregido.", en: "The cup semi-final score: the Aragonese federation gives 2-28 and the club 8-28. As of 16 December neither has corrected it." },
         { es: "La fecha del primer partido en casa del equipo femenino: 16 de enero según la FEFA, 23 de enero según el calendario del club.", en: "The date of the women's first home game: 16 January according to FEFA, 23 January according to the club's calendar." },
         { es: "Campo, competición y contacto de Zaragoza Lions, Zaragoza Sparrows y Cuarte de Huerva Stars.", en: "Ground, competition and contact for Zaragoza Lions, Zaragoza Sparrows and Cuarte de Huerva Stars." },
         { es: "Si hay clubes en Huesca o Teruel: no hemos encontrado ninguno.", en: "Whether there are clubs in Huesca or Teruel: we found none." },
