@@ -44,7 +44,7 @@ export const equiposNfl: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-19",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-11-28",
@@ -66,6 +66,13 @@ export const equiposNfl: Article = {
       text: {
         es: "La NFL tiene 32 equipos divididos en dos conferencias de 16, la AFC (American Football Conference) y la NFC (National Football Conference). [[src:equipos-nfl-nfl-teams]] Cada conferencia tiene cuatro divisiones de cuatro equipos: Este, Norte, Sur y Oeste. [[src:equipos-nfl-nfl-division-standings-2026]]",
         en: "The NFL has 32 teams split into two conferences of 16, the AFC (American Football Conference) and the NFC (National Football Conference). [[src:equipos-nfl-nfl-teams]] Each conference has four four-team divisions: East, North, South and West. [[src:equipos-nfl-nfl-division-standings-2026]]",
+      },
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: "¿Todavía no tienes equipo? Haz el [[link:quiz|test para elegir un equipo de la NFL]] y busca su próximo partido en la [[link:agenda|agenda del fin de semana]].",
+        en: "Still looking for a team? Take the [[link:quiz|NFL team quiz]] and check [[link:agenda|this weekend’s schedule]] for their next game.",
       },
     },
     {

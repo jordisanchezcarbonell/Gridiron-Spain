@@ -24,7 +24,7 @@ const games: ScheduledGame[] = [
   { id: "nfl-2026-w15-bears-bills", competitionId: "nfl", kickoffUtc: "2026-12-20T01:20:00Z", away: "Chicago Bears", home: "Buffalo Bills", sourceIds: [nfl], verificationStatus: "verified" },
   { id: "nfl-2026-w15-ravens-steelers", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Baltimore Ravens", home: "Pittsburgh Steelers", sourceIds: [nfl], verificationStatus: "verified" },
   { id: "nfl-2026-w15-falcons-commanders", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Atlanta Falcons", home: "Washington Commanders", usTv: "FOX", sourceIds: [nfl], verificationStatus: "verified" },
-  { id: "nfl-2026-w15-bengals-panthers", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Cincinnati Bengals", home: "Carolina Panthers", usTv: "FOX", sourceIds: [nfl], verificationStatus: "verified" },
+  { id: "nfl-2026-w15-bengals-panthers", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Cincinnati Bengals", home: "Carolina Panthers", usTv: "FOX", featured: true, watchInSpain: { es: "Gratis en YouTube con CayoTV desde las 18:45 (hora peninsular).", en: "Free on CayoTV’s YouTube channel from 18:45 mainland Spain time." }, sourceIds: [nfl, "cayotv-bengals-panthers-2026", "nfl-ways-to-watch-spain-2026"], verificationStatus: "verified" },
   { id: "nfl-2026-w15-browns-giants", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Cleveland Browns", home: "New York Giants", sourceIds: [nfl], verificationStatus: "verified" },
   { id: "nfl-2026-w15-colts-titans", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Indianapolis Colts", home: "Tennessee Titans", sourceIds: [nfl], verificationStatus: "verified" },
   { id: "nfl-2026-w15-jaguars-texans", competitionId: "nfl", kickoffUtc: "2026-12-20T18:00:00Z", away: "Jacksonville Jaguars", home: "Houston Texans", sourceIds: [nfl], verificationStatus: "verified" },
@@ -49,9 +49,9 @@ export const agenda20261219: AgendaWeek = {
   howToWatch: [
     { competitionId: "copa-espana", text: directo, sourceIds: [copa] },
     { competitionId: "ncaa-fbs", text: { es: "DAZN y Disney+ ofrecen fútbol universitario en España. No hemos confirmado qué partidos de esta ronda emite cada plataforma.", en: "DAZN and Disney+ carry college football in Spain. We have not confirmed which games each platform will show this round." }, sourceIds: ["mundoplus-dazn-ncaa-2026", "mundoplus-disney-ncaa-2026"] },
-    { competitionId: "nfl", text: { es: "Todos los partidos de la jornada 15 en NFL Game Pass a través de DAZN.", en: "Every Week 15 game is available on NFL Game Pass through DAZN." }, sourceIds: ["dazn-nfl-game-pass-2026"] },
+    { competitionId: "nfl", text: { es: "Bengals–Panthers en abierto el domingo en CayoTV (YouTube). Todos los partidos de la jornada 15 en NFL Game Pass a través de DAZN.", en: "Bengals at Panthers is free on CayoTV (YouTube) on Sunday. Every Week 15 game is available on NFL Game Pass through DAZN." }, sourceIds: ["dazn-nfl-game-pass-2026", "cayotv-bengals-panthers-2026", "nfl-ways-to-watch-spain-2026"] },
   ],
   games,
-  sourceIds: [copa, cfp, nfl, "mundoplus-dazn-ncaa-2026", "mundoplus-disney-ncaa-2026", "dazn-nfl-game-pass-2026"],
-  lastVerifiedAt: "2026-12-18",
+  sourceIds: [copa, cfp, nfl, "cayotv-bengals-panthers-2026", "nfl-ways-to-watch-spain-2026", "mundoplus-dazn-ncaa-2026", "mundoplus-disney-ncaa-2026", "dazn-nfl-game-pass-2026"],
+  lastVerifiedAt: "2026-12-19",
 };

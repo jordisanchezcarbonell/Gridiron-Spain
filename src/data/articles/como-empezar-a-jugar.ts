@@ -12,11 +12,11 @@ const FLAG = "[[src:fefa-reglamento-flag-2023]]";
 
 /**
  * Beginner's guide to joining a club in Spain. Built only on federation
- * documents and club pages read on 28-11-2026.
+ * documents and club pages. Zaragoza fees checked on 19-12-2026.
  *
  * Deliberately left out because no source was found: FEFA's own 2026-27
  * licence prices, anything from the Catalan federation (it publishes no
- * regulations or fees), and a total "cost of starting" figure. Madrid's fees
+ * regulations or fees), and a nationwide total for starting out. Madrid's fees
  * come from a circular that was pending assembly approval; the minutes of the
  * assembly of 19-09-2026 (read on 9-12-2026) record the fees as approved but
  * list no amounts, so the article says exactly that. FEFA's 2026-27 insurance
@@ -43,8 +43,8 @@ export const comoEmpezarAJugar: Article = {
       en: "How to start playing American football in Spain",
     },
     description: {
-      es: "Edades y categorías, licencia federativa, material necesario, flag football y cuándo apuntarse a un club de fútbol americano en España. Datos de la temporada 2026-27 con fuente.",
-      en: "Ages and categories, federation licence, equipment, flag football and when to join an American football club in Spain. Sourced data for the 2026-27 season.",
+      es: "Encuentra un club cerca de ti y calcula cuánto cuesta jugar en 2026-27. Cuotas y licencias en Zaragoza, tarifas de Madrid y material para empezar.",
+      en: "Find a club near you and work out the cost of playing in 2026-27. See Zaragoza club fees, Madrid licence rates and what equipment you need.",
     },
   },
   authorId: "jordi-sanchez",
@@ -54,7 +54,7 @@ export const comoEmpezarAJugar: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-femenina", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-19",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-09",
@@ -66,14 +66,15 @@ export const comoEmpezarAJugar: Article = {
     "mefd-deporte-federado-2025", "valencia-giants-jugar", "madrid-capitals-web-2026",
     "granada-lions-senior-2026", "marca-futbol-americano-espana-2026",
     "fmfa-acta-asamblea-2026-09-19", "fefa-seguro-2026-27",
+    "hurricanes-tarifas-2026-27", "fafa-licencias-2026-27",
   ],
   content: [
     {
       type: "callout",
       title: { es: "Lo esencial", en: "The essentials" },
       text: {
-        es: `Busca un club cerca, escríbele y ve a un entrenamiento: los clubes consultados no piden experiencia previa. ${LIONS} ${CAPITALS} Para competir necesitas una licencia federativa, que incluye el seguro de accidentes. ${LIC} El casco y las hombreras suele prestarlos el club al principio. ${GIANTS} ${LIONS}`,
-        en: `Find a club nearby, write to it and go to a training session: the clubs we checked ask for no previous experience. ${LIONS} ${CAPITALS} To compete you need a federation licence, which includes accident insurance. ${LIC} The helmet and shoulder pads are usually lent by the club at first. ${GIANTS} ${LIONS}`,
+        es: `[[link:nearYou|Busca un club cerca de ti]], escríbele y ve a un entrenamiento: los clubes consultados no piden experiencia previa. ${LIONS} ${CAPITALS} Para competir necesitas una licencia federativa, que incluye el seguro de accidentes. ${LIC} El casco y las hombreras suele prestarlos el club al principio. ${GIANTS} ${LIONS}`,
+        en: `[[link:nearYou|Find a club near you]], write to it and go to a training session: the clubs we checked ask for no previous experience. ${LIONS} ${CAPITALS} To compete you need a federation licence, which includes accident insurance. ${LIC} The helmet and shoulder pads are usually lent by the club at first. ${GIANTS} ${LIONS}`,
       },
     },
 
@@ -129,8 +130,8 @@ export const comoEmpezarAJugar: Article = {
     {
       type: "paragraph",
       text: {
-        es: `El precio cambia según la comunidad. La única tarifa de 2026-27 que hemos encontrado publicada es la de Madrid, que la circular dejaba sujeta a la aprobación de la asamblea de septiembre. ${FMFA2} El acta de esa asamblea, del 19 de septiembre, recoge que las tarifas federativas se aprobaron con cinco votos a favor, uno en contra y tres abstenciones, aunque no detalla los importes. [[src:fmfa-acta-asamblea-2026-09-19]]`,
-        en: `The price varies by region. The only 2026-27 fee list we found published is Madrid's, which the circular left subject to approval by the September assembly. ${FMFA2} The minutes of that assembly, held on 19 September, record that the federation's fees were approved by five votes to one with three abstentions, although they do not list the amounts. [[src:fmfa-acta-asamblea-2026-09-19]]`,
+        es: `El precio cambia según la comunidad. En Madrid, la circular de 2026-27 dejaba estas tarifas sujetas a la aprobación de la asamblea de septiembre. ${FMFA2} El acta de esa asamblea, del 19 de septiembre, recoge que las tarifas federativas se aprobaron con cinco votos a favor, uno en contra y tres abstenciones, aunque no detalla los importes. [[src:fmfa-acta-asamblea-2026-09-19]]`,
+        en: `The price varies by region. Madrid’s 2026-27 circular listed the following fees subject to approval at the September assembly. ${FMFA2} The minutes of that assembly, held on 19 September, record that the federation's fees were approved by five votes to one with three abstentions, although they do not list the amounts. [[src:fmfa-acta-asamblea-2026-09-19]]`,
       },
     },
     {
@@ -148,6 +149,22 @@ export const comoEmpezarAJugar: Article = {
       text: {
         es: "A la licencia se suma la cuota del club, que cada uno fija por su cuenta. La federación española no tiene publicados sus precios de licencia de 2026-27: el documento enlazado en su web es el de 2024-25. Sí ha comunicado a los clubes las tarifas del seguro de accidentes para esta temporada, un 12 % más altas que las anteriores: 47,04 euros en flag júnior, 80,64 en flag sénior, 115,36 en tackle júnior y 263,20 en tackle sénior. [[src:fefa-seguro-2026-27]] Pregunta siempre al club por el total antes de inscribirte.",
         en: "On top of the licence comes the club fee, which each club sets itself. The Spanish federation has not published its 2026-27 licence prices: the document linked on its website is the 2024-25 one. It has told clubs the accident-insurance rates for this season, 12% higher than before: 47.04 euros for junior flag, 80.64 for senior flag, 115.36 for junior tackle and 263.20 for senior tackle. [[src:fefa-seguro-2026-27]] Always ask the club for the total before signing up.",
+      },
+    },
+
+    { type: "heading", level: 2, id: "cuanto-cuesta", text: { es: "¿Cuánto cuesta jugar al fútbol americano? El ejemplo de Zaragoza", en: "How much does it cost to play? An example from Zaragoza" } },
+    {
+      type: "paragraph",
+      text: {
+        es: "Para un jugador nuevo de los [[link:articles/futbol-americano-zaragoza|Zaragoza Hurricanes]], el flag sénior cuesta 433 euros en 2026-27. Son 264 de cuota y 169 de licencia. En tackle sénior, la licencia sube a 319 euros. Con la cuota del club, el total es de 679 euros en el equipo femenino y 799 en el masculino. Son precios de este club con pago único. [[src:hurricanes-tarifas-2026-27]] [[src:fafa-licencias-2026-27]]",
+        en: "A new senior flag player with the [[link:articles/futbol-americano-zaragoza|Zaragoza Hurricanes]] pays €433 in 2026-27. That covers a €264 club fee and a €169 licence. The senior tackle licence costs €319. Including club fees, the total is €679 for the women’s team and €799 for the men’s. These are this club’s prices for payment in full. [[src:hurricanes-tarifas-2026-27]] [[src:fafa-licencias-2026-27]]",
+      },
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: "¿Y si pagas a plazos? En el mismo club, el flag sénior pasa a 466 euros, el tackle femenino a 724 y el masculino a 859. Antes de apuntarte, pide el precio de la temporada completa y pregunta si incluye el material. [[src:hurricanes-tarifas-2026-27]]",
+        en: "Paying in instalments? At the same club, senior flag then costs €466, women’s tackle €724 and men’s tackle €859. Ask for the full season price and check whether it includes equipment. [[src:hurricanes-tarifas-2026-27]]",
       },
     },
 
