@@ -14,8 +14,8 @@ export const cfp2026Cuadro: Article = {
     en: "College Football Playoff 2026: the bracket, the matchups and kick-off times in Spain",
   },
   subtitle: {
-    es: "Georgia, Utah, Notre Dame y Wake Forest descansan en la primera ronda, que se juega el 18 y el 19 de diciembre. La final es el 25 de enero en Las Vegas.",
-    en: "Georgia, Utah, Notre Dame and Wake Forest sit out the first round, played on 18 and 19 December. The final is on 25 January in Las Vegas.",
+    es: "BYU elimina a Indiana y se medirá a Georgia en el Peach Bowl el 1 de enero. La final es el 25 de enero en Las Vegas.",
+    en: "BYU knock out Indiana and will face Georgia in the Peach Bowl on 1 January. The final is on 25 January in Las Vegas.",
   },
   excerpt: {
     es: "Los doce equipos del Playoff universitario, los cuatro cruces de primera ronda y todas las fechas hasta la final, con las horas en horario peninsular español.",
@@ -50,12 +50,14 @@ export const cfp2026Cuadro: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-06",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-19",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-09",
+  lastVerifiedAt: "2026-12-19",
   readingTimeMinutes: 4,
   sourceIds: [
+    "byu-cfp-indiana-2026",
+    "indiana-cfp-byu-2026",
     "ncaa-cfp-2026-27-schedule",
     "nbc-cfp-2026-27-bracket",
     "yahoo-cfp-2026-27-bracket",
@@ -90,8 +92,8 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Por orden de cabeza de serie, con el balance de cada uno. ${NBC} [[src:acc-wake-forest-miami-2026]]`,
-        en: `In seeding order, with each team's record. ${NBC} [[src:acc-wake-forest-miami-2026]]`,
+        es: `Por orden de cabeza de serie, con el balance previo al Playoff. ${NBC} [[src:acc-wake-forest-miami-2026]]`,
+        en: `In seeding order, with each team's pre-Playoff record. ${NBC} [[src:acc-wake-forest-miami-2026]]`,
       },
     },
     {
@@ -122,8 +124,8 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Los cuatro primeros llegan de ganar o de no jugar el último fin de semana. Utah remontó para ganar 34-33 a Texas Tech en la final de la Big 12 [[src:ksl-utah-texas-tech-big-12-2026]], Georgia venció 34-17 a Texas en la última final de la SEC [[src:cbs-georgia-texas-sec-2026]] y Wake Forest ganó 34-31 a Miami con un field goal de 45 yardas a 1:49 del final [[src:acc-wake-forest-miami-2026]]. Indiana ganó la Big Ten, 31-21 a UCLA, y jugará el Playoff por tercer año seguido. [[src:espn-indiana-ucla-big-ten-2026]]",
-        en: "The top four either won or did not play on the final weekend. Utah came back to beat Texas Tech 34-33 in the Big 12 Championship [[src:ksl-utah-texas-tech-big-12-2026]], Georgia beat Texas 34-17 in the last SEC Championship Game [[src:cbs-georgia-texas-sec-2026]] and Wake Forest beat Miami 34-31 with a 45-yard field goal with 1:49 left [[src:acc-wake-forest-miami-2026]]. Indiana won the Big Ten, 31-21 over UCLA, and reach the Playoff for a third straight year. [[src:espn-indiana-ucla-big-ten-2026]]",
+        es: "Los cuatro primeros llegan de ganar o de no jugar el último fin de semana. Utah remontó para ganar 34-33 a Texas Tech en la final de la Big 12 [[src:ksl-utah-texas-tech-big-12-2026]], Georgia venció 34-17 a Texas en la última final de la SEC [[src:cbs-georgia-texas-sec-2026]] y Wake Forest ganó 34-31 a Miami con un field goal de 45 yardas a 1:49 del final [[src:acc-wake-forest-miami-2026]]. Indiana ganó la Big Ten, 31-21 a UCLA, y jugó el Playoff por tercer año seguido. [[src:espn-indiana-ucla-big-ten-2026]]",
+        en: "The top four either won or did not play on the final weekend. Utah came back to beat Texas Tech 34-33 in the Big 12 Championship [[src:ksl-utah-texas-tech-big-12-2026]], Georgia beat Texas 34-17 in the last SEC Championship Game [[src:cbs-georgia-texas-sec-2026]] and Wake Forest beat Miami 34-31 with a 45-yard field goal with 1:49 left [[src:acc-wake-forest-miami-2026]]. Indiana won the Big Ten, 31-21 over UCLA, and reached the Playoff for a third straight year. [[src:espn-indiana-ucla-big-ten-2026]]",
       },
     },
 
@@ -143,7 +145,7 @@ export const cfp2026Cuadro: Article = {
     {
       type: "list",
       items: [
-        { es: "Indiana (9) en BYU (8): madrugada del viernes 18 al sábado 19 de diciembre, 02:00 (viernes, 20:00 hora del Este). El ganador juega contra Georgia (1).", en: "Indiana (9) at BYU (8): early hours of Saturday 19 December, 02:00 (Friday, 8 p.m. Eastern). The winner plays Georgia (1)." },
+        { es: "Indiana (9) 21, BYU (8) 31. En Provo, BYU eliminó al vigente campeón y consiguió su primera victoria en el Playoff. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]]", en: "Indiana (9) 21, BYU (8) 31. In Provo, BYU knocked out the defending champions to earn their first Playoff win. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]]" },
         { es: "Iowa (11) en Tennessee (6): sábado 19 de diciembre, 18:00 (12:00 hora del Este). El ganador juega contra Notre Dame (3).", en: "Iowa (11) at Tennessee (6): Saturday 19 December, 18:00 (12 p.m. Eastern). The winner plays Notre Dame (3)." },
         { es: "Boise State (12) en Texas (5): sábado 19 de diciembre, 21:30 (15:30 hora del Este). El ganador juega contra Wake Forest (4).", en: "Boise State (12) at Texas (5): Saturday 19 December, 21:30 (3:30 p.m. Eastern). The winner plays Wake Forest (4)." },
         { es: "Texas Tech (10) en Miami (7): madrugada del sábado 19 al domingo 20 de diciembre, 01:30 (sábado, 19:30 hora del Este). El ganador juega contra Utah (2).", en: "Texas Tech (10) at Miami (7): early hours of Sunday 20 December, 01:30 (Saturday, 7:30 p.m. Eastern). The winner plays Utah (2)." },
@@ -175,7 +177,7 @@ export const cfp2026Cuadro: Article = {
       items: [
         { es: "Cuartos, Fiesta Bowl: Utah (2) contra Miami o Texas Tech, madrugada del miércoles 30 al jueves 31 de diciembre, 01:30 en España.", en: "Quarterfinal, Fiesta Bowl: Utah (2) v Miami or Texas Tech, early hours of Thursday 31 December, 01:30 in Spain." },
         { es: "Cuartos, Cotton Bowl: Notre Dame (3) contra Tennessee o Iowa, viernes 1 de enero, 18:00 en España.", en: "Quarterfinal, Cotton Bowl: Notre Dame (3) v Tennessee or Iowa, Friday 1 January, 18:00 in Spain." },
-        { es: "Cuartos, Peach Bowl: Georgia (1) contra BYU o Indiana, viernes 1 de enero, 22:00 en España.", en: "Quarterfinal, Peach Bowl: Georgia (1) v BYU or Indiana, Friday 1 January, 22:00 in Spain." },
+        { es: "Cuartos, Peach Bowl: Georgia (1) contra BYU (8) en Atlanta, viernes 1 de enero, 22:00 en España. [[src:byu-cfp-indiana-2026]]", en: "Quarterfinal, Peach Bowl: Georgia (1) v BYU (8) in Atlanta, Friday 1 January, 22:00 in Spain. [[src:byu-cfp-indiana-2026]]" },
         { es: "Cuartos, Rose Bowl: Wake Forest (4) contra Texas o Boise State, madrugada del viernes 1 al sábado 2 de enero, 02:00 en España.", en: "Quarterfinal, Rose Bowl: Wake Forest (4) v Texas or Boise State, early hours of Saturday 2 January, 02:00 in Spain." },
         { es: "Semifinal: Orange Bowl, madrugada del jueves 14 al viernes 15 de enero, 01:30 en España.", en: "Semifinal: Orange Bowl, early hours of Friday 15 January, 01:30 in Spain." },
         { es: "Semifinal: Sugar Bowl, madrugada del viernes 15 al sábado 16 de enero, 01:30 en España.", en: "Semifinal: Sugar Bowl, early hours of Saturday 16 January, 01:30 in Spain." },

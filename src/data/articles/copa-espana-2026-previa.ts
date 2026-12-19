@@ -65,6 +65,7 @@ export const copaEspana2026Previa: Article = {
   lastVerifiedAt: "2026-12-19",
   readingTimeMinutes: 4,
   sourceIds: [
+    "bdn-final-copa-2026",
     "fefa-copa-espana-resultados", "fefa-evento-final-copa-espana-2026", "fefa-copa-espana-2026-previa",
     "fefa-copa-espana-2026-semifinal", "fefa-copa-espana-2025-final", "fefa-copa-espana-2025-semifinal",
     "fefa-lnfa-2025-26", "fefa-spanish-bowl-2026", "dracs-cronica-copa-catalana-2026",
@@ -73,6 +74,10 @@ export const copaEspana2026Previa: Article = {
     "fefa-final-copa-2026-previa", "dracs-previa-final-copa-espana-2026",
   ],
   content: [
+    { type: "paragraph", text: {
+      es: "Finalizada el 19 de diciembre. [[link:articles/badalona-dracs-mallorca-voltors-final-copa-espana-2026|Los Dracs ganaron 41-13 a los Voltors. Lee la crónica de la final]]. [[src:fefa-evento-final-copa-espana-2026]] [[src:bdn-final-copa-2026]]",
+      en: "Played on 19 December. [[link:articles/badalona-dracs-mallorca-voltors-final-copa-espana-2026|The Dracs beat the Voltors 41-13. Read the match report]]. [[src:fefa-evento-final-copa-espana-2026]] [[src:bdn-final-copa-2026]]",
+    } },
     {
       type: "paragraph",
       text: {

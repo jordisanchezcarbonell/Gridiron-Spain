@@ -57,12 +57,14 @@ export const collegeFootballEspanaDondeVer: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-19",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-09",
+  lastVerifiedAt: "2026-12-19",
   readingTimeMinutes: 4,
   sourceIds: [
+    "byu-cfp-indiana-2026",
+    "indiana-cfp-byu-2026",
     "dazn-ncaa-college-sports-2026", "mundoplus-dazn-ncaa-2026", "dazn-ncaa-semana-13-2026",
     "mundoplus-disney-ncaa-2026", "espn-disney-plus-expansion-2026",
     "fox-cfp-calendario-2026-27", "fbschedules-cfp-2026-27",
@@ -130,8 +132,8 @@ export const collegeFootballEspanaDondeVer: Article = {
     {
       type: "list",
       items: [
-        { es: "Primera ronda, en el estadio del equipo mejor clasificado: Indiana en BYU, sábado 19 de diciembre a las 02:00; Iowa en Tennessee, a las 18:00; Boise State en Texas, a las 21:30, y Texas Tech en Miami, domingo 20 a la 01:30.", en: "First round, at the higher seed's stadium: Indiana at BYU, Saturday 19 December at 02:00; Iowa at Tennessee at 18:00; Boise State at Texas at 21:30, and Texas Tech at Miami, Sunday 20 at 01:30." },
-        { es: "Cuartos de final: Fiesta Bowl (Utah), jueves 31 de diciembre a la 01:30. Cotton Bowl (Notre Dame), viernes 1 de enero a las 18:00; Peach Bowl (Georgia), a las 22:00, y Rose Bowl (Wake Forest), sábado 2 a las 02:00.", en: "Quarter-finals: Fiesta Bowl (Utah), Thursday 31 December at 01:30. Cotton Bowl (Notre Dame), Friday 1 January at 18:00; Peach Bowl (Georgia) at 22:00, and Rose Bowl (Wake Forest), Saturday 2 at 02:00." },
+        { es: "Primera ronda, en el estadio del equipo mejor clasificado: BYU ganó 31-21 a Indiana. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]] Iowa en Tennessee, sábado 19 de diciembre a las 18:00; Boise State en Texas, a las 21:30, y Texas Tech en Miami, domingo 20 a la 01:30.", en: "First round, at the higher seed's stadium: BYU beat Indiana 31-21. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]] Iowa at Tennessee on Saturday 19 December at 18:00; Boise State at Texas at 21:30, and Texas Tech at Miami, Sunday 20 at 01:30." },
+        { es: "Cuartos de final: Fiesta Bowl (Utah), jueves 31 de diciembre a la 01:30. Cotton Bowl (Notre Dame), viernes 1 de enero a las 18:00; Peach Bowl (Georgia contra BYU), a las 22:00 [[src:byu-cfp-indiana-2026]], y Rose Bowl (Wake Forest), sábado 2 a las 02:00.", en: "Quarter-finals: Fiesta Bowl (Utah), Thursday 31 December at 01:30. Cotton Bowl (Notre Dame), Friday 1 January at 18:00; Peach Bowl (Georgia v BYU) at 22:00 [[src:byu-cfp-indiana-2026]], and Rose Bowl (Wake Forest), Saturday 2 at 02:00." },
         { es: "Semifinales: Orange Bowl, viernes 15 de enero a la 01:30. Sugar Bowl, sábado 16 de enero a la 01:30.", en: "Semi-finals: Orange Bowl, Friday 15 January at 01:30. Sugar Bowl, Saturday 16 January at 01:30." },
         { es: "Final: martes 26 de enero de 2027 a la 01:30, en el Allegiant Stadium de Las Vegas.", en: "Final: Tuesday 26 January 2027 at 01:30, at Allegiant Stadium in Las Vegas." },
       ],

@@ -8,17 +8,6 @@ const LNFA = "[[src:fefa-lnfa-2025-26]]";
 const CAL = "[[src:fefa-calendario-2026-27]]";
 const PALMARES = "[[src:fefa-palmares]]";
 
-/**
- * Guide to American football in Mallorca, written on 12-12-2026 from data
- * already verified in the repository: the Voltors team entry, the season
- * data and the sources behind the Copa de España preview.
- *
- * Nothing here was researched anew. The Copa de España final is on
- * 19-12-2026, a week after publication: the guide states it as a fixture and
- * has to be updated with the result. The club's claim of playing in Serie A
- * since 2017-18 has not been cross-checked with FEFA and is listed as pending
- * rather than stated.
- */
 export const futbolAmericanoMallorca: Article = {
   id: "futbol-americano-mallorca",
   slug: "futbol-americano-mallorca",
@@ -31,8 +20,8 @@ export const futbolAmericanoMallorca: Article = {
     en: "A club founded in 1987, the only one from outside Madrid in its LNFA conference and a 2026 Copa de España finalist. Which league it plays in, what it has won and where its ground is.",
   },
   excerpt: {
-    es: "Mallorca Voltors juega la LNFA, la máxima categoría, y el 19 de diciembre de 2026 disputa la final de la Copa de España ante Badalona Dracs. Guía del club de Palma: historia, palmarés, liga y campo.",
-    en: "Mallorca Voltors play in the LNFA, the top flight, and on 19 December 2026 they contest the Copa de España final against Badalona Dracs. A guide to the Palma club: history, honours, league and ground.",
+    es: "Mallorca Voltors juega la LNFA, la máxima categoría, y el 19 de diciembre de 2026 disputó la final de la Copa de España ante Badalona Dracs. Guía del club de Palma: historia, palmarés, liga y campo.",
+    en: "Mallorca Voltors play in the LNFA, the top flight, and on 19 December 2026 they contested the Copa de España final against Badalona Dracs. A guide to the Palma club: history, honours, league and ground.",
   },
   seo: {
     title: {
@@ -40,8 +29,8 @@ export const futbolAmericanoMallorca: Article = {
       en: "American football in Mallorca: Mallorca Voltors, league, cup",
     },
     description: {
-      es: "Fútbol americano en Mallorca: Mallorca Voltors, club de Palma fundado en 1987, juega la LNFA en 2026-27 y la final de la Copa de España de 2026. Historia, palmarés y campo de Son Moix.",
-      en: "American football in Mallorca: Mallorca Voltors, the Palma club founded in 1987, play the 2026-27 LNFA and the 2026 Copa de España final. History, honours and the Son Moix ground.",
+      es: "Fútbol americano en Mallorca: Mallorca Voltors, club de Palma fundado en 1987, juega la LNFA en 2026-27 y disputó la final de la Copa de España de 2026. Historia, palmarés y campo de Son Moix.",
+      en: "American football in Mallorca: Mallorca Voltors, the Palma club founded in 1987, play the 2026-27 LNFA and reached the 2026 Copa de España final. History, honours and the Son Moix ground.",
     },
   },
   heroImage: {
@@ -63,12 +52,13 @@ export const futbolAmericanoMallorca: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "copa-espana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-12",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-19",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-12",
+  lastVerifiedAt: "2026-12-19",
   readingTimeMinutes: 4,
   sourceIds: [
+    "bdn-final-copa-2026",
     "voltors-club",
     "fefa-team-voltors",
     "voltors-correo-2026-10-05",
@@ -85,8 +75,8 @@ export const futbolAmericanoMallorca: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: `Mallorca Voltors es el club de [[link:teams/islas-baleares|fútbol americano de Mallorca]]: se fundó en 1987 según su propia web, tiene su base en Son Moix, en Palma, ${CLUB} y ganó la LNFA 2 en 2014. ${PALMARES} En 2026-27 juega la LNFA, la máxima categoría, ${CAL} y el 19 de diciembre de 2026 disputa la final de la Copa de España ante Badalona Dracs. ${EVENTO}`,
-        en: `Mallorca Voltors are the club for [[link:teams/islas-baleares|American football in Mallorca]]: founded in 1987 according to their own website, based at Son Moix in Palma, ${CLUB} and LNFA 2 champions in 2014. ${PALMARES} In 2026-27 they play in the LNFA, the top flight, ${CAL} and on 19 December 2026 they contest the Copa de España final against Badalona Dracs. ${EVENTO}`,
+        es: `Mallorca Voltors es el club de [[link:teams/islas-baleares|fútbol americano de Mallorca]]: se fundó en 1987 según su propia web, tiene su base en Son Moix, en Palma, ${CLUB} y ganó la LNFA 2 en 2014. ${PALMARES} En 2026-27 juega la LNFA, la máxima categoría, ${CAL} y el 19 de diciembre de 2026 disputó la final de la Copa de España ante Badalona Dracs. ${EVENTO}`,
+        en: `Mallorca Voltors are the club for [[link:teams/islas-baleares|American football in Mallorca]]: founded in 1987 according to their own website, based at Son Moix in Palma, ${CLUB} and LNFA 2 champions in 2014. ${PALMARES} In 2026-27 they play in the LNFA, the top flight, ${CAL} and on 19 December 2026 they contested the Copa de España final against Badalona Dracs. ${EVENTO}`,
       },
     },
 
@@ -142,8 +132,8 @@ export const futbolAmericanoMallorca: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Los Voltors juegan el sábado 19 de diciembre de 2026, a las 17:00, la final de la [[link:competitions/copa-de-espana|Copa de España]] ante los [[link:teams/badalona-dracs|Badalona Dracs]], en el Camp Municipal de Montigalà, en Badalona. ${EVENTO} La federación la presenta como la primera vez que el club lucha por un título nacional en sus casi 40 años. ${SEMI} Se clasificaron el 22 de noviembre al ganar 42-6 a los Santiago Black Ravens en Santiago de Compostela: empezaron perdiendo 6-0 y al descanso ganaban 35-6. El equipo lo dirige Isaac Delgado. ${SEMI}`,
-        en: `On Saturday 19 December 2026, at 17:00, the Voltors play the [[link:competitions/copa-de-espana|Copa de España]] final against the [[link:teams/badalona-dracs|Badalona Dracs]] at the Camp Municipal de Montigalà in Badalona. ${EVENTO} The federation presents it as the first time the club has played for a national title in its almost 40 years. ${SEMI} They qualified on 22 November with a 42-6 win over the Santiago Black Ravens in Santiago de Compostela: they fell 6-0 behind and led 35-6 at half-time. The head coach is Isaac Delgado. ${SEMI}`,
+        es: `Los Voltors perdieron 41-13 ante Badalona Dracs el 19 de diciembre de 2026 en Montigalà. ${EVENTO} [[src:bdn-final-copa-2026]] [[link:articles/badalona-dracs-mallorca-voltors-final-copa-espana-2026|Crónica de la final de Copa]]. La federación la presenta como la primera vez que el club lucha por un título nacional en sus casi 40 años. ${SEMI} Se clasificaron el 22 de noviembre al ganar 42-6 a los Santiago Black Ravens en Santiago de Compostela: empezaron perdiendo 6-0 y al descanso ganaban 35-6. El equipo lo dirige Isaac Delgado. ${SEMI}`,
+        en: `The Voltors lost 41-13 to Badalona Dracs on 19 December 2026 at Montigalà. ${EVENTO} [[src:bdn-final-copa-2026]] [[link:articles/badalona-dracs-mallorca-voltors-final-copa-espana-2026|Read the cup final report]]. The federation presents it as the first time the club has played for a national title in its almost 40 years. ${SEMI} They qualified on 22 November with a 42-6 win over the Santiago Black Ravens in Santiago de Compostela: they fell 6-0 behind and led 35-6 at half-time. The head coach is Isaac Delgado. ${SEMI}`,
       },
     },
     {
@@ -160,14 +150,14 @@ export const futbolAmericanoMallorca: Article = {
         { es: `2023: victoria 6-0 en el campo de Zaragoza Hurricanes, en octavos, y derrota 36-34 en el de Cavaliers, en cuartos. ${COPA}`, en: `2023: a 6-0 win at Zaragoza Hurricanes in the round of 16 and a 36-34 loss at Cavaliers in the quarter-finals. ${COPA}` },
         { es: `2024: victoria 27-26 en el campo de Cavaliers, en cuartos, y derrota 46-0 ante Las Rozas Black Demons, en semifinales. ${COPA}`, en: `2024: a 27-26 win at Cavaliers in the quarter-finals and a 46-0 loss to Las Rozas Black Demons in the semi-finals. ${COPA}` },
         { es: `2025: derrota 34-0 ante L'Hospitalet Pioners, en semifinales. ${COPA} [[src:fefa-copa-espana-2025-semifinal]]`, en: `2025: a 34-0 loss to L'Hospitalet Pioners in the semi-finals. ${COPA} [[src:fefa-copa-espana-2025-semifinal]]` },
-        { es: `2026: victoria 42-6 ante Santiago Black Ravens, en semifinales, y final el 19 de diciembre. ${COPA} ${SEMI}`, en: `2026: a 42-6 win over the Santiago Black Ravens in the semi-finals, and the final on 19 December. ${COPA} ${SEMI}` },
+        { es: `2026: victoria 42-6 ante Santiago Black Ravens, en semifinales, y subcampeonato ante los Dracs ${EVENTO} [[src:bdn-final-copa-2026]]. ${COPA} ${SEMI}`, en: `2026: a 42-6 win over the Santiago Black Ravens in the semi-finals, and runners-up to the Dracs ${EVENTO} [[src:bdn-final-copa-2026]]. ${COPA} ${SEMI}` },
       ],
     },
     {
       type: "paragraph",
       text: {
-        es: `Los cuatro partidos más recientes contra los Dracs son de liga: los Voltors ganaron 24-22 en enero de 2025 y empataron 20-20 en marzo de 2026, y perdieron los otros dos, 41-27 y 42-7. ${EVENTO} Fecha, entradas y cómo llegan los dos equipos están en la [[link:articles/final-copa-espana-2026-badalona-dracs-mallorca-voltors-previa|previa de la final de la Copa de España 2026]].`,
-        en: `The four most recent games against the Dracs were league games: the Voltors won 24-22 in January 2025 and drew 20-20 in March 2026, and lost the other two, 41-27 and 42-7. ${EVENTO} Date, tickets and how both teams arrive are in our [[link:articles/final-copa-espana-2026-badalona-dracs-mallorca-voltors-previa|preview of the 2026 Copa de España final]].`,
+        es: `Los cuatro partidos anteriores a la final contra los Dracs fueron de liga: los Voltors ganaron 24-22 en enero de 2025 y empataron 20-20 en marzo de 2026, y perdieron los otros dos, 41-27 y 42-7. ${EVENTO} Los antecedentes del partido se recogen en la [[link:articles/final-copa-espana-2026-badalona-dracs-mallorca-voltors-previa|previa de la final de la Copa de España 2026]].`,
+        en: `The four meetings with the Dracs before the final were league games: the Voltors won 24-22 in January 2025 and drew 20-20 in March 2026, and lost the other two, 41-27 and 42-7. ${EVENTO} For the build-up, see our [[link:articles/final-copa-espana-2026-badalona-dracs-mallorca-voltors-previa|preview of the 2026 Copa de España final]].`,
       },
     },
 
@@ -184,7 +174,6 @@ export const futbolAmericanoMallorca: Article = {
       type: "placeholder",
       topic: { es: "Lo que aún falta", en: "Still to confirm" },
       pending: [
-        { es: "El resultado de la final de la Copa de España del 19 de diciembre de 2026: esta guía se actualizará cuando se juegue.", en: "The result of the Copa de España final on 19 December 2026: this guide will be updated once it is played." },
         { es: "Desde cuándo juega el club en la máxima categoría: los Voltors dicen que desde 2017-18, y no lo hemos contrastado todavía con la federación.", en: "How long the club has been in the top flight: the Voltors say since 2017-18, and we have not yet checked it against the federation." },
         { es: "Otros clubes de fútbol americano o flag en las Islas Baleares: no tenemos ninguno documentado con fuente.", en: "Other American football or flag clubs in the Balearic Islands: we have none documented with a source." },
         { es: "Horarios de entrenamiento, categorías abiertas y cuotas, confirmados por el club.", en: "Training times, open age groups and fees, confirmed by the club." },

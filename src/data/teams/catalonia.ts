@@ -49,8 +49,8 @@ export const cataloniaTeams: Team[] = [
         en: "The game was agreed in December 1987 at a meeting in Badalona between Moliner, Alfonso Genchi — then coach of Red Eagles of Catanzaro — and Ramón Ventura, first president of the Catalan federation. [[src:dracs-historia-club]] It was played on 19 March 1988 at the Campo de Rugby Universitario in Barcelona against Palermo Cardinals, and the Sicilians won. The score is not settled: the club itself publishes 12-8 and Camioneros de Coslada 12-18. [[src:dracs-historia-club]] [[src:camioneros-historia-club]] [[src:fcfa-historia]] That autumn the club won the country's first league, beating Búfals del Poblenou 15-12 in the final. [[src:dracs-historia-club]] [[src:bufals-historia]]",
       },
       {
-        es: "Según el palmarés oficial de la FEFA, los Dracs han ganado la LNFA en once ocasiones (1998, 1999, 2002, 2003, 2004, 2014, 2016, 2017, 2018, 2019 y 2021) y ocho Copas de España, la última en noviembre de 2025. [[src:fefa-palmares]] [[src:fefa-team-dracs]]",
-        en: "According to FEFA's official records, the Dracs have won the LNFA eleven times (1998, 1999, 2002, 2003, 2004, 2014, 2016, 2017, 2018, 2019 and 2021) and eight Copas de España, the latest in November 2025. [[src:fefa-palmares]] [[src:fefa-team-dracs]]",
+        es: "Según el palmarés oficial de la FEFA, los Dracs han ganado la LNFA en once ocasiones (1998, 1999, 2002, 2003, 2004, 2014, 2016, 2017, 2018, 2019 y 2021) y ocho Copas de España hasta 2025. [[src:fefa-palmares]] [[src:fefa-team-dracs]] En 2026 ganaron la [[link:articles/badalona-dracs-mallorca-voltors-final-copa-espana-2026|novena Copa ante Mallorca Voltors]]. [[src:fefa-evento-final-copa-espana-2026]] [[src:bdn-final-copa-2026]]",
+        en: "According to FEFA's official records, the Dracs have won the LNFA eleven times (1998, 1999, 2002, 2003, 2004, 2014, 2016, 2017, 2018, 2019 and 2021) and eight Copas de España through 2025. [[src:fefa-palmares]] [[src:fefa-team-dracs]] In 2026 they won their [[link:articles/badalona-dracs-mallorca-voltors-final-copa-espana-2026|ninth cup against the Mallorca Voltors]]. [[src:fefa-evento-final-copa-espana-2026]] [[src:bdn-final-copa-2026]]",
       },
       {
         es: "En la temporada 2025-26 terminaron primeros de la Conferencia Este y perdieron la Spanish Bowl (13-27) ante Las Rozas Black Demons en el Estadi Municipal de Badalona. [[src:fefa-spanish-bowl-2026]]",
@@ -72,12 +72,13 @@ export const cataloniaTeams: Team[] = [
         sourceIds: ["fefa-palmares"],
         verificationStatus: "verified" as const,
       })),
+      { title: { es: "Campeón Copa de España", en: "Copa de España champion" }, competitionId: "copa-espana", year: 2026, sourceIds: ["fefa-evento-final-copa-espana-2026", "bdn-final-copa-2026"], verificationStatus: "verified" },
       { title: { es: "Campeón I Lliga Catalana", en: "First Lliga Catalana champion" }, year: 1988, sourceIds: ["fcfa-historia", "bufals-historia"], verificationStatus: "verified" },
     ],
-    sourceIds: ["fcfa-historia", "fefa-team-dracs", "fcfa-dracs", "fefa-palmares", "fefa-spanish-bowl-2026", "fefa-calendario-2026-27", "bufals-historia", "dracs-historia-club", "camioneros-historia-club"],
+    sourceIds: ["fefa-evento-final-copa-espana-2026", "bdn-final-copa-2026", "fcfa-historia", "fefa-team-dracs", "fcfa-dracs", "fefa-palmares", "fefa-spanish-bowl-2026", "fefa-calendario-2026-27", "bufals-historia", "dracs-historia-club", "camioneros-historia-club"],
     relatedArticleSlugs: ["badalona-dracs", "historia-futbol-americano-espana"],
     verificationStatus: "verified",
-    lastVerifiedAt: V,
+    lastVerifiedAt: "2026-12-19",
     researchNotes: {
       es: "Mes exacto de fundación (diciembre de 1987 según Wikipedia, sin confirmar), escudos históricos y testimonios de los fundadores.",
       en: "Exact founding month (December 1987 per Wikipedia, unconfirmed), historical crests and founders' testimonies.",

@@ -45,6 +45,7 @@ import { seleccionEuropeoB2026 } from "./seleccion-europeo-b-2026";
 import { dracsCopaCatalana2026 } from "./dracs-copa-catalana-2026";
 import { finde20261121 } from "./finde-2026-11-21";
 import { thanksgiving2026 } from "./thanksgiving-2026";
+import { copaEspana2026Final } from "./copa-espana-2026-final";
 import { copaEspana2026Previa } from "./copa-espana-2026-previa";
 import { superBowlLxiGuia } from "./super-bowl-lxi-guia";
 import { playoffsNfl2027 } from "./playoffs-nfl-2027";
@@ -127,4 +128,5 @@ export const articles: Article[] = [
   lnfa2Calendario202627,
   armyGanaANavy2026,
   finde20261212,
+  copaEspana2026Final,
 ];
