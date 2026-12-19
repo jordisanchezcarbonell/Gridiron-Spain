@@ -1,3 +1,4 @@
+import { formatDate, t } from "@/lib/i18n/text";
 import type { Metadata } from "next";
 import { resolveLocale } from "@/lib/i18n/params";
 import { getDictionary } from "@/lib/i18n/dictionaries";
@@ -11,7 +12,7 @@ import { sources } from "@/data/sources";
 
 const copy = {
   es: {
-    title: "Media kit y patrocinio",
+    title: "Servicios para medios y patrocinio",
     lead: "Archivo y actualidad del fútbol americano en España, hecho desde Barcelona y con cada dato enlazado a su fuente.",
     about: "Qué es Primer Down",
     aboutText:
@@ -21,9 +22,16 @@ const copy = {
     numberLabels: { articles: "artículos", teams: "equipos con ficha", sources: "fuentes citadas", languages: "idiomas" },
     cover: "Qué cubrimos",
     coverItems: ["Football español", "Copa de España y LNFA", "Selección", "NFL", "College football", "Historia y palmarés"],
-    next: "Próxima cobertura",
-    nextText:
-      "Final de la Copa de España 2026: Badalona Dracs - Mallorca Voltors, el 19 de diciembre en Badalona. La previa ya está publicada y habrá crónica del partido.",
+    recent: "Trabajos recientes",
+    services: "Para retransmisiones, pódcast y redes",
+    deliverables: [
+      "Previa del partido con datos contrastados, antecedentes y enlaces a las fuentes.",
+      "Pregunta para el chat con tres opciones, respuesta explicada y texto para el rótulo.",
+      "Guion de vídeo vertical que conecta la jornada con una historia del fútbol americano en España.",
+    ],
+    request: "Pedir una muestra",
+    brief: "¿Qué partido vas a cubrir, en qué formato y para qué fecha?",
+    schedule: "Ver la agenda",
     formats: "Formas de colaborar",
     formatItems: [
       "Patrocinio de una cobertura concreta (por ejemplo, la final de la Copa de España): mención «patrocinado por» en la previa, la crónica y sus tarjetas para redes.",
@@ -41,11 +49,11 @@ const copy = {
       "El patrocinador no decide qué se publica ni cómo se cuenta.",
     ],
     contact: "Contacto",
-    mailSubject: "Primer Down — colaboración",
+    mailSubject: "Primer Down — propuesta para una cobertura",
     print: "Imprimir / guardar PDF",
   },
   en: {
-    title: "Media kit and sponsorship",
+    title: "Media services and sponsorship",
     lead: "An archive and news site about American football in Spain, made in Barcelona, with every fact linked to its source.",
     about: "What Primer Down is",
     aboutText:
@@ -55,9 +63,16 @@ const copy = {
     numberLabels: { articles: "articles", teams: "team profiles", sources: "sources cited", languages: "languages" },
     cover: "What we cover",
     coverItems: ["Spanish football", "Copa de España and LNFA", "National team", "NFL", "College football", "History and honours"],
-    next: "Next coverage",
-    nextText:
-      "2026 Copa de España final: Badalona Dracs v Mallorca Voltors, 19 December in Badalona. The preview is already published and a match report will follow.",
+    recent: "Recent work",
+    services: "For broadcasts, podcasts and social media",
+    deliverables: [
+      "A game brief with verified facts, background and links to sources.",
+      "A three-option audience poll with an explained answer and on-screen copy.",
+      "A vertical video script connecting the game to an American football story in Spain.",
+    ],
+    request: "Request a sample",
+    brief: "Which game are you covering, in what format and by what date?",
+    schedule: "View the schedule",
     formats: "Ways to work together",
     formatItems: [
       "Sponsorship of a specific piece of coverage (for example, the Copa de España final): a \"sponsored by\" credit on the preview, the report and their social cards.",
@@ -75,7 +90,7 @@ const copy = {
       "A sponsor does not decide what is published or how it is told.",
     ],
     contact: "Contact",
-    mailSubject: "Primer Down — collaboration",
+    mailSubject: "Primer Down — coverage enquiry",
     print: "Print / save as PDF",
   },
 };
@@ -92,8 +107,14 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
   const c = copy[locale];
   const repo = getRepository();
   const [articles, teams] = await Promise.all([repo.getArticles(), repo.getTeams()]);
+  const published = articles.filter((article) => article.status === "published" && article.availableLocales.includes(locale));
+  const recent = published
+    .filter((article) => article.verificationStatus === "verified" && article.sourceIds.length > 0)
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
+    .slice(0, 3);
+  const contact = `mailto:${site.contactEmail}?subject=${encodeURIComponent(c.mailSubject)}`;
   const numbers = [
-    { value: articles.length, label: c.numberLabels.articles },
+    { value: published.length, label: c.numberLabels.articles },
     { value: teams.length, label: c.numberLabels.teams },
     { value: sources.length, label: c.numberLabels.sources },
     { value: 2, label: c.numberLabels.languages },
@@ -118,7 +139,33 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
         <PrintButton label={c.print} />
       </header>
 
-      <div className="grid gap-10 py-10 md:grid-cols-2">
+      <div className="mt-8 grid gap-6 md:grid-cols-2 print:mt-4">
+        <Block title={c.services}>
+          <List items={c.deliverables} />
+          <p className="mt-5 text-sm text-muted">{c.brief}</p>
+          <a href={contact} className="mt-3 inline-flex bg-accent-strong px-4 py-3 font-bold text-white hover:underline print:hidden">
+            {c.request}
+          </a>
+        </Block>
+        <Block title={c.recent}>
+          <ul className="divide-y divide-line">
+            {recent.map((article) => (
+              <li key={article.id} className="py-3 first:pt-0">
+                <time dateTime={article.updatedAt} className="block text-xs text-muted">
+                  {formatDate(article.updatedAt, locale, { timeZone: "UTC" })}
+                </time>
+                <a className="font-semibold text-paper hover:underline" href={href(locale, "articles", article.slug)}>
+                  {t(article.title, locale)}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a className="inline-block text-gold underline underline-offset-4" href={href(locale, "agenda")}>
+            {c.schedule}
+          </a>
+        </Block>
+      </div>
+      <div className="grid gap-6 py-6 md:grid-cols-2">
         <Block title={c.about}>
           <p className="text-paper-2">{c.aboutText}</p>
         </Block>
@@ -136,15 +183,6 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
         <Block title={c.cover}>
           <Tags items={c.coverItems} />
         </Block>
-        <Block title={c.next}>
-          <p className="text-paper-2">{c.nextText}</p>
-          <a
-            href={href(locale, "articles", "final-copa-espana-2026-badalona-dracs-mallorca-voltors-previa")}
-            className="mt-3 inline-block text-gold underline underline-offset-4"
-          >
-            {locale === "es" ? "Leer la previa" : "Read the preview"}
-          </a>
-        </Block>
         <Block title={c.formats}>
           <List items={c.formatItems} />
         </Block>
@@ -157,7 +195,7 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
         <Block title={c.contact}>
           <p className="font-display text-2xl font-extrabold uppercase text-paper">{site.author.name}</p>
           <p className="text-muted">{site.author.city}</p>
-          <a href={`mailto:${site.contactEmail}?subject=${encodeURIComponent(c.mailSubject)}`} className="mt-2 block text-gold underline underline-offset-4">{site.contactEmail}</a>
+          <a href={contact} className="mt-2 block text-gold underline underline-offset-4">{site.contactEmail}</a>
           <a href={site.author.url} className="text-gold" rel="noopener noreferrer">
             jordisanchezweb.es
           </a>
@@ -170,9 +208,9 @@ export default async function MediaKitPage({ params }: PageProps<"/[lang]/media-
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="border border-line bg-surface p-6 print:border-0 print:p-0 print:shadow-none">
-      <span className="mb-3 inline-flex h-6 items-center bg-surface-2 px-2.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-paper">
+      <h2 className="mb-3 inline-flex min-h-6 items-center bg-surface-2 px-2.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-paper">
         {title}
-      </span>
+      </h2>
       {children}
     </section>
   );
