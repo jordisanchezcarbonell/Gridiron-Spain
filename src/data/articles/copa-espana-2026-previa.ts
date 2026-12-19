@@ -59,10 +59,10 @@ export const copaEspana2026Previa: Article = {
   relatedCompetitionIds: ["copa-espana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-19",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-09",
+  lastVerifiedAt: "2026-12-19",
   readingTimeMinutes: 4,
   sourceIds: [
     "fefa-copa-espana-resultados", "fefa-evento-final-copa-espana-2026", "fefa-copa-espana-2026-previa",
@@ -70,6 +70,7 @@ export const copaEspana2026Previa: Article = {
     "fefa-lnfa-2025-26", "fefa-spanish-bowl-2026", "dracs-cronica-copa-catalana-2026",
     "fcfa-cronica-copa-catalana-2026", "dracs-montigala-2026",
     "dracs-entradas-final-copa-espana-2026", "beatick-final-copa-espana-2026",
+    "fefa-final-copa-2026-previa", "dracs-previa-final-copa-espana-2026",
   ],
   content: [
     {
@@ -87,6 +88,8 @@ export const copaEspana2026Previa: Article = {
         { es: `Sábado 19 de diciembre de 2026, Camp Municipal de Montigalà (Badalona). ${EVENTO}`, en: `Saturday 19 December 2026, Camp Municipal de Montigalà (Badalona). ${EVENTO}` },
         { es: `Hora: 17:00. Es la que da el calendario de la FEFA y la que anuncian los Dracs al poner las entradas a la venta, el 9 de diciembre; su crónica del 22 de noviembre hablaba de las 19:00. ${EVENTO} ${ENTRADAS} ${DRACS}`, en: `Kick-off: 17:00. That is the time on FEFA's calendar and the one the Dracs give in putting tickets on sale on 9 December; their report of 22 November had said 19:00. ${EVENTO} ${ENTRADAS} ${DRACS}` },
         { es: `Entradas: 10 euros la general en grada cubierta, a la venta por internet en la plataforma de los Dracs, con aforo limitado a 650 personas. Cada compra permite añadir una invitación gratis (2x1). ${ENTRADAS}`, en: `Tickets: 10 euros for general admission in the covered stand, on sale online on the Dracs' ticketing platform, with capacity limited to 650. Each purchase can add one free invitation (2-for-1). ${ENTRADAS}` },
+        { es: `En directo y gratis: la federación emite la final en su canal de YouTube. [[src:fefa-final-copa-2026-previa]]`, en: `Live and free: the federation is streaming the final on its YouTube channel. [[src:fefa-final-copa-2026-previa]]` },
+        { es: `Los socios de los Dracs y los menores de 16 años entran gratis, según el club. [[src:dracs-previa-final-copa-espana-2026]]`, en: `Dracs members and under-16s get in free, according to the club. [[src:dracs-previa-final-copa-espana-2026]]` },
         { es: `Solo tres equipos se han inscrito. Los Dracs, campeones vigentes, esperaban directamente en la final. ${PREVIA}`, en: `Only three teams entered. The Dracs, as holders, went straight into the final. ${PREVIA}` },
         { es: `La Copa se juega sin jugadores «imports», es decir, sin los fichajes extranjeros que sí compiten en la liga. ${PREVIA}`, en: `The Copa is played without "imports", the foreign signings who do play in the league. ${PREVIA}` },
       ],
@@ -147,7 +150,6 @@ export const copaEspana2026Previa: Article = {
       type: "list",
       items: [
         { es: `Si habrá taquilla el día del partido y a qué precio: la página de venta solo da el precio por internet. ${ENTRADAS} Para la final de la Copa Catalana, en el mismo campo, las entradas costaban 7 euros por internet y 10 en taquilla. [[src:dracs-montigala-2026]]`, en: `Whether tickets will be sold at the gate and at what price: the sales page only gives the online price. ${ENTRADAS} For the Copa Catalana final at the same ground, tickets cost 7 euros online and 10 at the gate. [[src:dracs-montigala-2026]]` },
-        { es: "Si habrá retransmisión: a 9 de diciembre, ni la federación ni los clubes han anunciado ninguna.", en: "Whether it will be broadcast: as of 9 December, neither the federation nor the clubs have announced anything." },
         { es: "Las plantillas de los dos equipos para la final, que no se han publicado.", en: "Both teams' squads for the final, which have not been published." },
       ],
     },
