@@ -66,6 +66,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entry("nearYou", [], all, reviewed, 0.8, "monthly"),
     ...entry("guide", [], all, reviewed, 0.8, "monthly"),
     ...entry("rankings", [], all, reviewed, 0.8, "weekly"),
+    ...entry("nflToday", [], all, (await repo.getAgendaWeeks())[0]?.lastVerifiedAt ?? reviewed, 0.9, "daily"),
+    ...entry("daily", [], all, new Date().toISOString().slice(0, 10), 0.6, "daily"),
     ...entry("agenda", [], all, reviewed, 0.8, "weekly"),
     // Individual player profiles are intentionally left out: they are short
     // enough that submitting them competes for crawl budget with the team and

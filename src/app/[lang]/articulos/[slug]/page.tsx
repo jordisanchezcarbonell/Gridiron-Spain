@@ -1,3 +1,5 @@
+import { Bracket, Countdown } from "@/components/nfl/Postseason";
+import { bowl } from "@/data/nfl-hub";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -101,6 +103,8 @@ export default async function ArticlePage({ params }: PageProps<"/[lang]/articul
               : "La versión en español de esta historia está prevista. A continuación, el original en inglés."}
           />
         )}
+        {article.id === "playoffs-nfl-2027" && <Bracket locale={locale} />}
+        {article.id === "super-bowl-lxi-guia" && <Countdown locale={locale} kickoff={bowl.kickoff} />}
         <ArticleToc items={tocItems} title={dict.articles.onThisPage} />
         <ArticleBody blocks={article.content} sources={sources} locale={locale} dict={dict} />
         <SupportCallout dict={dict} />

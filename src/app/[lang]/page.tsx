@@ -103,7 +103,13 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3 animate-rise [animation-delay:180ms]">
-            <ButtonLink href={href(locale, "teams")} size="lg">
+            <ButtonLink href={href(locale, "nflToday")} size="lg">
+              {locale === "es" ? "NFL hoy" : "NFL today"}
+            </ButtonLink>
+            <ButtonLink href={href(locale, "daily")} variant="secondary" size="lg">
+              {locale === "es" ? "Reto diario" : "Daily quiz"}
+            </ButtonLink>
+            <ButtonLink href={href(locale, "teams")} variant="secondary" size="lg">
               {dict.home.ctaTeams}
             </ButtonLink>
             <ButtonLink href={href(locale, "history")} variant="secondary" size="lg">
