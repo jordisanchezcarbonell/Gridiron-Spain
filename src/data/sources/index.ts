@@ -45,4 +45,16 @@ import { finde20261212Sources } from "./finde-2026-12-12";
  * references sources by id. Keep ids stable: they are used in inline
  * citations as [[src:ID]].
  */
-export const sources: Source[] = [...spainSources, ...madridEuropeSources, ...originsSources, ...navySources, ...texasOhioStateSources, ...week4Sources, ...ncaaWeek7Sources, ...nflWeek3Sources, ...nfeloSources, ...rankingsSources, ...spainTeamsSources, ...nflMadrid2026Sources, ...agendaSources, ...nationalTeamSources, ...armyNavyCfpSources, ...finde20261017Sources, ...finde20261024Sources, ...equiposNflSources, ...futbolAmericanoValenciaSources, ...jamesMadisonTroy2026Sources, ...syracuseSmu2026Sources, ...reglasFlagFootballSources, ...finde20261031Sources, ...nflMadrid2026CronicaSources, ...finde20261107Sources, ...censoEspanolesSources, ...finde20261114Sources, ...copaCatalana2026Sources, ...finde20261121Sources, ...thanksgiving2026Sources, ...copaEspana2026Sources, ...superBowlLxiSources, ...guias202611Sources, ...empezarAJugarSources, ...zaragoza2026Sources, ...sevilla2026Sources, ...cfp2026CuadroSources, ...finde20261128Sources, ...armyNavy2026CronicaSources, ...finde20261212Sources];
+const audienceSource: Source = {
+  id: "primer-down-tiktok-zernio",
+  title: "Primer Down · TikTok Analytics",
+  publisher: "Zernio",
+  sourceType: "other",
+  accessedAt: "2026-12-19",
+  notes: {
+    es: "Informe privado de la cuenta. Visualizaciones acumuladas de vídeos publicados, sin anuncios y sin repetir URL.",
+    en: "Private account report. Cumulative views of published videos, excluding ads and duplicate URLs.",
+  },
+};
+
+export const sources: Source[] = [audienceSource, ...spainSources, ...madridEuropeSources, ...originsSources, ...navySources, ...texasOhioStateSources, ...week4Sources, ...ncaaWeek7Sources, ...nflWeek3Sources, ...nfeloSources, ...rankingsSources, ...spainTeamsSources, ...nflMadrid2026Sources, ...agendaSources, ...nationalTeamSources, ...armyNavyCfpSources, ...finde20261017Sources, ...finde20261024Sources, ...equiposNflSources, ...futbolAmericanoValenciaSources, ...jamesMadisonTroy2026Sources, ...syracuseSmu2026Sources, ...reglasFlagFootballSources, ...finde20261031Sources, ...nflMadrid2026CronicaSources, ...finde20261107Sources, ...censoEspanolesSources, ...finde20261114Sources, ...copaCatalana2026Sources, ...finde20261121Sources, ...thanksgiving2026Sources, ...copaEspana2026Sources, ...superBowlLxiSources, ...guias202611Sources, ...empezarAJugarSources, ...zaragoza2026Sources, ...sevilla2026Sources, ...cfp2026CuadroSources, ...finde20261128Sources, ...armyNavy2026CronicaSources, ...finde20261212Sources];

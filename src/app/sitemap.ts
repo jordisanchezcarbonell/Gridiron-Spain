@@ -4,6 +4,7 @@ import { href, type RouteKey } from "@/lib/i18n/routes";
 import { absoluteUrl, site } from "@/lib/site";
 import { getRepository } from "@/lib/repositories";
 import type { Locale } from "@/types/common";
+import { audience } from "@/data/media-kit";
 import { regionSlug } from "@/lib/regions";
 
 /**
@@ -50,6 +51,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ]);
   const all = [...locales];
   const reviewed = site.contentReviewedAt;
+  const kitUpdated = articles
+    .filter((a) => a.status === "published" && a.verificationStatus === "verified")
+    .reduce((latest, a) => a.updatedAt > latest ? a.updatedAt : latest, audience.asOf);
 
   return [
     ...entry("home", [], all, reviewed, 1, "weekly"),
@@ -79,7 +83,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...Array.from(new Set(teams.map((team) => team.autonomousCommunity))).flatMap((c) =>
       entry("teams", [regionSlug(c)], all, reviewed, 0.8, "monthly"),
     ),
-    ...entry("mediaKit", [], all, reviewed, 0.4, "yearly"),
+    ...entry("mediaKit", [], all, kitUpdated, 0.6, "weekly"),
     ...entry("legal", [], all, reviewed, 0.3, "yearly"),
     ...teams.flatMap((team) =>
       entry("teams", [team.slug], all, team.lastVerifiedAt ?? reviewed, 0.8, "monthly"),
