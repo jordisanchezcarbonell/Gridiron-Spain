@@ -14,8 +14,8 @@ export const cfp2026Cuadro: Article = {
     en: "College Football Playoff 2026: the bracket, the matchups and kick-off times in Spain",
   },
   subtitle: {
-    es: "BYU elimina a Indiana y se medirá a Georgia en el Peach Bowl el 1 de enero. La final es el 25 de enero en Las Vegas.",
-    en: "BYU knock out Indiana and will face Georgia in the Peach Bowl on 1 January. The final is on 25 January in Las Vegas.",
+    es: "Miami necesitó dos prórrogas para eliminar a Texas Tech. Utah y Miami abren los cuartos el 31 de diciembre a la 01:30, hora peninsular.",
+    en: "Miami needed double overtime to beat Texas Tech. Utah and Miami open the quarterfinals on 31 December at 01:30 in mainland Spain.",
   },
   excerpt: {
     es: "Los doce equipos del Playoff universitario, los cuatro cruces de primera ronda y todas las fechas hasta la final, con las horas en horario peninsular español.",
@@ -50,12 +50,18 @@ export const cfp2026Cuadro: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-06",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-19",
+  lastVerifiedAt: "2026-12-20",
   readingTimeMinutes: 4,
   sourceIds: [
+    "iowa-cfp-r1-2026",
+    "tennessee-cfp-r1-2026",
+    "boise-cfp-r1-2026",
+    "texas-cfp-r1-2026",
+    "texas-tech-cfp-r1-2026",
+    "miami-cfp-r1-2026",
     "byu-cfp-indiana-2026",
     "indiana-cfp-byu-2026",
     "ncaa-cfp-2026-27-schedule",
@@ -71,8 +77,8 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: `El cuadro del College Football Playoff se anunció el domingo 6 de diciembre. Georgia es el cabeza de serie número 1 y descansa en la primera ronda junto a Utah, Notre Dame y Wake Forest. Los otros ocho equipos juegan el 18 y el 19 de diciembre, en el estadio del mejor clasificado de cada cruce. ${BRACKET}`,
-        en: `The College Football Playoff bracket was announced on Sunday 6 December. Georgia are the No. 1 seed and sit out the first round along with Utah, Notre Dame and Wake Forest. The other eight teams play on 18 and 19 December, at the stadium of the higher seed in each matchup. ${BRACKET}`,
+        es: `El cuadro del College Football Playoff se anunció el domingo 6 de diciembre. Georgia es el cabeza de serie número 1 y descansó en la primera ronda junto a Utah, Notre Dame y Wake Forest. Los otros ocho equipos jugaron el 18 y el 19 de diciembre, en el estadio del mejor clasificado de cada cruce. ${BRACKET}`,
+        en: `The College Football Playoff bracket was announced on Sunday 6 December. Georgia are the No. 1 seed and sat out the first round along with Utah, Notre Dame and Wake Forest. The other eight teams played on 18 and 19 December, at the stadium of the higher seed in each matchup. ${BRACKET}`,
       },
     },
     {
@@ -138,27 +144,19 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Los cuatro cruces por orden de horario, con el equipo local en segundo lugar, la hora peninsular española y el rival que espera al ganador en cuartos. El reparto de horarios se publicó el 7 de diciembre. ${BRACKET} ${SLOTS}`,
-        en: `The four matchups in kick-off order, with the home team listed second, the time in mainland Spain and the opponent waiting for the winner in the quarterfinals. The slots were assigned on 7 December. ${BRACKET} ${SLOTS}`,
+        es: `Resultados por orden de inicio, con el equipo local en segundo lugar y el cabeza de serie entre paréntesis. ${BRACKET} ${SLOTS}`,
+        en: `Results in kick-off order, with the home team second and seeds in brackets. ${BRACKET} ${SLOTS}`,
       },
     },
     {
       type: "list",
       items: [
         { es: "Indiana (9) 21, BYU (8) 31. En Provo, BYU eliminó al vigente campeón y consiguió su primera victoria en el Playoff. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]]", en: "Indiana (9) 21, BYU (8) 31. In Provo, BYU knocked out the defending champions to earn their first Playoff win. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]]" },
-        { es: "Iowa (11) en Tennessee (6): sábado 19 de diciembre, 18:00 (12:00 hora del Este). El ganador juega contra Notre Dame (3).", en: "Iowa (11) at Tennessee (6): Saturday 19 December, 18:00 (12 p.m. Eastern). The winner plays Notre Dame (3)." },
-        { es: "Boise State (12) en Texas (5): sábado 19 de diciembre, 21:30 (15:30 hora del Este). El ganador juega contra Wake Forest (4).", en: "Boise State (12) at Texas (5): Saturday 19 December, 21:30 (3:30 p.m. Eastern). The winner plays Wake Forest (4)." },
-        { es: "Texas Tech (10) en Miami (7): madrugada del sábado 19 al domingo 20 de diciembre, 01:30 (sábado, 19:30 hora del Este). El ganador juega contra Utah (2).", en: "Texas Tech (10) at Miami (7): early hours of Sunday 20 December, 01:30 (Saturday, 7:30 p.m. Eastern). The winner plays Utah (2)." },
+        { es: "Iowa (11) 25, Tennessee (6) 24. Iowa se adelantó a 2:35 del final y su defensa recuperó el balón en cuarta oportunidad a falta de 1:04. [[src:iowa-cfp-r1-2026]] [[src:tennessee-cfp-r1-2026]]", en: "Iowa (11) 25, Tennessee (6) 24. Iowa took the lead with 2:35 left and forced a turnover on downs with 1:04 remaining. [[src:iowa-cfp-r1-2026]] [[src:tennessee-cfp-r1-2026]]" },
+        { es: "Boise State (12) 18, Texas (5) 44. Ryan Wingo sumó 105 yardas en siete recepciones para Texas. [[src:boise-cfp-r1-2026]] [[src:texas-cfp-r1-2026]]", en: "Boise State (12) 18, Texas (5) 44. Ryan Wingo caught seven passes for 105 yards for Texas. [[src:boise-cfp-r1-2026]] [[src:texas-cfp-r1-2026]]" },
+        { es: "Texas Tech (10) 33, Miami (7) 35 tras dos prórrogas. [[src:texas-tech-cfp-r1-2026]] [[src:miami-cfp-r1-2026]]", en: "Texas Tech (10) 33, Miami (7) 35 after double overtime. [[src:texas-tech-cfp-r1-2026]] [[src:miami-cfp-r1-2026]]" },
       ],
     },
-    {
-      type: "paragraph",
-      text: {
-        es: "Si Texas Tech gana en Miami, se repetirá en cuartos la final de la Big 12 contra Utah.",
-        en: "If Texas Tech win at Miami, the quarterfinal will be a rematch of the Big 12 Championship against Utah.",
-      },
-    },
-
     {
       type: "heading",
       level: 2,
@@ -175,10 +173,10 @@ export const cfp2026Cuadro: Article = {
     {
       type: "list",
       items: [
-        { es: "Cuartos, Fiesta Bowl: Utah (2) contra Miami o Texas Tech, madrugada del miércoles 30 al jueves 31 de diciembre, 01:30 en España.", en: "Quarterfinal, Fiesta Bowl: Utah (2) v Miami or Texas Tech, early hours of Thursday 31 December, 01:30 in Spain." },
-        { es: "Cuartos, Cotton Bowl: Notre Dame (3) contra Tennessee o Iowa, viernes 1 de enero, 18:00 en España.", en: "Quarterfinal, Cotton Bowl: Notre Dame (3) v Tennessee or Iowa, Friday 1 January, 18:00 in Spain." },
+        { es: "Cuartos, Fiesta Bowl: Utah (2) contra Miami (7), madrugada del miércoles 30 al jueves 31 de diciembre, 01:30 en España.", en: "Quarterfinal, Fiesta Bowl: Utah (2) v Miami (7), early hours of Thursday 31 December, 01:30 in Spain." },
+        { es: "Cuartos, Cotton Bowl: Notre Dame (3) contra Iowa (11), viernes 1 de enero, 18:00 en España.", en: "Quarterfinal, Cotton Bowl: Notre Dame (3) v Iowa (11), Friday 1 January, 18:00 in Spain." },
         { es: "Cuartos, Peach Bowl: Georgia (1) contra BYU (8) en Atlanta, viernes 1 de enero, 22:00 en España. [[src:byu-cfp-indiana-2026]]", en: "Quarterfinal, Peach Bowl: Georgia (1) v BYU (8) in Atlanta, Friday 1 January, 22:00 in Spain. [[src:byu-cfp-indiana-2026]]" },
-        { es: "Cuartos, Rose Bowl: Wake Forest (4) contra Texas o Boise State, madrugada del viernes 1 al sábado 2 de enero, 02:00 en España.", en: "Quarterfinal, Rose Bowl: Wake Forest (4) v Texas or Boise State, early hours of Saturday 2 January, 02:00 in Spain." },
+        { es: "Cuartos, Rose Bowl: Wake Forest (4) contra Texas (5), madrugada del viernes 1 al sábado 2 de enero, 02:00 en España.", en: "Quarterfinal, Rose Bowl: Wake Forest (4) v Texas (5), early hours of Saturday 2 January, 02:00 in Spain." },
         { es: "Semifinal: Orange Bowl, madrugada del jueves 14 al viernes 15 de enero, 01:30 en España.", en: "Semifinal: Orange Bowl, early hours of Friday 15 January, 01:30 in Spain." },
         { es: "Semifinal: Sugar Bowl, madrugada del viernes 15 al sábado 16 de enero, 01:30 en España.", en: "Semifinal: Sugar Bowl, early hours of Saturday 16 January, 01:30 in Spain." },
         { es: "Final: Allegiant Stadium de Las Vegas, madrugada del lunes 25 al martes 26 de enero, 01:30 en España.", en: "Final: Allegiant Stadium in Las Vegas, early hours of Tuesday 26 January, 01:30 in Spain." },

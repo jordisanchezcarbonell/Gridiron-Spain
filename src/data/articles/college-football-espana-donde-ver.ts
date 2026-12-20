@@ -57,12 +57,18 @@ export const collegeFootballEspanaDondeVer: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-20",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-19",
+  lastVerifiedAt: "2026-12-20",
   readingTimeMinutes: 4,
   sourceIds: [
+    "iowa-cfp-r1-2026",
+    "tennessee-cfp-r1-2026",
+    "boise-cfp-r1-2026",
+    "texas-cfp-r1-2026",
+    "texas-tech-cfp-r1-2026",
+    "miami-cfp-r1-2026",
     "byu-cfp-indiana-2026",
     "indiana-cfp-byu-2026",
     "dazn-ncaa-college-sports-2026", "mundoplus-dazn-ncaa-2026", "dazn-ncaa-semana-13-2026",
@@ -125,15 +131,15 @@ export const collegeFootballEspanaDondeVer: Article = {
     {
       type: "paragraph",
       text: {
-        es: `El Playoff lo juegan 12 equipos, que se conocieron el domingo 6 de diciembre: Georgia, Utah, Notre Dame y Wake Forest descansan en la primera ronda. Las horas son las anunciadas en Estados Unidos, convertidas a hora peninsular. ${CFP} ${CUADRO}`,
-        en: `The Playoff is contested by 12 teams, announced on Sunday 6 December: Georgia, Utah, Notre Dame and Wake Forest sit out the first round. Times are those announced in the United States, converted to mainland Spanish time. ${CFP} ${CUADRO}`,
+        es: `El Playoff lo juegan 12 equipos, que se conocieron el domingo 6 de diciembre: Georgia, Utah, Notre Dame y Wake Forest descansaron en la primera ronda. Las horas son las anunciadas en Estados Unidos, convertidas a hora peninsular. ${CFP} ${CUADRO}`,
+        en: `The Playoff is contested by 12 teams, announced on Sunday 6 December: Georgia, Utah, Notre Dame and Wake Forest sat out the first round. Times are those announced in the United States, converted to mainland Spanish time. ${CFP} ${CUADRO}`,
       },
     },
     {
       type: "list",
       items: [
-        { es: "Primera ronda, en el estadio del equipo mejor clasificado: BYU ganó 31-21 a Indiana. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]] Iowa en Tennessee, sábado 19 de diciembre a las 18:00; Boise State en Texas, a las 21:30, y Texas Tech en Miami, domingo 20 a la 01:30.", en: "First round, at the higher seed's stadium: BYU beat Indiana 31-21. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]] Iowa at Tennessee on Saturday 19 December at 18:00; Boise State at Texas at 21:30, and Texas Tech at Miami, Sunday 20 at 01:30." },
-        { es: "Cuartos de final: Fiesta Bowl (Utah), jueves 31 de diciembre a la 01:30. Cotton Bowl (Notre Dame), viernes 1 de enero a las 18:00; Peach Bowl (Georgia contra BYU), a las 22:00 [[src:byu-cfp-indiana-2026]], y Rose Bowl (Wake Forest), sábado 2 a las 02:00.", en: "Quarter-finals: Fiesta Bowl (Utah), Thursday 31 December at 01:30. Cotton Bowl (Notre Dame), Friday 1 January at 18:00; Peach Bowl (Georgia v BYU) at 22:00 [[src:byu-cfp-indiana-2026]], and Rose Bowl (Wake Forest), Saturday 2 at 02:00." },
+        { es: "Primera ronda. BYU ganó 31-21 a Indiana. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]] Iowa venció 25-24 a Tennessee. [[src:iowa-cfp-r1-2026]] [[src:tennessee-cfp-r1-2026]] Texas superó 44-18 a Boise State. [[src:boise-cfp-r1-2026]] [[src:texas-cfp-r1-2026]] Miami eliminó a Texas Tech por 35-33 tras dos prórrogas. [[src:texas-tech-cfp-r1-2026]] [[src:miami-cfp-r1-2026]]", en: "First round. BYU beat Indiana 31-21. [[src:byu-cfp-indiana-2026]] [[src:indiana-cfp-byu-2026]] Iowa edged Tennessee 25-24. [[src:iowa-cfp-r1-2026]] [[src:tennessee-cfp-r1-2026]] Texas beat Boise State 44-18. [[src:boise-cfp-r1-2026]] [[src:texas-cfp-r1-2026]] Miami knocked out Texas Tech 35-33 in double overtime. [[src:texas-tech-cfp-r1-2026]] [[src:miami-cfp-r1-2026]]" },
+        { es: "Cuartos de final: Fiesta Bowl (Utah contra Miami), jueves 31 de diciembre a la 01:30. Cotton Bowl (Notre Dame contra Iowa), viernes 1 de enero a las 18:00; Peach Bowl (Georgia contra BYU), a las 22:00 [[src:byu-cfp-indiana-2026]], y Rose Bowl (Wake Forest contra Texas), sábado 2 a las 02:00.", en: "Quarter-finals: Fiesta Bowl (Utah v Miami), Thursday 31 December at 01:30. Cotton Bowl (Notre Dame v Iowa), Friday 1 January at 18:00; Peach Bowl (Georgia v BYU) at 22:00 [[src:byu-cfp-indiana-2026]], and Rose Bowl (Wake Forest v Texas), Saturday 2 at 02:00." },
         { es: "Semifinales: Orange Bowl, viernes 15 de enero a la 01:30. Sugar Bowl, sábado 16 de enero a la 01:30.", en: "Semi-finals: Orange Bowl, Friday 15 January at 01:30. Sugar Bowl, Saturday 16 January at 01:30." },
         { es: "Final: martes 26 de enero de 2027 a la 01:30, en el Allegiant Stadium de Las Vegas.", en: "Final: Tuesday 26 January 2027 at 01:30, at Allegiant Stadium in Las Vegas." },
       ],
@@ -141,8 +147,8 @@ export const collegeFootballEspanaDondeVer: Article = {
     {
       type: "paragraph",
       text: {
-        es: "El cuadro completo, con los doce equipos y el rival que espera a cada ganador, está en [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|nuestra guía del Playoff]]. Para entender el formato y por qué importan los rankings, tienes [[link:articles/que-es-el-college-football|qué es el college football]] y nuestros [[link:rankings|rankings]].",
-        en: "The full bracket, with the twelve teams and the opponent waiting for each winner, is in [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|our Playoff guide]]. To understand the format and why the rankings matter, see [[link:articles/que-es-el-college-football|what college football is]] and our [[link:rankings|rankings]].",
+        es: "El cuadro completo, con los doce equipos y los cuatro cruces de cuartos, está en [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|nuestra guía del Playoff]]. Para entender el formato y por qué importan los rankings, tienes [[link:articles/que-es-el-college-football|qué es el college football]] y nuestros [[link:rankings|rankings]].",
+        en: "The full bracket, with the twelve teams and all four quarterfinal matchups, is in [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|our Playoff guide]]. To understand the format and why the rankings matter, see [[link:articles/que-es-el-college-football|what college football is]] and our [[link:rankings|rankings]].",
       },
     },
 
