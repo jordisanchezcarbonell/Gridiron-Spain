@@ -4,16 +4,16 @@ export const dondeVerNflEspana2026: Article = {
   id: "donde-ver-nfl-espana-2026",
   slug: "donde-ver-nfl-espana-2026",
   title: {
-    es: "Dónde ver la NFL en España en 2026: YouTube, Mediaset y DAZN",
-    en: "Where to watch the NFL in Spain in 2026: YouTube, Mediaset and DAZN",
+    es: "Dónde ver la NFL en España en 2026: YouTube, Mediaset, Netflix y DAZN",
+    en: "Where to watch the NFL in Spain in 2026: YouTube, Mediaset, Netflix and DAZN",
   },
   subtitle: {
     es: "Cómo consultar los partidos en abierto de cada jornada, los horarios en la Península y las opciones para seguir el fútbol universitario.",
     en: "How to check each week’s free games, kickoff times in mainland Spain and where to watch college football.",
   },
   excerpt: {
-    es: "CayoTV ofrece NFL gratis en YouTube. Mediaset emite más de 50 partidos en abierto entre Cuatro, Be Mad y Mediaset Infinity, y NFL Game Pass en DAZN tiene todos. Horarios típicos en España y qué opciones hay para la NCAA.",
-    en: "CayoTV streams free NFL games on YouTube. Mediaset shows over 50 games free-to-air across Cuatro, Be Mad and Mediaset Infinity, and NFL Game Pass on DAZN has them all. Typical kickoff times in Spain and the options for college football.",
+    es: "CayoTV ofrece NFL gratis en YouTube. Mediaset emite más de 50 partidos en abierto entre Cuatro, Be Mad y Mediaset Infinity, Netflix da dos en Navidad y NFL Game Pass en DAZN tiene todos. Horarios típicos en España y qué opciones hay para la NCAA.",
+    en: "CayoTV streams free NFL games on YouTube. Mediaset shows over 50 games free-to-air across Cuatro, Be Mad and Mediaset Infinity, Netflix has two at Christmas and NFL Game Pass on DAZN has them all. Typical kickoff times in Spain and the options for college football.",
   },
   seo: {
     title: {
@@ -21,8 +21,8 @@ export const dondeVerNflEspana2026: Article = {
       en: "Where to watch NFL free in Spain 2026: channels and times",
     },
     description: {
-      es: "NFL gratis en YouTube con CayoTV, Cuatro, Be Mad y Mediaset Infinity, NFL Game Pass en DAZN y horarios en hora peninsular. Agenda semanal y playoffs.",
-      en: "Free games on CayoTV on YouTube, Cuatro, Be Mad and Mediaset Infinity, NFL Game Pass on DAZN and Spanish kickoff times. Weekly schedule and playoffs.",
+      es: "NFL gratis en YouTube con CayoTV, Cuatro, Be Mad y Mediaset Infinity. Partidos de Navidad en Netflix, NFL Game Pass en DAZN y horarios en hora peninsular.",
+      en: "Free games on CayoTV on YouTube, Cuatro, Be Mad and Mediaset Infinity. Christmas games on Netflix, NFL Game Pass on DAZN and Spanish kickoff times.",
     },
   },
   heroImage: {
@@ -44,10 +44,10 @@ export const dondeVerNflEspana2026: Article = {
   relatedCompetitionIds: ["nfl", "ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-02",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-21",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-19",
+  lastVerifiedAt: "2026-12-21",
   readingTimeMinutes: 4,
   sourceIds: [
     "nfl-ways-to-watch-spain-2026",
@@ -55,7 +55,8 @@ export const dondeVerNflEspana2026: Article = {
     "madrid26-mediaset-renewal",
     "dazn-nfl-game-pass-2026",
     "madrid26-sportcal-dazn-spain",
-    "eldesmarque-mediaset-nfl-week4-2026",
+    "netflix-directos-espana-2026",
+    "cayotv-browns-ravens-2026",
     "nfl-schedule-2026-week-4",
     "2playbook-dazn-college-2025", "mundoplus-dazn-ncaa-2026", "mundoplus-disney-ncaa-2026",
   ],
@@ -64,8 +65,8 @@ export const dondeVerNflEspana2026: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: "Los domingos de temporada regular puedes ver un partido gratis en el canal de YouTube de CayoTV, habitualmente a las 19:00 en la Península. Mediaset también ofrece partidos en abierto. Para verlos todos, la NFL indica que necesitas Game Pass en DAZN. [[src:nfl-ways-to-watch-spain-2026]]",
-        en: "On regular season Sundays, CayoTV streams a free game on YouTube, usually at 19:00 in mainland Spain. Mediaset also shows free games. The NFL lists Game Pass on DAZN as the option for watching every game. [[src:nfl-ways-to-watch-spain-2026]]",
+        es: "Los domingos de temporada regular puedes ver un partido gratis en el canal de YouTube de CayoTV, habitualmente a las 19:00 en la Península. El próximo es el Browns–Ravens del 27 de diciembre. [[src:cayotv-browns-ravens-2026]] Mediaset también ofrece partidos en abierto y Netflix emite dos el día de Navidad. [[src:netflix-directos-espana-2026]] Para verlos todos, la NFL indica que necesitas Game Pass en DAZN. [[src:nfl-ways-to-watch-spain-2026]]",
+        en: "On regular season Sundays, CayoTV streams a free game on YouTube, usually at 19:00 in mainland Spain. The next one is Browns–Ravens on 27 December. [[src:cayotv-browns-ravens-2026]] Mediaset also shows free games and Netflix has two on Christmas Day. [[src:netflix-directos-espana-2026]] The NFL lists Game Pass on DAZN as the option for watching every game. [[src:nfl-ways-to-watch-spain-2026]]",
       },
     },
     {
@@ -94,16 +95,24 @@ export const dondeVerNflEspana2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Cada semana Mediaset elige sus partidos. En la Semana 4, por ejemplo, dio el Colts–Commanders de Londres el domingo a las 15:30, el Chiefs–Raiders en Mediaset Infinity por la noche y el Lions–Panthers del Sunday Night Football en Cuatro de madrugada. [[src:eldesmarque-mediaset-nfl-week4-2026]]",
-        en: "Mediaset picks its games each week. In Week 4, for example, it showed Colts–Commanders from London on Sunday at 3:30 pm, Chiefs–Raiders on Mediaset Infinity in the evening and Lions–Panthers on Sunday Night Football on Cuatro overnight. [[src:eldesmarque-mediaset-nfl-week4-2026]]",
+        es: "La pauta de cada semana: un partido en exclusiva en Mediaset Infinity los domingos a las 22:00, además del Sunday Night Football de madrugada. En enero y febrero, una selección de playoffs y la Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Mediaset elige los partidos jornada a jornada; los que confirmamos aparecen en la [[link:agenda|agenda]].",
+        en: "The weekly pattern: one exclusive game on Mediaset Infinity on Sundays at 22:00, plus Sunday Night Football overnight. In January and February, a selection of playoff games and the Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Mediaset picks its games week by week; the ones we confirm are in the [[link:agenda|schedule]].",
+      },
+    },
+    { type: "heading", level: 2, id: "netflix", text: { es: "Netflix: Navidad y un partido de la jornada 18", en: "Netflix: Christmas and one Week 18 game" } },
+    {
+      type: "paragraph",
+      text: {
+        es: "Netflix emite en España el Packers–Bears (19:00) y el Bills–Broncos (22:30) del 25 de diciembre, y un partido por confirmar de la jornada 18, el 9 de enero a las 19:00. Están incluidos en todos los planes. [[src:netflix-directos-espana-2026]] Los horarios completos, en [[link:articles/nfl-navidad-2026-partidos-horarios-donde-ver-espana|la NFL en Navidad]].",
+        en: "In Spain, Netflix shows Packers–Bears (19:00) and Bills–Broncos (22:30) on 25 December, and a Week 18 game to be confirmed on 9 January at 19:00. They are included in every plan. [[src:netflix-directos-espana-2026]] The full schedule is in [[link:articles/nfl-navidad-2026-partidos-horarios-donde-ver-espana|the NFL at Christmas]].",
       },
     },
     { type: "heading", level: 2, id: "todos", text: { es: "Todos los partidos: NFL Game Pass en DAZN", en: "Every game: NFL Game Pass on DAZN" } },
     {
       type: "paragraph",
       text: {
-        es: "NFL Game Pass se vende dentro de DAZN en todo el mundo salvo Estados Unidos y China, con todos los partidos de la temporada y opción de comentarios en español. [[src:dazn-nfl-game-pass-2026]] En España, DAZN firmó en 2025 un acuerdo plurianual de derechos de la NFL. [[src:madrid26-sportcal-dazn-spain]] No hemos encontrado derechos de la NFL en Movistar Plus+ para 2026.",
-        en: "NFL Game Pass is sold inside DAZN worldwide except the United States and China, with every game of the season and Spanish-language commentary available. [[src:dazn-nfl-game-pass-2026]] In Spain, DAZN signed a multi-year NFL rights deal in 2025. [[src:madrid26-sportcal-dazn-spain]] We found no NFL rights on Movistar Plus+ for 2026.",
+        es: "NFL Game Pass se vende dentro de DAZN en todo el mundo salvo Estados Unidos y China, con todos los partidos de la temporada y opción de comentarios en español. [[src:dazn-nfl-game-pass-2026]] Si no los necesitas todos, los planes Made in USA, Fútbol y Premium de DAZN incluyen cinco partidos en directo por jornada y los playoffs completos. [[src:nfl-ways-to-watch-spain-2026]] En España, DAZN firmó en 2025 un acuerdo plurianual de derechos de la NFL. [[src:madrid26-sportcal-dazn-spain]] No hemos encontrado derechos de la NFL en Movistar Plus+ para 2026.",
+        en: "NFL Game Pass is sold inside DAZN worldwide except the United States and China, with every game of the season and Spanish-language commentary available. [[src:dazn-nfl-game-pass-2026]] If you do not need every game, DAZN's Made in USA, Fútbol and Premium plans include five live games a week and all the playoffs. [[src:nfl-ways-to-watch-spain-2026]] In Spain, DAZN signed a multi-year NFL rights deal in 2025. [[src:madrid26-sportcal-dazn-spain]] We found no NFL rights on Movistar Plus+ for 2026.",
       },
     },
     { type: "heading", level: 2, id: "horarios", text: { es: "A qué hora se juega en España", en: "What time games kick off in Spain" } },

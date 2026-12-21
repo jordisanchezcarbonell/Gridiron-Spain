@@ -39,6 +39,7 @@ import { sevilla2026Sources } from "./sevilla-2026";
 import { cfp2026CuadroSources } from "./cfp-2026-cuadro";
 import { finde20261128Sources } from "./finde-2026-11-28";
 import { finde20261212Sources } from "./finde-2026-12-12";
+import { nflDiciembre2026Sources } from "./nfl-diciembre-2026";
 
 /**
  * Central source registry. Every team, article, timeline event and fact
@@ -57,4 +58,4 @@ const audienceSource: Source = {
   },
 };
 
-export const sources: Source[] = [audienceSource, ...spainSources, ...madridEuropeSources, ...originsSources, ...navySources, ...texasOhioStateSources, ...week4Sources, ...ncaaWeek7Sources, ...nflWeek3Sources, ...nfeloSources, ...rankingsSources, ...spainTeamsSources, ...nflMadrid2026Sources, ...agendaSources, ...nationalTeamSources, ...armyNavyCfpSources, ...finde20261017Sources, ...finde20261024Sources, ...equiposNflSources, ...futbolAmericanoValenciaSources, ...jamesMadisonTroy2026Sources, ...syracuseSmu2026Sources, ...reglasFlagFootballSources, ...finde20261031Sources, ...nflMadrid2026CronicaSources, ...finde20261107Sources, ...censoEspanolesSources, ...finde20261114Sources, ...copaCatalana2026Sources, ...finde20261121Sources, ...thanksgiving2026Sources, ...copaEspana2026Sources, ...superBowlLxiSources, ...guias202611Sources, ...empezarAJugarSources, ...zaragoza2026Sources, ...sevilla2026Sources, ...cfp2026CuadroSources, ...finde20261128Sources, ...armyNavy2026CronicaSources, ...finde20261212Sources];
+export const sources: Source[] = [audienceSource, ...spainSources, ...madridEuropeSources, ...originsSources, ...navySources, ...texasOhioStateSources, ...week4Sources, ...ncaaWeek7Sources, ...nflWeek3Sources, ...nfeloSources, ...rankingsSources, ...spainTeamsSources, ...nflMadrid2026Sources, ...agendaSources, ...nationalTeamSources, ...armyNavyCfpSources, ...finde20261017Sources, ...finde20261024Sources, ...equiposNflSources, ...futbolAmericanoValenciaSources, ...jamesMadisonTroy2026Sources, ...syracuseSmu2026Sources, ...reglasFlagFootballSources, ...finde20261031Sources, ...nflMadrid2026CronicaSources, ...finde20261107Sources, ...censoEspanolesSources, ...finde20261114Sources, ...copaCatalana2026Sources, ...finde20261121Sources, ...thanksgiving2026Sources, ...copaEspana2026Sources, ...superBowlLxiSources, ...guias202611Sources, ...empezarAJugarSources, ...zaragoza2026Sources, ...sevilla2026Sources, ...cfp2026CuadroSources, ...finde20261128Sources, ...armyNavy2026CronicaSources, ...finde20261212Sources, ...nflDiciembre2026Sources];

@@ -1,14 +1,15 @@
 export const results = {
-  week: 14,
+  week: 15,
   season: 2026,
-  sourceIds: ["espn-nfl-scoreboard-2026-week-14", "cbs-nfl-results-2026-week-14"],
-  recap: "finde-heisman-jeremiah-smith-bills-packers-49ers-2026-12-12",
+  sourceIds: ["espn-nfl-scoreboard-2026-week-15", "cbs-nfl-scoreboard-2026-week-15"],
+  recap: "resultados-nfl-jornada-15-bills-bears-dracs-copa-2026-12-19",
   games: [
-    ["Bills", 40, 37, "Packers"],
-    ["49ers", 27, 12, "Rams"],
-    ["Seahawks", 38, 10, "Giants"],
-    ["Bengals", 30, 20, "Chiefs"],
-    ["Jaguars", 27, 9, "Steelers"],
+    ["Bills", 34, 28, "Bears"],
+    ["Lions", 27, 24, "Vikings"],
+    ["Broncos", 31, 30, "Raiders"],
+    ["Panthers", 45, 20, "Bengals"],
+    ["Jaguars", 16, 10, "Texans"],
+    ["49ers", 31, 21, "Chargers"],
   ],
 } as const;
 
@@ -66,5 +67,19 @@ export const questions = [
     choices: [15, 20, 25],
     answer: 25,
     sourceIds: ["fefa-reglamento-flag-2023"],
+  },
+  {
+    es: "¿A cuántos puntos empataron Ravens y Steelers en la jornada 15 de 2026?",
+    en: "How many points did the Ravens and Steelers each score in their 2026 Week 15 tie?",
+    choices: [10, 13, 16],
+    answer: 13,
+    sourceIds: ["espn-nfl-scoreboard-2026-week-15", "cbs-nfl-scoreboard-2026-week-15"],
+  },
+  {
+    es: "¿Cuántas Copas de España tienen los Badalona Dracs tras ganar la de 2026?",
+    en: "How many Copa de España titles do the Badalona Dracs have after winning in 2026?",
+    choices: [7, 8, 9],
+    answer: 9,
+    sourceIds: ["bdn-final-copa-2026", "fefa-final-copa-2026-previa"],
   },
 ];

@@ -57,6 +57,8 @@ import { futbolAmericanoSevilla } from "./futbol-americano-sevilla";
 import { cfp2026Cuadro } from "./cfp-2026-cuadro";
 import { finde20261128 } from "./finde-2026-11-28";
 import { finde20261212 } from "./finde-2026-12-12";
+import { finde20261219 } from "./finde-2026-12-19";
+import { nflNavidad2026 } from "./nfl-navidad-2026";
 import { futbolAmericanoMallorca } from "./futbol-americano-mallorca";
 import { futbolAmericanoNorte } from "./futbol-americano-norte";
 import { futbolAmericanoGranada } from "./futbol-americano-granada";
@@ -129,4 +131,6 @@ export const articles: Article[] = [
   armyGanaANavy2026,
   finde20261212,
   copaEspana2026Final,
+  finde20261219,
+  nflNavidad2026,
 ];
