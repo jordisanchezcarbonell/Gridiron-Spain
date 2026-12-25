@@ -1,6 +1,6 @@
 import type { Article } from "@/types";
 
-const HORAS = "[[src:espn-nfl-schedule-2026-week-16]] [[src:cbs-nfl-schedule-2026-week-16]]";
+const HORAS = "[[src:nfl-reg16-2026]] [[src:espn-nfl-schedule-2026-week-16]] [[src:cbs-nfl-schedule-2026-week-16]]";
 const NETFLIX = "[[src:netflix-directos-espana-2026]]";
 const NFLES = "[[src:nfl-ways-to-watch-spain-2026]]";
 const PICTURE = "[[src:nfl-playoff-picture-2026-week-15]] [[src:espn-playoff-standings-2026-week-15]]";
@@ -17,8 +17,8 @@ export const nflNavidad2026: Article = {
     en: "Packers–Bears at 19:00 and Bills–Broncos at 22:30 on 25 December, both on Netflix. Mainland Spain times for all of Week 16.",
   },
   excerpt: {
-    es: "Qué partidos de la NFL se juegan en Nochebuena y Navidad, a qué hora empiezan en España, cuáles da Netflix y cuál se puede ver gratis el domingo.",
-    en: "Which NFL games are played on Christmas Eve and Christmas Day, when they start in Spain, which ones Netflix shows and which one is free on Sunday.",
+    es: "Qué partidos de la NFL se juegan en Nochebuena y Navidad, a qué hora empiezan en España, cuáles da Netflix y cuáles se pueden ver gratis el domingo y la madrugada del lunes.",
+    en: "Which NFL games are played on Christmas Eve and Christmas Day, when they start in Spain, which ones Netflix shows and which are free on Sunday and early Monday.",
   },
   seo: {
     title: {
@@ -49,12 +49,13 @@ export const nflNavidad2026: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-21",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-25",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-21",
+  lastVerifiedAt: "2026-12-25",
   readingTimeMinutes: 3,
   sourceIds: [
+    "mediaset-nfl-w16-2026", "cuatro-directo-w16-2026", "netflix-packers-bears-2026", "netflix-bills-broncos-2026", "nfl-reg16-2026",
     "espn-nfl-schedule-2026-week-16", "cbs-nfl-schedule-2026-week-16", "netflix-directos-espana-2026",
     "nfl-ways-to-watch-spain-2026", "cayotv-browns-ravens-2026",
     "nfl-playoff-picture-2026-week-15", "espn-playoff-standings-2026-week-15", "nbc-formato-playoffs-nfl",
@@ -81,8 +82,8 @@ export const nflNavidad2026: Article = {
       type: "list",
       items: [
         { es: `Viernes 25, 02:15 (la noche del 24): Texans–Eagles. NFL Game Pass en DAZN. ${NFLES}`, en: `Friday 25, 02:15 (the night of the 24th): Texans–Eagles. NFL Game Pass on DAZN. ${NFLES}` },
-        { es: `Viernes 25, 19:00: Packers–Bears. Netflix, con previa desde las 17:00. ${NETFLIX}`, en: `Friday 25, 19:00: Packers–Bears. Netflix, with a pregame show from 17:00. ${NETFLIX}` },
-        { es: `Viernes 25, 22:30: Bills–Broncos. Netflix. ${NETFLIX}`, en: `Friday 25, 22:30: Bills–Broncos. Netflix. ${NETFLIX}` },
+        { es: `Viernes 25, 19:00: Packers–Bears. Netflix, con previa desde las 17:00. ${NETFLIX} [[src:netflix-packers-bears-2026]]`, en: `Friday 25, 19:00: Packers–Bears. Netflix, with a pregame show from 17:00. ${NETFLIX} [[src:netflix-packers-bears-2026]]` },
+        { es: `Viernes 25, 22:30: Bills–Broncos. Netflix. ${NETFLIX} [[src:netflix-bills-broncos-2026]]`, en: `Friday 25, 22:30: Bills–Broncos. Netflix. ${NETFLIX} [[src:netflix-bills-broncos-2026]]` },
         { es: `Sábado 26, 02:15 (la noche del 25): Rams–Seahawks. NFL Game Pass en DAZN. ${NFLES}`, en: `Saturday 26, 02:15 (the night of the 25th): Rams–Seahawks. NFL Game Pass on DAZN. ${NFLES}` },
       ],
     },
@@ -98,8 +99,8 @@ export const nflNavidad2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: `NFL Game Pass, dentro de DAZN, tiene según la NFL todos los partidos de la temporada regular, en directo y bajo demanda. ${NFLES} De Mediaset no hemos encontrado qué partidos dará en abierto esta jornada; si lo publica, lo añadiremos aquí. El resto de opciones está en [[link:articles/donde-ver-nfl-espana-2026|dónde ver la NFL en España]].`,
-        en: `NFL Game Pass, inside DAZN, has every regular-season game live and on demand, according to the NFL. ${NFLES} We have not found which games Mediaset will show free-to-air this week; if it is published, we will add it here. The other options are in [[link:articles/donde-ver-nfl-espana-2026|where to watch the NFL in Spain]].`,
+        es: `NFL Game Pass, dentro de DAZN, tiene según la NFL todos los partidos de la temporada regular, en directo y bajo demanda. ${NFLES} Mediaset ofrece dos partidos en abierto, 49ers–Chiefs en Mediaset Infinity y Jaguars–Cowboys en Cuatro. [[src:mediaset-nfl-w16-2026]] El resto de opciones está en [[link:articles/donde-ver-nfl-espana-2026|dónde ver la NFL en España]].`,
+        en: `NFL Game Pass, inside DAZN, has every regular-season game live and on demand, according to the NFL. ${NFLES} Mediaset has two free games this week, 49ers–Chiefs on Mediaset Infinity and Jaguars–Cowboys on Cuatro. [[src:mediaset-nfl-w16-2026]] The other options are in [[link:articles/donde-ver-nfl-espana-2026|where to watch the NFL in Spain]].`,
       },
     },
 
@@ -137,8 +138,8 @@ export const nflNavidad2026: Article = {
         { es: "Domingo 27, 19:00: Browns–Ravens, gratis en el canal de YouTube de CayoTV, que conecta a las 18:45. [[src:cayotv-browns-ravens-2026]]", en: "Sunday 27, 19:00: Browns–Ravens, free on CayoTV's YouTube channel, live from 18:45. [[src:cayotv-browns-ravens-2026]]" },
         { es: `Domingo 27, 19:00: Buccaneers–Falcons, Chargers–Dolphins, Cardinals–Saints, Patriots–Jets y Panthers–Steelers. ${HORAS}`, en: `Sunday 27, 19:00: Buccaneers–Falcons, Chargers–Dolphins, Cardinals–Saints, Patriots–Jets and Panthers–Steelers. ${HORAS}` },
         { es: `Domingo 27, 22:05: Titans–Raiders. ${HORAS}`, en: `Sunday 27, 22:05: Titans–Raiders. ${HORAS}` },
-        { es: `Domingo 27, 22:25: 49ers–Chiefs. ${HORAS}`, en: `Sunday 27, 22:25: 49ers–Chiefs. ${HORAS}` },
-        { es: `Lunes 28, 02:20: Jaguars–Cowboys. ${HORAS}`, en: `Monday 28, 02:20: Jaguars–Cowboys. ${HORAS}` },
+        { es: `Domingo 27, 22:25: 49ers–Chiefs. Mediaset Infinity (Eventos 2), con previa desde las 22:10. [[src:mediaset-nfl-w16-2026]]`, en: `Sunday 27, 22:25: 49ers–Chiefs. Mediaset Infinity (Eventos 2), with coverage from 22:10. [[src:mediaset-nfl-w16-2026]]` },
+        { es: `Lunes 28, 02:20: Jaguars–Cowboys. Cuatro, con previa desde las 02:05. [[src:mediaset-nfl-w16-2026]] [[src:cuatro-directo-w16-2026]]`, en: `Monday 28, 02:20: Jaguars–Cowboys. Cuatro, with coverage from 02:05. [[src:mediaset-nfl-w16-2026]] [[src:cuatro-directo-w16-2026]]` },
         { es: `Martes 29, 02:15: Giants–Lions. ${HORAS}`, en: `Tuesday 29, 02:15: Giants–Lions. ${HORAS}` },
       ],
     },
