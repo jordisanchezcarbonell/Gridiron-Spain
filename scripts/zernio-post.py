@@ -12,7 +12,7 @@ YouTube recibe el mismo vídeo a la misma hora, en la categoría Deportes, no
 dirigido a niños y con el aviso de IA si TikTok lo lleva. Con PD_MUSIC no se
 copia a YouTube: la música es de la biblioteca de TikTok y el vídeo va mudo.
 
-La clave se lee del llavero de macOS (cuenta primerdown, servicio
+En Actions se usa ZERNIO_API_KEY. En local se lee del llavero de macOS (cuenta primerdown, servicio
 zernio-api-key). La subida usa /media/upload-direct, que admite ~4,5 MB.
 """
 import json,os,re,subprocess,sys,urllib.request,urllib.error
@@ -22,7 +22,7 @@ if mode not in ("dry","draft","public"):
     from zoneinfo import ZoneInfo
     if not mode.startswith("at:") or datetime.fromisoformat(mode[3:]).replace(tzinfo=ZoneInfo("Europe/Madrid")) <= datetime.now(ZoneInfo("Europe/Madrid")):
         raise SystemExit("Modo o fecha inválidos")
-KEY=subprocess.run(['security','find-generic-password','-a','primerdown','-s','zernio-api-key','-w'],capture_output=True,text=True,check=True).stdout.strip()
+KEY=os.environ.get("ZERNIO_API_KEY") or subprocess.run(['security','find-generic-password','-a','primerdown','-s','zernio-api-key','-w'],capture_output=True,text=True,check=True).stdout.strip()
 ACC='6b0c46827db84e68dfe57c30'
 YT_ACC='6b268a22d64c18533eecc229'
 def call(method,path,body=None):

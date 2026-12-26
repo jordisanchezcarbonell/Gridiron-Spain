@@ -14,7 +14,7 @@ ACCOUNTS = {"tiktok": "6b0c46827db84e68dfe57c30", "youtube": "6b268a22d64c18533e
 
 
 def get(path):
-    key = subprocess.check_output(["security", "find-generic-password", "-a", "primerdown",
+    key = os.environ.get("ZERNIO_API_KEY") or subprocess.check_output(["security", "find-generic-password", "-a", "primerdown",
                                    "-s", "zernio-api-key", "-w"]).decode().strip()
     req = urllib.request.Request("https://zernio.com/api/v1/" + path,
                                  headers={"Authorization": "Bearer " + key, "User-Agent": "curl/8"})
@@ -85,9 +85,20 @@ def report(today):
             label += " · revisar duplicado"
         lines.append(f"- {day} · {label}")
     lines.append("\nVistas e interacciones acumuladas por fecha de publicación. — indica falta de datos.")
+    lines.append("\n## Pruebas recomendadas")
     for net in ACCOUNTS:
         posts = [p for p in pages("analytics?platform="+net)
                  if p.get("publishedAt") and any(own(ch) and ch["platform"]==net for ch in p["platforms"])]
+        recent = [p for p in posts if start <= local_day(p["publishedAt"]) < start+timedelta(days=14)]
+        viewed = [p for p in recent if p["analytics"].get("views")]
+        if viewed:
+            def rate(p):
+                m = p["analytics"]
+                return sum(m.get(k) or 0 for k in ("shares", "saves", "comments")) / m["views"]
+            best = max(viewed, key=rate)
+            if rate(best):
+                title = " ".join(best["content"].split())[:65].replace("<","&lt;")
+                lines.append(f"- {net} · Probar otro tema con el formato de «{title}». Comparar interacciones por mil vistas con {1000*rate(best):.1f}.")
         for week in [start,start+timedelta(days=7)]:
             group = [p for p in posts if week <= local_day(p["publishedAt"]) < week+timedelta(days=7)]
             lines.append(f"\n## {net} · semana del {week} · {len(group)} piezas")

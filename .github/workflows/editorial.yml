@@ -1,0 +1,100 @@
+name: Primer Down · edición en la nube
+on:
+  schedule:
+    - cron: '07 14 * * 1,4'
+      timezone: Europe/Madrid
+    - cron: '07 17 * * 5'
+      timezone: Europe/Madrid
+    - cron: '37 21 * * 6,0'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+    inputs:
+      publish:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: primerdown-editorial
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main' && (vars.PD_EDITORIAL_LIVE == 'true' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.patch.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: openai/codex-action@72a8252ca7bc8723ad872daa57b92783c378dc11 # v1.16
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          prompt-file: automation/cloud/editorial.md
+          permission-profile: ':workspace'
+          codex-args: '["-c","web_search=\"live\""]'
+      - id: patch
+        run: |
+          git add -- src/data
+          if ! git diff --cached --quiet; then
+            git diff --cached --no-renames --no-ext-diff > "$RUNNER_TEMP/editorial.patch"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.patch.outputs.changed == 'true'
+        with:
+          name: editorial
+          path: ${{ runner.temp }}/editorial.patch
+          retention-days: 7
+
+  verify:
+    needs: research
+    if: needs.research.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial
+          path: ${{ runner.temp }}
+      - run: |
+          git apply --index "$RUNNER_TEMP/editorial.patch"
+          node automation/cloud/guard.mjs
+          git diff --cached --check
+          npm run typegen
+          npm run verify
+
+  publish:
+    needs: verify
+    if: vars.PD_EDITORIAL_LIVE == 'true' && (github.event_name == 'schedule' || inputs.publish)
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial
+          path: ${{ runner.temp }}
+      - run: python3 -I automation/cloud/site.py snapshot "$RUNNER_TEMP/sitemap.json"
+      - name: Publicar solo sobre la base validada
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          git apply --index "$RUNNER_TEMP/editorial.patch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Actualización editorial de Primer Down"
+          git push origin HEAD:main
+      - name: Comprobar despliegue e IndexNow
+        run: python3 -I automation/cloud/site.py submit "$RUNNER_TEMP/sitemap.json"

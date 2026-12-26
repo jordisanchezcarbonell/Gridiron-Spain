@@ -1,0 +1,108 @@
+name: Primer Down · redes y audiencia
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/social.yml', 'automation/cloud/**', 'automation/social/**']
+  schedule:
+    - cron: '15 18 * * *'
+      timezone: Europe/Madrid
+    - cron: '13 11 * * 2'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, report, publish]
+        default: check
+
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: primerdown-social
+  cancel-in-progress: false
+
+jobs:
+  social:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.PD_SOCIAL_LIVE == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      TZ: Europe/Madrid
+      REPORT: ${{ github.event.schedule == '13 11 * * 2' || inputs.mode == 'report' }}
+      LIVE: ${{ vars.PD_SOCIAL_LIVE == 'true' && (github.event.schedule == '15 18 * * *' || inputs.mode == 'publish') }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-liberation
+          npm ci
+          python3 -I automation/social/test_report.py
+          node --test automation/cloud/test-guard.mjs
+          npm run content:check
+      - name: Comprobar cola y acceso
+        id: queue
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: |
+          if [ -z "$ZERNIO_API_KEY" ]; then
+            echo "Falta el secreto de Zernio"
+            if [ "$GITHUB_EVENT_NAME" = push ]; then exit 0; else exit 1; fi
+          fi
+          python3 -I automation/cloud/social.py preflight
+          if [ "$REPORT" = true ] || [ "$LIVE" != true ]; then
+            python3 -I automation/cloud/social.py report
+          fi
+      - name: Comprobar SEO público
+        if: env.REPORT == 'true' && steps.queue.outputs.day != ''
+        run: python3 -I automation/cloud/site.py audit
+      - name: Generar sin credenciales
+        if: env.REPORT != 'true' && (steps.queue.outputs.free == 'true' || env.LIVE != 'true')
+        run: |
+          npm run social:prepare
+          if [ "$LIVE" != true ]; then
+            npm run social:prepare -- "$(date +%F)" equipos-nfl
+            test -s "out/social/$(date +%F)-equipos-nfl/vertical.mp4"
+          fi
+      - name: Revisar fuentes y vídeo
+        id: review
+        if: steps.queue.outputs.free == 'true' && env.REPORT != 'true'
+        run: python3 -I automation/cloud/social.py review
+      - name: Comprobar reservas previas
+        if: env.LIVE == 'true' && steps.review.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DAY: ${{ steps.queue.outputs.day }}
+        run: |
+          set -euo pipefail
+          count=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?name=slot-$DAY&per_page=100" --jq '.artifacts[].name' | wc -l)
+          test "$count" -eq 0 || { echo "Reserva previa, revisar antes de reenviar"; exit 1; }
+          echo "$DAY" > "$RUNNER_TEMP/slot"
+      - uses: actions/upload-artifact@v4
+        if: env.LIVE == 'true' && steps.review.outputs.ready == 'true'
+        with:
+          name: slot-${{ steps.queue.outputs.day }}
+          path: ${{ runner.temp }}/slot
+          if-no-files-found: error
+          retention-days: 7
+      - name: Programar solo el lote de hoy
+        if: env.LIVE == 'true' && steps.review.outputs.ready == 'true'
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          DAY: ${{ steps.queue.outputs.day }}
+        run: python3 -I automation/social/report.py --schedule "$DAY"
+      - name: Cifrar los materiales
+        if: always() && hashFiles('out/social/**') != ''
+        run: bash automation/cloud/archive.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: primerdown-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/primerdown.cms
+          retention-days: 30

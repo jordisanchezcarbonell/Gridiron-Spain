@@ -107,8 +107,18 @@ async function prepare() {
           JSON.parse(readFileSync(root + "/" + d + "/draft.json", "utf8")).key,
       ),
   );
+  const remote: string[] = existsSync(root + "/history.json")
+    ? JSON.parse(readFileSync(root + "/history.json", "utf8"))
+    : [];
   const p = candidates(day, now, slug).find(
-    (p) => eligible(p) && !used.has(p.key),
+    (p) =>
+      eligible(p) &&
+      !used.has(p.key) &&
+      !remote.some(
+        (text) =>
+          text.includes("utm_campaign=" + p.key) ||
+          text.includes(p.cards[p.kind === "Hora peninsular" ? 1 : 0]),
+      ),
   );
   if (!p) {
     console.log(day, "Sin novedad verificada disponible");
