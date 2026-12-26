@@ -17,6 +17,11 @@ zernio-api-key). La subida usa /media/upload-direct, que admite ~4,5 MB.
 """
 import json,os,re,subprocess,sys,urllib.request,urllib.error
 video,caption,mode=sys.argv[1],sys.argv[2],sys.argv[3]
+if mode not in ("dry","draft","public"):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    if not mode.startswith("at:") or datetime.fromisoformat(mode[3:]).replace(tzinfo=ZoneInfo("Europe/Madrid")) <= datetime.now(ZoneInfo("Europe/Madrid")):
+        raise SystemExit("Modo o fecha inválidos")
 KEY=subprocess.run(['security','find-generic-password','-a','primerdown','-s','zernio-api-key','-w'],capture_output=True,text=True,check=True).stdout.strip()
 ACC='6b0c46827db84e68dfe57c30'
 YT_ACC='6b268a22d64c18533eecc229'
@@ -61,4 +66,6 @@ if mode.startswith('at:'): body['scheduledFor']=mode[3:]; body['timezone']='Euro
 else: body['publishNow']=True
 if mode=='dry': body['dryRun']=True
 st,r=call('POST','/posts',body)
-print('HTTP',st); print(json.dumps(r,ensure_ascii=False)[:1800])
+print('HTTP',st)
+if not 200 <= st < 300:
+    raise SystemExit(1)
