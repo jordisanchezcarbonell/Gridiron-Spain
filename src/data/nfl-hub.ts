@@ -1,3 +1,5 @@
+import type { Milestone } from "@/lib/nfl";
+
 export const results = {
   week: 15,
   season: 2026,
@@ -17,6 +19,55 @@ export const bowl = {
   kickoff: "2027-02-14T23:30:00Z",
   sourceIds: ["nfl-super-bowl-lxi-pregame"],
 };
+
+/** Placeholders for the free calendar until each round has confirmed games in the agenda. */
+export const freeMilestones: Milestone[] = [
+  {
+    id: "wild-card",
+    from: "2027-01-16",
+    to: "2027-01-18",
+    title: { es: "NFL: Wild Card (horarios por confirmar)", en: "NFL: Wild Card (times to be confirmed)" },
+    text: {
+      es: "Mediaset da partidos de los playoffs en abierto. Partidos, canal y hora, por confirmar.",
+      en: "Mediaset shows playoff games free-to-air. Games, channel and times to be confirmed.",
+    },
+    sourceIds: ["nfl-important-dates-2026-27", "madrid26-mediaset-season-launch"],
+  },
+  {
+    id: "divisional",
+    from: "2027-01-23",
+    to: "2027-01-24",
+    title: { es: "NFL: ronda divisional (horarios por confirmar)", en: "NFL: Divisional round (times to be confirmed)" },
+    text: {
+      es: "Mediaset da partidos de los playoffs en abierto. Partidos, canal y hora, por confirmar.",
+      en: "Mediaset shows playoff games free-to-air. Games, channel and times to be confirmed.",
+    },
+    sourceIds: ["nfl-important-dates-2026-27", "madrid26-mediaset-season-launch"],
+  },
+  {
+    id: "conference",
+    from: "2027-01-31",
+    to: "2027-01-31",
+    title: { es: "NFL: finales de conferencia, en abierto", en: "NFL: conference championships, free-to-air" },
+    text: {
+      es: "Las dos finales, en abierto en Mediaset. Canal y hora, por confirmar.",
+      en: "Both games free-to-air on Mediaset. Channel and times to be confirmed.",
+    },
+    sourceIds: ["nfl-important-dates-2026-27", "madrid26-mediaset-season-launch"],
+  },
+  {
+    id: "super-bowl",
+    from: "2027-02-14",
+    to: "2027-02-14",
+    kickoffUtc: bowl.kickoff,
+    title: { es: "Super Bowl LXI, en abierto", en: "Super Bowl LXI, free-to-air" },
+    text: {
+      es: "En abierto en Mediaset. Canal por confirmar.",
+      en: "Free-to-air on Mediaset. Channel to be confirmed.",
+    },
+    sourceIds: ["nfl-important-dates-2026-27", "madrid26-mediaset-season-launch", "nfl-super-bowl-lxi-pregame"],
+  },
+];
 
 export const questions = [
   {

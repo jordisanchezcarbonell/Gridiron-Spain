@@ -1,11 +1,12 @@
 import type { AgendaWeek, Competition, Locale, NationalTeam } from "@/types";
+import type { Milestone } from "@/lib/nfl";
 import { t } from "@/lib/i18n/text";
 
 /** Games are listed as 3.5-hour events; national-team games without a time are all-day. */
 const GAME_DURATION = "PT3H30M";
 
 function escape(text: string) {
-  return text.replace(/\\/g, "\\\\").replace(/;/g, "\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+  return text.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
 }
 
 /** RFC 5545 folding: lines longer than 75 octets continue with a leading space. */
@@ -31,6 +32,7 @@ type Input = {
   weeks: AgendaWeek[];
   nationalTeams: NationalTeam[];
   competitions: Competition[];
+  milestones?: Milestone[];
   locale: Locale;
   calendarName: string;
   url: string;
@@ -38,7 +40,7 @@ type Input = {
 };
 
 /** iCalendar feed of the weekend agenda and Spain's upcoming national-team games. */
-export function buildCalendar({ weeks, nationalTeams, competitions, locale, calendarName, url, generatedAt }: Input) {
+export function buildCalendar({ weeks, nationalTeams, competitions, milestones = [], locale, calendarName, url, generatedAt }: Input) {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
@@ -69,6 +71,22 @@ export function buildCalendar({ weeks, nationalTeams, competitions, locale, cale
         "END:VEVENT",
       );
     }
+  }
+
+  for (const m of milestones) {
+    const end = new Date(`${m.to}T12:00:00Z`);
+    end.setUTCDate(end.getUTCDate() + 1);
+    lines.push(
+      "BEGIN:VEVENT",
+      `UID:nfl-${m.id}-${m.from}@primerdown`,
+      `DTSTAMP:${dtstamp}`,
+      ...(m.kickoffUtc
+        ? [`DTSTART:${stamp(m.kickoffUtc)}`, `DURATION:${GAME_DURATION}`]
+        : [`DTSTART;VALUE=DATE:${m.from.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${end.toISOString().slice(0, 10).replace(/-/g, "")}`]),
+      `SUMMARY:${escape(t(m.title, locale))}`,
+      `DESCRIPTION:${escape(`${t(m.text, locale)}\n${url}`)}`,
+      "END:VEVENT",
+    );
   }
 
   for (const team of nationalTeams) {

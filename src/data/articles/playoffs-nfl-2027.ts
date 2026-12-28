@@ -5,7 +5,7 @@ const FORMATO = "[[src:nbc-formato-playoffs-nfl]] [[src:nfl-desempates-playoffs]
 const MEDIASET = "[[src:madrid26-mediaset-season-launch]]";
 const DAZN = "[[src:dazn-game-pass-precio-2026]]";
 const NFLES = "[[src:nfl-ways-to-watch-spain-2026]]";
-const PICTURE = "[[src:nfl-playoff-picture-2026-week-15]] [[src:espn-playoff-standings-2026-week-15]]";
+const PICTURE = "[[src:nfl-playoff-picture-2026-week-16]] [[src:espn-playoff-standings-2026-week-16]]";
 
 /**
  * Evergreen playoff calendar. Kick-off times and matchups do not exist until
@@ -21,8 +21,8 @@ export const playoffsNfl2027: Article = {
     en: "NFL playoffs 2027: current picture, dates and how they work",
   },
   subtitle: {
-    es: "Quién estaría dentro tras la jornada 15, las fechas de cada ronda, el formato y dónde ver en España unas eliminatorias que empiezan el 16 de enero y acaban en la Super Bowl LXI, el 14 de febrero.",
-    en: "Who would be in after Week 15, the dates of each round, the format and where to watch in Spain. The postseason starts on 16 January and ends with Super Bowl LXI on 14 February.",
+    es: "Quién estaría dentro a 28 de diciembre, las fechas de cada ronda, el formato y dónde ver en España unas eliminatorias que empiezan el 16 de enero y acaban en la Super Bowl LXI, el 14 de febrero.",
+    en: "Who would be in as of 28 December, the dates of each round, the format and where to watch in Spain. The postseason starts on 16 January and ends with Super Bowl LXI on 14 February.",
   },
   excerpt: {
     es: "Wild Card, ronda divisional, finales de conferencia y Super Bowl: fechas oficiales, cuántos equipos entran, quién descansa y qué canales dan los partidos en España.",
@@ -34,8 +34,8 @@ export const playoffsNfl2027: Article = {
       en: "NFL playoffs 2027: current picture, dates and format",
     },
     description: {
-      es: "Así van los playoffs de la NFL tras la jornada 15: equipos clasificados y cabezas de serie. Wild Card del 16 al 18 de enero, Super Bowl LXI el 14 de febrero y dónde verlos en España.",
-      en: "2026-27 NFL playoff schedule: Wild Card 16-18 January, Divisional 23-24, conference championships on the 31st and Super Bowl LXI on 14 February. Format and where to watch in Spain.",
+      es: "Así van los playoffs de la NFL en la jornada 16: equipos clasificados y eliminados. Wild Card del 16 al 18 de enero, Super Bowl LXI el 14 de febrero y dónde verlos en España.",
+      en: "NFL playoff picture in Week 16: who is in and who is out. Wild Card 16-18 January, Super Bowl LXI on 14 February and where to watch in Spain.",
     },
   },
   heroImage: {
@@ -57,15 +57,17 @@ export const playoffsNfl2027: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-28",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-21",
+  lastVerifiedAt: "2026-12-28",
   readingTimeMinutes: 4,
   sourceIds: [
     "nfl-important-dates-2026-27", "nbc-formato-playoffs-nfl", "nfl-desempates-playoffs",
     "nfl-flexible-scheduling", "madrid26-mediaset-season-launch", "dazn-game-pass-precio-2026",
-    "nfl-playoff-picture-2026-week-15", "espn-playoff-standings-2026-week-15", "nfl-ways-to-watch-spain-2026", "netflix-directos-espana-2026",
+    "nfl-playoff-picture-2026-week-16", "espn-playoff-standings-2026-week-16", "fox-playoff-picture-2026-week-16",
+    "espn-nfl-schedule-2026-week-16", "cbs-nfl-schedule-2026-week-16",
+    "espn-nfl-schedule-2026-week-17", "cbs-nfl-schedule-2026-week-17", "nfl-ways-to-watch-spain-2026", "netflix-directos-espana-2026",
   ],
   content: [
     {
@@ -76,12 +78,12 @@ export const playoffsNfl2027: Article = {
       },
     },
 
-    { type: "heading", level: 2, id: "asi-van", text: { es: "Así van tras la jornada 15", en: "The picture after Week 15" } },
+    { type: "heading", level: 2, id: "asi-van", text: { es: "Así van, a falta de un partido de la jornada 16", en: "The playoff picture with one Week 16 game left" } },
     {
       type: "paragraph",
       text: {
-        es: `Si la temporada regular acabara hoy, 21 de diciembre, entrarían estos 14 equipos. Falta por jugar el Patriots–Chiefs, que cierra la jornada esta madrugada y puede mover la AFC. San Francisco, Buffalo, Jacksonville y Carolina ya son campeones de división. ${PICTURE}`,
-        en: `If the regular season ended today, 21 December, these 14 teams would be in. Patriots–Chiefs is still to be played: it closes the week tonight and could change the AFC. San Francisco, Buffalo, Jacksonville and Carolina have already won their divisions. ${PICTURE}`,
+        es: `Si la temporada regular acabara hoy, lunes 28 de diciembre, entrarían estos 14 equipos. Solo falta el Giants–Lions, que cierra la jornada 16 esta madrugada. Siete equipos ya tienen plaza: Bills, Jaguars, 49ers y Panthers, como campeones de división, y Broncos, Bears y Lions. ${PICTURE} [[src:fox-playoff-picture-2026-week-16]]`,
+        en: `If the regular season ended today, Monday 28 December, these 14 teams would be in. Only Giants–Lions, which closes Week 16 tonight, is still to be played. Seven teams already have a place: the Bills, Jaguars, 49ers and Panthers as division champions, plus the Broncos, Bears and Lions. ${PICTURE} [[src:fox-playoff-picture-2026-week-16]]`,
       },
     },
     { type: "heading", level: 3, id: "afc", text: { es: "AFC", en: "AFC" } },
@@ -89,20 +91,20 @@ export const playoffsNfl2027: Article = {
       type: "list",
       ordered: true,
       items: [
-        { es: "Buffalo Bills (12-2), campeón de la AFC Este. Descansaría.", en: "Buffalo Bills (12-2), AFC East champions. Would have the bye." },
-        { es: "Denver Broncos (11-3).", en: "Denver Broncos (11-3)." },
-        { es: "Jacksonville Jaguars (10-4), campeón de la AFC Sur.", en: "Jacksonville Jaguars (10-4), AFC South champions." },
-        { es: "Cincinnati Bengals (9-5).", en: "Cincinnati Bengals (9-5)." },
-        { es: "Kansas City Chiefs (9-4).", en: "Kansas City Chiefs (9-4)." },
-        { es: "Pittsburgh Steelers (8-5-1).", en: "Pittsburgh Steelers (8-5-1)." },
-        { es: "Cleveland Browns (8-6).", en: "Cleveland Browns (8-6)." },
+        { es: "Buffalo Bills (13-2), campeón de la AFC Este. Descansaría.", en: "Buffalo Bills (13-2), AFC East champions. Would have the bye." },
+        { es: "Denver Broncos (11-4), clasificado.", en: "Denver Broncos (11-4), qualified." },
+        { es: "Jacksonville Jaguars (11-4), campeón de la AFC Sur.", en: "Jacksonville Jaguars (11-4), AFC South champions." },
+        { es: "Cincinnati Bengals (10-5).", en: "Cincinnati Bengals (10-5)." },
+        { es: "Kansas City Chiefs (10-5).", en: "Kansas City Chiefs (10-5)." },
+        { es: "Pittsburgh Steelers (8-6-1).", en: "Pittsburgh Steelers (8-6-1)." },
+        { es: "New England Patriots (8-7).", en: "New England Patriots (8-7)." },
       ],
     },
     {
       type: "paragraph",
       text: {
-        es: `Al acecho, los Patriots (7-6). Texans, Raiders y Jets (5-9) aún no están eliminados. ${PICTURE}`,
-        en: `Next in line are the Patriots (7-6). The Texans, Raiders and Jets (5-9) are not yet eliminated. ${PICTURE}`,
+        es: `Fuera, pero con opciones, solo quedan los Browns (8-7): tienen el mismo balance que los Patriots y pierden el desempate. Los otros ocho equipos de la AFC están eliminados. ${PICTURE} [[src:fox-playoff-picture-2026-week-16]] A Buffalo le basta con ganar uno de los dos partidos que le quedan para asegurarse el n.º 1 y el descanso. [[src:fox-playoff-picture-2026-week-16]]`,
+        en: `Outside but still alive are only the Browns (8-7): they have the same record as the Patriots and lose the tiebreaker. The other eight AFC teams are eliminated. ${PICTURE} [[src:fox-playoff-picture-2026-week-16]] Buffalo need to win just one of their two remaining games to secure the No. 1 seed and the bye. [[src:fox-playoff-picture-2026-week-16]]`,
       },
     },
     { type: "heading", level: 3, id: "nfc", text: { es: "NFC", en: "NFC" } },
@@ -110,20 +112,36 @@ export const playoffsNfl2027: Article = {
       type: "list",
       ordered: true,
       items: [
-        { es: "San Francisco 49ers (13-1), campeón de la NFC Oeste. Descansaría.", en: "San Francisco 49ers (13-1), NFC West champions. Would have the bye." },
-        { es: "Chicago Bears (11-3).", en: "Chicago Bears (11-3)." },
+        { es: "San Francisco 49ers (13-2), campeón de la NFC Oeste. Descansaría.", en: "San Francisco 49ers (13-2), NFC West champions. Would have the bye." },
+        { es: "Chicago Bears (12-3), clasificado.", en: "Chicago Bears (12-3), qualified." },
         { es: "New York Giants (8-5-1).", en: "New York Giants (8-5-1)." },
-        { es: "Carolina Panthers (8-6), campeón de la NFC Sur.", en: "Carolina Panthers (8-6), NFC South champions." },
-        { es: "Detroit Lions (11-3).", en: "Detroit Lions (11-3)." },
-        { es: "Minnesota Vikings (10-4).", en: "Minnesota Vikings (10-4)." },
-        { es: "Seattle Seahawks (9-5).", en: "Seattle Seahawks (9-5)." },
+        { es: "Carolina Panthers (9-6), campeón de la NFC Sur.", en: "Carolina Panthers (9-6), NFC South champions." },
+        { es: "Detroit Lions (11-3), clasificado.", en: "Detroit Lions (11-3), qualified." },
+        { es: "Minnesota Vikings (10-5).", en: "Minnesota Vikings (10-5)." },
+        { es: "Seattle Seahawks (10-5).", en: "Seattle Seahawks (10-5)." },
       ],
     },
     {
       type: "paragraph",
       text: {
-        es: `Al acecho, Rams y Packers (8-6) y Commanders (6-7-1). ${PICTURE} Dos cruces directos llegan el día de Navidad, Bills–Broncos y Rams–Seahawks: las horas están en [[link:articles/nfl-navidad-2026-partidos-horarios-donde-ver-espana|la NFL en Navidad]].`,
-        en: `Next in line are the Rams and Packers (8-6) and the Commanders (6-7-1). ${PICTURE} Two direct meetings come on Christmas Day, Bills–Broncos and Rams–Seahawks: times are in [[link:articles/nfl-navidad-2026-partidos-horarios-donde-ver-espana|the NFL at Christmas]].`,
+        es: `Fuera, pero con opciones, están los Rams y los Packers (8-7) y los Commanders (7-7-1). Los otros seis equipos de la NFC están eliminados. ${PICTURE} San Francisco se asegura el n.º 1 si gana los dos partidos que le quedan. [[src:fox-playoff-picture-2026-week-16]]`,
+        en: `Outside but still alive are the Rams and Packers (8-7) and the Commanders (7-7-1). The other six NFC teams are eliminated. ${PICTURE} San Francisco secure the No. 1 seed if they win their two remaining games. [[src:fox-playoff-picture-2026-week-16]]`,
+      },
+    },
+    { type: "heading", level: 3, id: "partidos-clave", text: { es: "Los próximos partidos que pueden moverlo", en: "The next games that could change it" } },
+    {
+      type: "list",
+      items: [
+        { es: "Martes 29, 02:15 (madrugada del lunes): Giants – Lions. [[src:espn-nfl-schedule-2026-week-16]] [[src:cbs-nfl-schedule-2026-week-16]]", en: "Tuesday 29, 02:15 (overnight from Monday): Giants at Lions. [[src:espn-nfl-schedule-2026-week-16]] [[src:cbs-nfl-schedule-2026-week-16]]" },
+        { es: "Domingo 3 de enero, 22:25: Lions – Bears. Si gana Chicago, es campeón de la NFC Norte. [[src:fox-playoff-picture-2026-week-16]] [[src:espn-nfl-schedule-2026-week-17]] [[src:cbs-nfl-schedule-2026-week-17]]", en: "Sunday 3 January, 22:25: Lions at Bears. A Chicago win makes them NFC North champions. [[src:fox-playoff-picture-2026-week-16]] [[src:espn-nfl-schedule-2026-week-17]] [[src:cbs-nfl-schedule-2026-week-17]]" },
+        { es: "Lunes 4 de enero, 02:20 (madrugada del domingo): Broncos – Patriots. [[src:espn-nfl-schedule-2026-week-17]] [[src:cbs-nfl-schedule-2026-week-17]]", en: "Monday 4 January, 02:20 (overnight from Sunday): Broncos at Patriots. [[src:espn-nfl-schedule-2026-week-17]] [[src:cbs-nfl-schedule-2026-week-17]]" },
+      ],
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: `Todas las horas son peninsulares. Lo que se puede ver gratis cada día, en [[link:nflToday|NFL hoy]].`,
+        en: `All times are mainland Spain time. What is free to watch each day is in [[link:nflToday|NFL today]].`,
       },
     },
 

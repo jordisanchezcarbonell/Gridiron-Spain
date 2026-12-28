@@ -18,7 +18,10 @@ export type ScheduledGame = {
   venue?: string;
   /** US broadcaster, shown for context. */
   usTv?: string;
-  /** Where to watch it in Spain, only when a source confirms it. */
+  /**
+   * Where to watch it in Spain, only when a source confirms it. Write "gratis" or
+   * "en abierto" in `es` when it is free: "Gratis hoy" and nfl-gratis.ics read it.
+   */
   watchInSpain?: LocalizedString;
   note?: LocalizedString;
   featured?: boolean;

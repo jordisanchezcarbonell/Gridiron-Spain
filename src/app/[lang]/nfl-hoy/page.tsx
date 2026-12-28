@@ -4,7 +4,7 @@ import { href } from "@/lib/i18n/routes";
 import { t } from "@/lib/i18n/text";
 import { getRepository } from "@/lib/repositories";
 import { buildMetadata } from "@/lib/seo/metadata";
-import { madridDay, bowlSlug, playoffSlug } from "@/lib/nfl";
+import { madridDay, bowlSlug, nextFreeGames, playoffSlug } from "@/lib/nfl";
 import { results } from "@/data/nfl-hub";
 import { CalendarSubscribe } from "@/components/ui/CalendarSubscribe";
 
@@ -15,12 +15,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/nfl-hoy">)
     routeKey: "nflToday",
     title:
       locale === "es"
-        ? "NFL hoy en España | Horarios, TV y resultados"
-        : "NFL today in Spain | Kickoffs, TV and results",
+        ? "NFL hoy en España: horarios y partidos gratis"
+        : "NFL today in Spain: times and free games",
     description:
       locale === "es"
-        ? "Consulta los partidos de la NFL en hora peninsular, las emisiones confirmadas en España y los últimos resultados verificados."
-        : "Check NFL kickoff times in mainland Spain, confirmed Spanish broadcasts and verified results.",
+        ? "Qué partidos de la NFL dan hoy gratis en España, en qué canal y a qué hora peninsular. Todos los horarios de la jornada y los últimos resultados."
+        : "Which NFL games are free to watch in Spain today, on which channel and at what time. Full schedule in mainland Spain time and latest results.",
   });
 }
 
@@ -29,7 +29,8 @@ export default async function Today({ params }: PageProps<"/[lang]/nfl-hoy">) {
   const locale = resolveLocale((await params).lang);
   const es = locale === "es";
   const repo = getRepository();
-  const today = madridDay(new Date());
+  const now = new Date();
+  const today = madridDay(now);
   const games = (await repo.getAgendaWeeks())
     .flatMap((w) => w.games)
     .filter(
@@ -39,6 +40,7 @@ export default async function Today({ params }: PageProps<"/[lang]/nfl-hoy">) {
         madridDay(new Date(g.kickoffUtc)) >= today,
     )
     .sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
+  const free = nextFreeGames(games, now);
   const days = [...new Set([today, ...games.map((g) => madridDay(new Date(g.kickoffUtc)))])];
   const sources = await repo.getSourcesByIds([
     ...new Set([...games.flatMap((g) => g.sourceIds), ...results.sourceIds]),
@@ -54,6 +56,12 @@ export default async function Today({ params }: PageProps<"/[lang]/nfl-hoy">) {
     day: "numeric",
     month: "long",
   });
+  const freeDay = (kickoff: Date) => {
+    const late = Number(fmt.format(kickoff).slice(0, 2)) < 8;
+    if (!free.tonight) return label.format(new Date(madridDay(kickoff)));
+    if (late) return es ? "Esta madrugada" : "Overnight";
+    return es ? "Hoy" : "Today";
+  };
   return (
     <div className="container-content py-10">
       <p className="font-mono text-sm uppercase tracking-widest text-gold">
@@ -69,6 +77,39 @@ export default async function Today({ params }: PageProps<"/[lang]/nfl-hoy">) {
         <a href={href(locale, "articles", bowlSlug)}>Super Bowl LXI</a>
         <a href={href(locale, "daily")}>{es ? "Reto diario" : "Daily quiz"}</a>
       </nav>
+      <section id="gratis" className="mb-10 grid scroll-mt-24 gap-6 border-t-4 border-accent bg-surface p-5 lg:grid-cols-[1fr_21rem]">
+        <div>
+          <h2 className="font-display text-3xl font-bold uppercase">
+            {free.tonight || !free.games.length
+              ? es ? "Gratis hoy" : "Free today"
+              : es ? "Próximos partidos gratis" : "Next free games"}
+          </h2>
+          {!free.games.length && (
+            <p className="mt-3 text-paper-2">
+              {es
+                ? "Ahora mismo no hay ningún partido gratis confirmado en España. Lo añadiremos aquí en cuanto el canal lo anuncie."
+                : "No free game is confirmed in Spain right now. We will add it here as soon as the broadcaster announces it."}
+            </p>
+          )}
+          <ul>
+            {free.games.map((g) => (
+              <li key={g.id} className="grid gap-1 border-b border-line py-4 last:border-0 sm:grid-cols-[9rem_1fr] sm:gap-4">
+                <time className="font-mono text-gold" dateTime={g.kickoffUtc}>
+                  <span className="block text-sm">{freeDay(new Date(g.kickoffUtc))}</span>
+                  <b className="text-2xl">{fmt.format(new Date(g.kickoffUtc))}</b>
+                </time>
+                <div>
+                  <p className="font-display text-xl font-bold">
+                    {g.away} · {g.home}
+                  </p>
+                  {g.watchInSpain && <p className="mt-1 text-paper-2">{t(g.watchInSpain, locale)}</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <CalendarSubscribe locale={locale} free />
+      </section>
       <div className="grid gap-8 lg:grid-cols-[1fr_21rem]">
         <div>
           {days.map((day) => {
