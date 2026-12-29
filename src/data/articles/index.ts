@@ -59,6 +59,7 @@ import { finde20261128 } from "./finde-2026-11-28";
 import { finde20261212 } from "./finde-2026-12-12";
 import { finde20261219 } from "./finde-2026-12-19";
 import { nflNavidad2026 } from "./nfl-navidad-2026";
+import { nflAcademyDesdeEspana } from "./nfl-academy-desde-espana";
 import { futbolAmericanoMallorca } from "./futbol-americano-mallorca";
 import { futbolAmericanoNorte } from "./futbol-americano-norte";
 import { futbolAmericanoGranada } from "./futbol-americano-granada";
@@ -133,4 +134,5 @@ export const articles: Article[] = [
   copaEspana2026Final,
   finde20261219,
   nflNavidad2026,
+  nflAcademyDesdeEspana,
 ];

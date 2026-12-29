@@ -31,7 +31,7 @@ export const barcelonaDragons: Article = {
   relatedCompetitionIds: ["nfl-europe", "elf"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-09-12",
-  updatedAt: "2026-09-12",
+  updatedAt: "2026-12-29",
   status: "researching",
   verificationStatus: "partial",
   lastVerifiedAt: "2026-09-12",
@@ -61,8 +61,8 @@ export const barcelonaDragons: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Los Dragons fueron una franquicia fundadora de la World League of American Football, la liga primaveral impulsada por la NFL. Jugaron su primer partido el 24 de marzo de 1991 en el Estadi Olímpic Lluís Companys de Montjuïc y compitieron durante doce temporadas. [[src:elf-dragons-are-back-2021]] Según fuentes secundarias, su único entrenador jefe en todo ese periodo fue Jack Bicknell, procedente de Boston College. [[src:wiki-jack-bicknell]]",
-        en: "The Dragons were a founding franchise of the World League of American Football, the NFL-backed spring league. They played their first game on 24 March 1991 at the Estadi Olímpic Lluís Companys on Montjuïc and competed for twelve seasons. [[src:elf-dragons-are-back-2021]] According to secondary sources, their only head coach over that whole period was Jack Bicknell, formerly of Boston College. [[src:wiki-jack-bicknell]]",
+        es: "Los Dragons fueron una franquicia fundadora de la World League of American Football, la liga primaveral impulsada por la NFL. Jugaron su primer partido el 24 de marzo de 1991 en el Estadi Olímpic Lluís Companys de Montjuïc. [[src:elf-dragons-are-back-2021]] Compitieron once temporadas: 1991, 1992 y de 1995 a 2003. [[src:wiki-dragons-nfle]] Según fuentes secundarias, su único entrenador jefe en todo ese periodo fue Jack Bicknell, procedente de Boston College. [[src:wiki-jack-bicknell]]",
+        en: "The Dragons were a founding franchise of the World League of American Football, the NFL-backed spring league. They played their first game on 24 March 1991 at the Estadi Olímpic Lluís Companys on Montjuïc. [[src:elf-dragons-are-back-2021]] They competed for eleven seasons: 1991, 1992 and 1995 to 2003. [[src:wiki-dragons-nfle]] According to secondary sources, their only head coach over that whole period was Jack Bicknell, formerly of Boston College. [[src:wiki-jack-bicknell]]",
       },
     },
     {

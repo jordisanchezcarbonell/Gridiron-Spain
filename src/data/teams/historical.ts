@@ -30,8 +30,8 @@ export const historicalTeams: Team[] = [
     },
     history: [
       {
-        es: "Los Dragons jugaron su primer partido el 24 de marzo de 1991 en el Estadi Olímpic Lluís Companys y compitieron durante doce temporadas. [[src:elf-dragons-are-back-2021]] Ganaron el World Bowl de 1997 ante Rhein Fire en Barcelona y disputaron también las finales de 1991, 1999 y 2001. [[src:nfle-dragons-suspended-2003]]",
-        en: "The Dragons played their first game on 24 March 1991 at the Estadi Olímpic Lluís Companys and competed for twelve seasons. [[src:elf-dragons-are-back-2021]] They won the 1997 World Bowl against Rhein Fire in Barcelona and also reached the 1991, 1999 and 2001 finals. [[src:nfle-dragons-suspended-2003]]",
+        es: "Los Dragons jugaron su primer partido el 24 de marzo de 1991 en el Estadi Olímpic Lluís Companys. [[src:elf-dragons-are-back-2021]] Compitieron once temporadas: 1991, 1992 y de 1995 a 2003. [[src:wiki-dragons-nfle]] Ganaron el World Bowl de 1997 ante Rhein Fire en Barcelona y disputaron también las finales de 1991, 1999 y 2001. [[src:nfle-dragons-suspended-2003]]",
+        en: "The Dragons played their first game on 24 March 1991 at the Estadi Olímpic Lluís Companys. [[src:elf-dragons-are-back-2021]] They competed for eleven seasons: 1991, 1992 and 1995 to 2003. [[src:wiki-dragons-nfle]] They won the 1997 World Bowl against Rhein Fire in Barcelona and also reached the 1991, 1999 and 2001 finals. [[src:nfle-dragons-suspended-2003]]",
       },
       {
         es: "NFL Europe League suspendió la franquicia tras la temporada 2003 alegando cinco años de caída de asistencia, con una media de 6.868 espectadores en 2003, y el fracaso de la alianza con el FC Barcelona para revertirla. [[src:nfle-dragons-suspended-2003]]",
