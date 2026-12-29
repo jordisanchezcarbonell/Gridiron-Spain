@@ -15,6 +15,8 @@ import { Timeline } from "@/components/history/Timeline";
 import { TeamMapLoader } from "@/components/map/TeamMapLoader";
 import { toMapPins } from "@/components/map/map-data";
 import { roadStops } from "@/data/road";
+import { keyGuides } from "@/data/key-guides";
+import { t } from "@/lib/i18n/text";
 import { distanceKm, formatCoordinate } from "@/lib/geo";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
@@ -138,6 +140,29 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         locale={locale}
         dict={dict}
       />
+
+      {/* ============================================================
+          KEY GUIDES: evergreen answers, always linked from the home page
+          ============================================================ */}
+      <section aria-labelledby="key-guides" className="border-b border-line">
+        <div className="container-content py-8 md:py-10">
+          <h2 id="key-guides" className="mb-5 font-display text-lg font-bold uppercase tracking-[0.02em] text-paper md:text-xl">
+            {dict.home.guidesTitle}
+          </h2>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {keyGuides.map((guide) => (
+              <li key={guide.slug}>
+                <Link href={href(locale, "articles", guide.slug)} className="card card-hover group flex h-full flex-col gap-2 p-5">
+                  <span className="font-display text-lg font-bold leading-tight text-paper transition-colors group-hover:text-accent">
+                    {t(guide.label, locale)}
+                  </span>
+                  <span className="text-sm leading-relaxed text-muted">{t(guide.summary, locale)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* ============================================================
           LATEST: lead story and recent headlines

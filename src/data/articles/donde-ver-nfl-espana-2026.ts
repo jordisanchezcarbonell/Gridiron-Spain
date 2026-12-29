@@ -12,8 +12,8 @@ export const dondeVerNflEspana2026: Article = {
     en: "How to check each week’s free games, kickoff times in mainland Spain and where to watch college football.",
   },
   excerpt: {
-    es: "CayoTV ofrece NFL gratis en YouTube. Mediaset emite más de 50 partidos en abierto entre Cuatro, Be Mad y Mediaset Infinity, Netflix da dos en Navidad y NFL Game Pass en DAZN tiene todos. Horarios típicos en España y qué opciones hay para la NCAA.",
-    en: "CayoTV streams free NFL games on YouTube. Mediaset shows over 50 games free-to-air across Cuatro, Be Mad and Mediaset Infinity, Netflix has two at Christmas and NFL Game Pass on DAZN has them all. Typical kickoff times in Spain and the options for college football.",
+    es: "CayoTV ofrece NFL gratis en YouTube. Mediaset emite más de 50 partidos en abierto entre Cuatro, Be Mad y Mediaset Infinity, Netflix tiene un partido de la jornada 18 y NFL Game Pass en DAZN tiene todos. Horarios típicos en España y qué opciones hay para la NCAA.",
+    en: "CayoTV streams free NFL games on YouTube. Mediaset shows over 50 games free-to-air across Cuatro, Be Mad and Mediaset Infinity, Netflix has one Week 18 game and NFL Game Pass on DAZN has them all. Typical kickoff times in Spain and the options for college football.",
   },
   seo: {
     title: {
@@ -21,8 +21,8 @@ export const dondeVerNflEspana2026: Article = {
       en: "Where to watch NFL free in Spain 2026: channels and times",
     },
     description: {
-      es: "NFL gratis en YouTube con CayoTV, Cuatro, Be Mad y Mediaset Infinity. Partidos de Navidad en Netflix, NFL Game Pass en DAZN y horarios en hora peninsular.",
-      en: "Free games on CayoTV on YouTube, Cuatro, Be Mad and Mediaset Infinity. Christmas games on Netflix, NFL Game Pass on DAZN and Spanish kickoff times.",
+      es: "NFL gratis en YouTube con CayoTV, Cuatro, Be Mad y Mediaset Infinity. Playoffs y Super Bowl en abierto, NFL Game Pass en DAZN y horarios peninsulares.",
+      en: "Free games on CayoTV on YouTube, Cuatro, Be Mad and Mediaset Infinity. Playoffs and Super Bowl free-to-air, NFL Game Pass on DAZN and Spanish kickoff times.",
     },
   },
   heroImage: {
@@ -44,10 +44,10 @@ export const dondeVerNflEspana2026: Article = {
   relatedCompetitionIds: ["nfl", "ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-02",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-21",
+  lastVerifiedAt: "2026-12-29",
   readingTimeMinutes: 4,
   sourceIds: [
     "nfl-ways-to-watch-spain-2026",
@@ -56,7 +56,6 @@ export const dondeVerNflEspana2026: Article = {
     "dazn-nfl-game-pass-2026",
     "madrid26-sportcal-dazn-spain",
     "netflix-directos-espana-2026",
-    "cayotv-browns-ravens-2026",
     "nfl-schedule-2026-week-4",
     "2playbook-dazn-college-2025", "mundoplus-dazn-ncaa-2026", "mundoplus-disney-ncaa-2026",
   ],
@@ -65,15 +64,15 @@ export const dondeVerNflEspana2026: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: "Los domingos de temporada regular puedes ver un partido gratis en el canal de YouTube de CayoTV, habitualmente a las 19:00 en la Península. El próximo es el Browns–Ravens del 27 de diciembre. [[src:cayotv-browns-ravens-2026]] Mediaset también ofrece partidos en abierto y Netflix emite dos el día de Navidad. [[src:netflix-directos-espana-2026]] Para verlos todos, la NFL indica que necesitas Game Pass en DAZN. [[src:nfl-ways-to-watch-spain-2026]]",
-        en: "On regular season Sundays, CayoTV streams a free game on YouTube, usually at 19:00 in mainland Spain. The next one is Browns–Ravens on 27 December. [[src:cayotv-browns-ravens-2026]] Mediaset also shows free games and Netflix has two on Christmas Day. [[src:netflix-directos-espana-2026]] The NFL lists Game Pass on DAZN as the option for watching every game. [[src:nfl-ways-to-watch-spain-2026]]",
+        es: "Los domingos de temporada regular puedes ver un partido gratis en el canal de YouTube de CayoTV, a las 19:00 en la Península. Mediaset también ofrece partidos en abierto, incluidos una selección de playoffs y la Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Netflix emite uno de la jornada 18, el sábado 9 de enero a las 19:00. [[src:netflix-directos-espana-2026]] Para verlos todos, la NFL indica que necesitas Game Pass en DAZN. [[src:nfl-ways-to-watch-spain-2026]]",
+        en: "On regular season Sundays, CayoTV streams a free game on YouTube, at 19:00 in mainland Spain. Mediaset also shows free games, including a selection of playoff games and the Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Netflix has one Week 18 game, on Saturday 9 January at 19:00. [[src:netflix-directos-espana-2026]] The NFL lists Game Pass on DAZN as the option for watching every game. [[src:nfl-ways-to-watch-spain-2026]]",
       },
     },
     {
       type: "paragraph",
       text: {
-        es: "Consulta la [[link:agenda|agenda de este fin de semana]] para ver a qué hora juega tu equipo y qué emisiones en abierto hemos confirmado. Para enero y febrero, guarda el [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|calendario de los playoffs]] y la [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|guía de la Super Bowl 2027]].",
-        en: "Check [[link:agenda|this weekend’s schedule]] for your team’s kickoff time and confirmed free broadcasts. For January and February, bookmark the [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|playoff schedule]] and the [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|Super Bowl 2027 guide]].",
+        es: "¿Buscas un partido concreto? [[link:nflToday|NFL hoy]] reúne los próximos encuentros con su hora en España y las emisiones gratuitas que hemos confirmado. Para enero y febrero, guarda el [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|calendario de los playoffs]] y la [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|guía de la Super Bowl 2027]].",
+        en: "Looking for a specific game? [[link:nflToday|NFL today]] lists the next games with Spanish kickoff times and the free broadcasts we have confirmed. For January and February, bookmark the [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|playoff schedule]] and the [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|Super Bowl 2027 guide]].",
       },
     },
     { type: "heading", level: 2, id: "youtube", text: { es: "Cómo ver la NFL gratis en YouTube", en: "How to watch the NFL for free on YouTube" } },
@@ -95,16 +94,16 @@ export const dondeVerNflEspana2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: "La pauta de cada semana: un partido en exclusiva en Mediaset Infinity los domingos a las 22:00, además del Sunday Night Football de madrugada. En enero y febrero, una selección de playoffs y la Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Mediaset elige los partidos jornada a jornada; los que confirmamos aparecen en la [[link:agenda|agenda]].",
-        en: "The weekly pattern: one exclusive game on Mediaset Infinity on Sundays at 22:00, plus Sunday Night Football overnight. In January and February, a selection of playoff games and the Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Mediaset picks its games week by week; the ones we confirm are in the [[link:agenda|schedule]].",
+        es: "La pauta de cada semana: un partido en exclusiva en Mediaset Infinity los domingos a las 22:00, además del Sunday Night Football de madrugada. En enero y febrero, una selección de playoffs y la Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Mediaset elige los partidos jornada a jornada; los que confirmamos aparecen en [[link:nflToday|NFL hoy]].",
+        en: "The weekly pattern: one exclusive game on Mediaset Infinity on Sundays at 22:00, plus Sunday Night Football overnight. In January and February, a selection of playoff games and the Super Bowl. [[src:nfl-ways-to-watch-spain-2026]] Mediaset picks its games week by week; the ones we confirm are in [[link:nflToday|NFL today]].",
       },
     },
-    { type: "heading", level: 2, id: "netflix", text: { es: "Netflix: Navidad y un partido de la jornada 18", en: "Netflix: Christmas and one Week 18 game" } },
+    { type: "heading", level: 2, id: "netflix", text: { es: "Netflix: un partido de la jornada 18", en: "Netflix: one Week 18 game" } },
     {
       type: "paragraph",
       text: {
-        es: "Netflix emite en España el Packers–Bears (19:00) y el Bills–Broncos (22:30) del 25 de diciembre, y un partido por confirmar de la jornada 18, el 9 de enero a las 19:00. Están incluidos en todos los planes. [[src:netflix-directos-espana-2026]] Los horarios completos, en [[link:articles/nfl-navidad-2026-partidos-horarios-donde-ver-espana|la NFL en Navidad]].",
-        en: "In Spain, Netflix shows Packers–Bears (19:00) and Bills–Broncos (22:30) on 25 December, and a Week 18 game to be confirmed on 9 January at 19:00. They are included in every plan. [[src:netflix-directos-espana-2026]] The full schedule is in [[link:articles/nfl-navidad-2026-partidos-horarios-donde-ver-espana|the NFL at Christmas]].",
+        es: "Netflix emite en España un partido de la jornada 18 el sábado 9 de enero a las 19:00. A 29 de diciembre, el enfrentamiento está por confirmar. En Navidad ya dio el Packers–Bears y el Bills–Broncos. [[src:netflix-directos-espana-2026]]",
+        en: "In Spain, Netflix shows one Week 18 game on Saturday 9 January at 19:00. As of 29 December the matchup is still to be confirmed. At Christmas it carried Packers–Bears and Bills–Broncos. [[src:netflix-directos-espana-2026]]",
       },
     },
     { type: "heading", level: 2, id: "todos", text: { es: "Todos los partidos: NFL Game Pass en DAZN", en: "Every game: NFL Game Pass on DAZN" } },

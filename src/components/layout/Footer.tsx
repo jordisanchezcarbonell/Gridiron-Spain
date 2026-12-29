@@ -2,7 +2,9 @@ import Link from "next/link";
 import type { Locale } from "@/types/common";
 import type { Dictionary } from "@/dictionaries/es";
 import { href } from "@/lib/i18n/routes";
+import { t } from "@/lib/i18n/text";
 import { site } from "@/lib/site";
+import { keyGuides } from "@/data/key-guides";
 import { Wordmark } from "./Wordmark";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -21,6 +23,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     { href: href(locale, "palmares"), label: dict.nav.palmares },
     { href: href(locale, "quiz"), label: dict.nav.quiz },
   ];
+  const guides = keyGuides.map((guide) => ({ href: href(locale, "articles", guide.slug), label: t(guide.label, locale) }));
   const project = [
     { href: href(locale, "roadToAnnapolis"), label: dict.nav.road },
     { href: href(locale, "about"), label: dict.nav.about },
@@ -43,13 +46,14 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       {/* Accent bar */}
       <div className="h-0.5 bg-gradient-to-r from-accent via-accent/60 to-transparent" />
 
-      <div className="container-content grid gap-10 py-12 md:grid-cols-[1.5fr_1fr_1fr_1fr] md:py-16">
+      <div className="container-content grid gap-10 py-12 md:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1.3fr_1fr_1fr] md:py-16">
         <div>
           <Wordmark />
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted">{dict.site.tagline}</p>
           <p className="mt-4 font-mono text-[0.625rem] uppercase tracking-[0.15em] text-muted-2">{dict.footer.made}</p>
         </div>
         <FooterColumn title={dict.footer.sections} items={sections} />
+        <FooterColumn title={dict.footer.guides} items={guides} />
         <FooterColumn title={dict.footer.project} items={project} />
         <div>
           <p className="mb-4 font-mono text-[0.625rem] font-medium uppercase tracking-[0.2em] text-muted">{dict.footer.contact}</p>
