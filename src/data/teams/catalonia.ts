@@ -391,7 +391,7 @@ export const cataloniaTeams: Team[] = [
     categories: ["senior-men", "senior-women", "junior", "youth"],
     currentCompetitions: [
       { competitionId: "lnfa-femenina", season: "2025-26", verificationStatus: "verified", sourceIds: ["fefa-femenina-final-2026"] },
-      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña (Ducs/Rookies)", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27", "fcfa-ducs-rookies-2026"] },
     ],
     venue: {
       name: { es: "Complex Poliesportiu Can Llobet", en: "Complex Poliesportiu Can Llobet" },
@@ -416,6 +416,10 @@ export const cataloniaTeams: Team[] = [
         es: "Su equipo femenino ha ganado la LNFA Femenina en once ocasiones según la FEFA, la última el 3 de mayo de 2026 al vencer 25-19 en la prórroga a Valencia Firebats en Picanya. [[src:fefa-palmares]] [[src:fefa-femenina-final-2026]]",
         en: "Its women's team has won the LNFA Femenina eleven times according to FEFA, most recently on 3 May 2026 with a 25-19 overtime win over Valencia Firebats in Picanya. [[src:fefa-palmares]] [[src:fefa-femenina-final-2026]]",
       },
+      {
+        es: "En la LNFA 2 de 2026-27 su nombre aparece junto al de Castell-Platja d'Aro Ducs: el equipo figura como Ducs/Rookies en el grupo catalán, tanto en la federación española como en la catalana. Todo apunta a un equipo conjunto, aunque ninguna de las dos lo explica en esas páginas. [[src:fefa-lnfa2-page-2026-27]] [[src:fcfa-ducs-rookies-2026]]",
+        en: "In the 2026-27 LNFA 2 its name appears alongside that of Castell-Platja d'Aro Ducs: the team is listed as Ducs/Rookies in the Catalan group by both the Spanish and the Catalan federations. Everything points to a joint team, although neither explains it on those pages. [[src:fefa-lnfa2-page-2026-27]] [[src:fcfa-ducs-rookies-2026]]",
+      },
     ],
     honours: [
       ...[2011, 2012, 2013, 2014, 2016, 2017, 2018, 2020, 2021, 2022, 2026].map((year) => ({
@@ -427,9 +431,9 @@ export const cataloniaTeams: Team[] = [
       })),
       { title: { es: "Campeón LNFA Junior", en: "LNFA Junior champion" }, year: 2006, sourceIds: ["fefa-palmares"], verificationStatus: "verified" },
     ],
-    sourceIds: ["fefa-lnfa2-page-2026-27", "enciclopedia-rookies", "fefa-team-rookies", "fcfa-rookies", "fefa-palmares", "fefa-femenina-final-2026", "fefa-lnfa2-2025-26"],
+    sourceIds: ["fcfa-ducs-rookies-2026", "fefa-lnfa2-page-2026-27", "enciclopedia-rookies", "fefa-team-rookies", "fcfa-rookies", "fefa-palmares", "fefa-femenina-final-2026", "fefa-lnfa2-2025-26"],
     verificationStatus: "verified",
-    lastVerifiedAt: V,
+    lastVerifiedAt: "2026-12-29",
   },
   {
     id: "argentona-bocs",

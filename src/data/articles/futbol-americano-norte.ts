@@ -64,7 +64,7 @@ export const futbolAmericanoNorte: Article = {
   relatedCompetitionIds: ["lnfa-2", "lnfa", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-12",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-12",
@@ -104,8 +104,8 @@ export const futbolAmericanoNorte: Article = {
     {
       type: "paragraph",
       text: {
-        es: `La [[link:competitions/lnfa-2|LNFA 2]] de 2026-27 tiene tres grupos: Cataluña, Madrid y Norte. El grupo Norte lo forman cuatro equipos: Cantabria Bisons, Coyotes Santurtzi, Gijón Mariners y [[link:teams/valladolid-penguins|Valladolid Penguins]]. Juegan todos contra todos a doble vuelta, en seis jornadas entre el 9 de enero y el 20 de marzo de 2027. ${L2} Los Berserkers Torrelavega, que jugaron ese grupo en 2025-26, no figuran en la clasificación ni en el calendario de este año. ${L2} ${L2_PREV}`,
-        en: `The 2026-27 [[link:competitions/lnfa-2|LNFA 2]] has three groups: Catalonia, Madrid and North. The North group has four teams: Cantabria Bisons, Coyotes Santurtzi, Gijón Mariners and [[link:teams/valladolid-penguins|Valladolid Penguins]]. They play each other home and away, over six rounds between 9 January and 20 March 2027. ${L2} Berserkers Torrelavega, who played in that group in 2025-26, do not appear in this season's standings or schedule. ${L2} ${L2_PREV}`,
+        es: `La [[link:competitions/lnfa-2|LNFA 2]] de 2026-27 tiene cuatro grupos: Cataluña, Madrid, Norte y Sur/Levante. El grupo Norte lo forman cuatro equipos: Cantabria Bisons, Coyotes Santurtzi, Gijón Mariners y [[link:teams/valladolid-penguins|Valladolid Penguins]]. Juegan todos contra todos a doble vuelta, en seis jornadas entre el 9 de enero y el 20 de marzo de 2027. ${L2} Los Berserkers Torrelavega, que jugaron ese grupo en 2025-26, no figuran en la clasificación ni en el calendario de este año. ${L2} ${L2_PREV}`,
+        en: `The 2026-27 [[link:competitions/lnfa-2|LNFA 2]] has four groups: Catalonia, Madrid, North and South/Levante. The North group has four teams: Cantabria Bisons, Coyotes Santurtzi, Gijón Mariners and [[link:teams/valladolid-penguins|Valladolid Penguins]]. They play each other home and away, over six rounds between 9 January and 20 March 2027. ${L2} Berserkers Torrelavega, who played in that group in 2025-26, do not appear in this season's standings or schedule. ${L2} ${L2_PREV}`,
       },
     },
     {

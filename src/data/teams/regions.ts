@@ -201,13 +201,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "senior-women", "junior"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Levantina",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-giants"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -246,6 +240,10 @@ export const regionalTeams: Team[] = [
       {
         es: "En 2025-26 fue campeón de la Liga Valenciana y alcanzó las semifinales de la LNFA 2. [[src:fefa-lnfa2-semis-2026]]",
         en: "In 2025-26 it won the Liga Valenciana and reached the LNFA 2 semi-finals. [[src:fefa-lnfa2-semis-2026]]",
+      },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza fuera el 17 de enero de 2027 contra Alicante Sharks. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts away on 17 January 2027 against Alicante Sharks. [[src:fefa-lnfa2-page-2026-27]]",
       },
     ],
     honours: [
@@ -301,6 +299,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     sourceIds: [
+      "fefa-lnfa2-page-2026-27",
       "fefa-team-giants",
       "giants-historia",
       "fefa-lnfa2-2025-26",
@@ -311,7 +310,7 @@ export const regionalTeams: Team[] = [
       "osm-nominatim",
     ],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-18",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
       es: "Discrepancia: FEFA atribuye a Giants el subcampeonato de LNFA 2 de 2008 (además de 2009, 2010, 2012 y 2024); la web del club solo cita 2009, 2010, 2012 y 2024.",
       en: "Discrepancy: FEFA credits Giants with the 2008 LNFA 2 runner-up spot (plus 2009, 2010, 2012, 2024); the club site lists only 2009, 2010, 2012 and 2024.",
@@ -331,13 +330,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Sur",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-jaguars"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -373,11 +366,15 @@ export const regionalTeams: Team[] = [
         es: "En 2025-26 ganó invicto el grupo Sur de la LNFA 2 [[src:fefa-lnfa2-2025-26]], superó los cuartos de final [[src:fefa-lnfa2-cuartos-2026]] —17-10 a Alicante Sharks, según el club [[src:jaguars-web]]— y llegó a las semifinales nacionales, donde cayó 23-6 ante Alcobendas Cavaliers. [[src:fefa-lnfa2-semis-2026]]",
         en: "In 2025-26 it won the LNFA 2 South group unbeaten [[src:fefa-lnfa2-2025-26]], came through the quarter-finals [[src:fefa-lnfa2-cuartos-2026]] \u2014 17-10 against Alicante Sharks, per the club [[src:jaguars-web]] \u2014 and reached the national semi-finals, where it lost 23-6 to Alcobendas Cavaliers. [[src:fefa-lnfa2-semis-2026]]",
       },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza en casa el 16 de enero de 2027 contra Mairena Blue Devils. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts at home on 16 January 2027 against Mairena Blue Devils. [[src:fefa-lnfa2-page-2026-27]]",
+      },
     ],
     honours: [],
-    sourceIds: ["fefa-team-jaguars", "jaguars-web", "fefa-lnfa2-2025-26", "fefa-lnfa2-previa-cuartos-2026", "fefa-lnfa2-cuartos-2026", "fefa-lnfa2-semis-2026"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-jaguars", "jaguars-web", "fefa-lnfa2-2025-26", "fefa-lnfa2-previa-cuartos-2026", "fefa-lnfa2-cuartos-2026", "fefa-lnfa2-semis-2026"],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-02",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
       es: "Año de fundación solo en la web del club. FEFA no lista web. Coordenadas = centro de Jerez (la Pradera de Chapín no figura en OSM).",
       en: "Founding year only on club site. FEFA lists no website. Coordinates = Jerez centre (Pradera de Chapín not in OSM).",
@@ -461,13 +458,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Levantina",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-sharks"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -498,11 +489,15 @@ export const regionalTeams: Team[] = [
         es: "En 2025-26 terminó segundo del grupo Levante de la LNFA 2 [[src:fefa-lnfa2-2025-26]] y cayó en cuartos de final ante Jerez Jaguars por 17-10 en la prórroga. [[src:fefa-lnfa2-cuartos-2026]]",
         en: "In 2025-26 it finished second in the LNFA 2 Levante group [[src:fefa-lnfa2-2025-26]] and lost the quarter-final to Jerez Jaguars 17-10 in overtime. [[src:fefa-lnfa2-cuartos-2026]]",
       },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza en casa el 17 de enero de 2027 contra Valencia Giants. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts at home on 17 January 2027 against Valencia Giants. [[src:fefa-lnfa2-page-2026-27]]",
+      },
     ],
     honours: [],
-    sourceIds: ["fefa-team-sharks", "wiki-sharks-es", "fefa-lnfa2-2025-26", "fefa-lnfa2-cuartos-2026", "osm-nominatim"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-sharks", "wiki-sharks-es", "fefa-lnfa2-2025-26", "fefa-lnfa2-cuartos-2026", "osm-nominatim"],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-02",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
       es: "Fundación (verano de 2004) solo en Wikipedia. Sin web oficial.",
       en: "Founding (summer 2004) only in Wikipedia. No official website.",
@@ -522,13 +517,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "senior-women", "youth"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Levantina",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-cobras"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -569,6 +558,10 @@ export const regionalTeams: Team[] = [
       {
         es: "En 2026-27 el club tiene un equipo senior de tackle, flag football masculino y femenino, y equipos mixtos de flag sub-9, sub-11, sub-13 y sub-15. Juega en casa en el campo de fútbol del Polideportivo José Barnés. [[src:cobras-web-equipos-2026-27]] [[src:cobras-web-copa-levante-2025]]",
         en: "In 2026-27 the club fields a senior tackle team, men's and women's flag football, and mixed flag teams at U9, U11, U13 and U15. Home games are played at the José Barnés sports complex football field. [[src:cobras-web-equipos-2026-27]] [[src:cobras-web-copa-levante-2025]]",
+      },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza fuera el 7 de febrero de 2027 contra Valencia Giants. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts away on 7 February 2027 against Valencia Giants. [[src:fefa-lnfa2-page-2026-27]]",
       },
     ],
     honours: [
@@ -620,9 +613,9 @@ export const regionalTeams: Team[] = [
         verificationStatus: "verified",
       },
     ],
-    sourceIds: ["fefa-team-cobras", "wiki-cobras-es", "fefa-lnfa2-2025-26", "fefa-palmares", "osm-nominatim", "cobras-web-presentacion", "cobras-web-equipos-2026-27", "cobras-web-copa-levante-2025"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-cobras", "wiki-cobras-es", "fefa-lnfa2-2025-26", "fefa-palmares", "osm-nominatim", "cobras-web-presentacion", "cobras-web-equipos-2026-27", "cobras-web-copa-levante-2025"],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-12",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
       es: "Fundación: el club habla de 1993 («inició su historia») y la Wikipedia de 1994; se mantiene 1994 hasta tener el acta. El club autorizó por correo (8-10-2026) usar la información de su web. La final de la LNFA 2018 en Las Mestas (Gijón) estaba en las notas pero no en el dataset de finales, que no anotaba finalista para esa edición; se ha completado con la misma fuente de la FEFA.",
       en: "Founding: the club says its history began in 1993, Wikipedia says 1994; 1994 kept until a founding document turns up. The club authorised use of its website content by email (8 Oct 2026). FEFA places the 2018 LNFA final at Las Mestas (Gijón).",
@@ -711,13 +704,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men", "youth"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Sur",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-blue-devils"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
     ],
     venue: {
       name: {
@@ -749,11 +736,15 @@ export const regionalTeams: Team[] = [
         es: "Hoy juega en Mairena del Aljarafe y en 2025-26 terminó segundo del grupo Sur de la LNFA 2. [[src:fefa-lnfa2-2025-26]]",
         en: "It now plays in Mairena del Aljarafe and in 2025-26 finished second in the LNFA 2 South group. [[src:fefa-lnfa2-2025-26]]",
       },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza fuera el 16 de enero de 2027 contra Jerez Jaguars. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts away on 16 January 2027 against Jerez Jaguars. [[src:fefa-lnfa2-page-2026-27]]",
+      },
     ],
     honours: [],
-    sourceIds: ["fefa-team-blue-devils", "blue-devils-about", "fefa-lnfa2-2025-26", "osm-nominatim"],
+    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-team-blue-devils", "blue-devils-about", "fefa-lnfa2-2025-26", "osm-nominatim"],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-02",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
       es: "Fundación según la web del club: primeras reuniones a finales de 2013 en Palomares del Río, equipo en 2014.",
       en: "Per club site: first meetings late 2013 in Palomares del Río, team in 2014.",
@@ -1439,7 +1430,7 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle"],
     categories: ["senior-men"],
     currentCompetitions: [
-      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Cataluña (Ducs/Rookies)", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27", "fcfa-ducs-rookies-2026"] },
     ],
     venue: {
       name: {
@@ -1472,11 +1463,15 @@ export const regionalTeams: Team[] = [
         es: "Su web sigue en pie pero congelada: a 21 de octubre de 2026 anuncia todavía la reanudación de los entrenamientos «quan les condicions sanitàries ho permetin» y una jornada cadete para el fin de semana del 27 y 28 de noviembre, textos de la época de la pandemia. Describe equipos cadete, júnior y sénior. [[src:ducs-el-club]]",
         en: "Its website is still up but frozen: as of 21 October 2026 it still announces training resuming \"when health conditions allow\" and a cadet matchday on the weekend of 27-28 November, texts from the pandemic period. It describes cadet, junior and senior teams. [[src:ducs-el-club]]",
       },
+      {
+        es: "En la LNFA 2 de 2026-27 su nombre aparece junto al de Barberà Rookies: el equipo figura como Ducs/Rookies en el grupo catalán, tanto en la federación española como en la catalana. Todo apunta a un equipo conjunto, aunque ninguna de las dos lo explica en esas páginas. [[src:fefa-lnfa2-page-2026-27]] [[src:fcfa-ducs-rookies-2026]]",
+        en: "In the 2026-27 LNFA 2 its name appears alongside that of Barberà Rookies: the team is listed as Ducs/Rookies in the Catalan group by both the Spanish and the Catalan federations. Everything points to a joint team, although neither explains it on those pages. [[src:fefa-lnfa2-page-2026-27]] [[src:fcfa-ducs-rookies-2026]]",
+      },
     ],
     honours: [],
-    sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-lnfa2-2025-26", "ducs-el-club", "platjadaro-guia-entitats", "fefa-copa-cuartos-2023", "osm-nominatim"],
+    sourceIds: ["fcfa-ducs-rookies-2026", "fefa-lnfa2-page-2026-27", "fefa-lnfa2-2025-26", "ducs-el-club", "platjadaro-guia-entitats", "fefa-copa-cuartos-2023", "osm-nominatim"],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-02",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
       es: "No tiene ficha en FEFA: /equipos/castell-platja-daro-ducs/ redirige y acaba en 404, comprobado de nuevo el 21-10-2026. No consta que jugara la LNFA 2 2025-26 (probable retirada, sin fuente), así que el estado es 'unknown'. La web ducsfootball.cat tiene el certificado TLS caducado, solo carga por http y su contenido está congelado en la pandemia. El campo sale de la guía municipal de entidades y no está en OSM, así que las coordenadas son del municipio. Faltan las redes: Facebook 'ducsfootballoficial' aparece en buscadores pero no se ha abierto. Último rastro en FEFA: Copa Catalana, noviembre de 2023 (0-22 ante Pagesos).",
       en: "No FEFA team page (/equipos/castell-platja-daro-ducs/ returns 404). No evidence it played LNFA 2 2025-26 (likely withdrawal, unsourced), so status is 'unknown'. ducsfootball.cat has an expired TLS certificate and loads only over http. Ground from the municipal clubs guide; not in OSM, so coordinates are the municipality. Socials pending: Facebook 'ducsfootballoficial' shows up in search but was not opened. Last FEFA trace: Copa Catalana, Nov 2023 (0-22 vs Pagesos).",
@@ -1698,7 +1693,9 @@ export const regionalTeams: Team[] = [
     status: "active",
     disciplines: ["tackle", "flag"],
     categories: ["senior-men"],
-    currentCompetitions: [],
+    currentCompetitions: [
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27"] },
+    ],
     venue: {
       name: {
         es: "Estadio José Comino (Maracena)",
@@ -1718,8 +1715,8 @@ export const regionalTeams: Team[] = [
       facebook: "https://www.facebook.com/Granadalions/",
     },
     summary: {
-      es: "Club fundado el 2 de febrero de 2001 como Granada Universitarios y campeón de la LNFA 2 en 2013. Hoy tiene sede en Maracena y en 2025-26 jugó solo competiciones andaluzas: ganó la Copa Andaluza en marzo de 2026.",
-      en: "Founded on 2 February 2001 as Granada Universitarios and LNFA 2 champion in 2013. Now based in Maracena, it played only Andalusian competitions in 2025-26 and won the Copa Andaluza in March 2026.",
+      es: "Club fundado el 2 de febrero de 2001 como Granada Universitarios y campeón de la LNFA 2 en 2013. Hoy tiene sede en Maracena y juega la LNFA 2 de 2026-27. En 2025-26 disputó solo competiciones andaluzas y ganó la Copa Andaluza en marzo de 2026.",
+      en: "Founded on 2 February 2001 as Granada Universitarios and LNFA 2 champion in 2013. Now based in Maracena, it plays in LNFA 2 in 2026-27. In 2025-26 it played only Andalusian competitions and won the Copa Andaluza in March 2026.",
     },
     history: [
       {
@@ -1733,6 +1730,10 @@ export const regionalTeams: Team[] = [
       {
         es: "Con sede en Maracena, en 2025-26 no disputó ninguna competición de la FEFA y centró su calendario en Andalucía: perdió la final de la Copa Andaluza 8-14 ante Mairena Blue Devils en diciembre de 2025 [[src:granadaenjuego-lions-copa-final-2025]], debutó con empate en la Liga Andaluza 7x7 en febrero de 2026 [[src:granadaenjuego-lions-liga-debut-2026]] y en marzo se llevó la Copa Andaluza al ganar 12-7 a Almería Barbarians. [[src:granadaenjuego-lions-copa-2026]]",
         en: "Based in Maracena, in 2025-26 it played no FEFA competition and built its season around Andalusian play: it lost the Copa Andaluza final 8-14 to Mairena Blue Devils in December 2025 [[src:granadaenjuego-lions-copa-final-2025]], opened the Liga Andaluza 7x7 with a draw in February 2026 [[src:granadaenjuego-lions-liga-debut-2026]], and in March took the Copa Andaluza by beating Almería Barbarians 12-7. [[src:granadaenjuego-lions-copa-2026]]",
+      },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza fuera el 17 de enero de 2027, a las 11:00, contra Sevilla Linces. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts away on 17 January 2027, at 11:00, against Sevilla Linces. [[src:fefa-lnfa2-page-2026-27]]",
       },
     ],
     honours: [
@@ -1766,6 +1767,7 @@ export const regionalTeams: Team[] = [
       },
     ],
     sourceIds: [
+      "fefa-lnfa2-page-2026-27",
       "fefa-palmares",
       "fefa-team-lions",
       "granadalions-historia",
@@ -1777,10 +1779,10 @@ export const regionalTeams: Team[] = [
       "osm-nominatim",
     ],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-02",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
-      es: "Sigue activo en 2026 en competiciones regionales: final de la Copa Andaluza perdida 8-14 ante Mairena Blue Devils (diciembre de 2025), Liga Andaluza 7x7 desde febrero de 2026 y Copa Andaluza ganada 12-7 a Almería Barbarians (marzo de 2026). La relación entre las dos Copas Andaluzas (¿ediciones o formatos distintos?) está por aclarar. No juega ninguna competición FEFA en 2025-26: la ficha FEFA llega hasta 2022-23 y currentCompetitions queda vacío porque no hay competitionId 'liga-andaluza'. La web granadalions.es no se actualiza desde febrero de 2023. OSM tiene 'Campo de Fútbol Municipal de Maracena' en la Avenida de José Comino, pero no se ha confirmado que sea el mismo 'Estadio José Comino', así que la precisión es de ciudad. Wikipedia cita el Complejo Antonio Prieto Castillo (campo antiguo).",
-      en: "Still active in 2026 in regional play: lost the Copa Andaluza final 8-14 to Mairena Blue Devils (Dec 2025), Liga Andaluza 7x7 from Feb 2026, and won the Copa Andaluza 12-7 over Almería Barbarians (Mar 2026). How the two Copa Andaluza finals relate (separate editions or formats?) is still unclear. No FEFA competition in 2025-26: the FEFA page ends at 2022-23 and currentCompetitions is empty because there is no 'liga-andaluza' competitionId. granadalions.es has not been updated since Feb 2023. OSM has 'Campo de Fútbol Municipal de Maracena' on Avenida de José Comino, but it is not confirmed to be the same 'Estadio José Comino', so precision is city. Wikipedia cites Complejo Antonio Prieto Castillo (former ground).",
+      es: "Sigue activo en 2026 en competiciones regionales: final de la Copa Andaluza perdida 8-14 ante Mairena Blue Devils (diciembre de 2025), Liga Andaluza 7x7 desde febrero de 2026 y Copa Andaluza ganada 12-7 a Almería Barbarians (marzo de 2026). La relación entre las dos Copas Andaluzas (¿ediciones o formatos distintos?) está por aclarar. No juega ninguna competición FEFA en 2025-26: la ficha FEFA llega hasta 2022-23. En 2026-27 figura en el grupo Sur/Levante de la LNFA 2. La web granadalions.es no se actualiza desde febrero de 2023. OSM tiene 'Campo de Fútbol Municipal de Maracena' en la Avenida de José Comino, pero no se ha confirmado que sea el mismo 'Estadio José Comino', así que la precisión es de ciudad. Wikipedia cita el Complejo Antonio Prieto Castillo (campo antiguo).",
+      en: "Still active in 2026 in regional play: lost the Copa Andaluza final 8-14 to Mairena Blue Devils (Dec 2025), Liga Andaluza 7x7 from Feb 2026, and won the Copa Andaluza 12-7 over Almería Barbarians (Mar 2026). How the two Copa Andaluza finals relate (separate editions or formats?) is still unclear. No FEFA competition in 2025-26: the FEFA page ends at 2022-23. In 2026-27 it is listed in the LNFA 2 South/Levante group. granadalions.es has not been updated since Feb 2023. OSM has 'Campo de Fútbol Municipal de Maracena' on Avenida de José Comino, but it is not confirmed to be the same 'Estadio José Comino', so precision is city. Wikipedia cites Complejo Antonio Prieto Castillo (former ground).",
     },
   },
 ];

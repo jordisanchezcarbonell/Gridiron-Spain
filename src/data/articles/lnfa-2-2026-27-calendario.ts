@@ -2,13 +2,15 @@ import type { Article } from "@/types";
 
 const L2 = "[[src:fefa-lnfa2-page-2026-27]]";
 const PREV = "[[src:fefa-lnfa2-2025-26]]";
+const DUCS = "[[src:fcfa-ducs-rookies-2026]]";
 const FINAL = "[[src:fefa-lnfa2-final-2026]]";
 
 /**
  * The 2026-27 LNFA 2 schedule, transcribed on 13-12-2026 from the federation's
- * season page (three tables and one regular-season schedule). Home team first,
+ * season page and checked again game by game on 29-12-2026, when that page had
+ * a new South/Levante group and a joint "Ducs/Rookies" entry in Catalonia. Home team first,
  * as on that page. Venues are not listed there and are left out; kick-off times
- * shown as TBD are stated as not set. Background on 2025-26 comes from sources
+ * shown as TBD or 00:00 are stated as not set. Background on 2025-26 comes from sources
  * already in the repository.
  */
 export const lnfa2Calendario202627: Article = {
@@ -19,12 +21,12 @@ export const lnfa2Calendario202627: Article = {
     en: "LNFA 2 2026-27: full schedule, groups and teams",
   },
   subtitle: {
-    es: "Dieciséis equipos en tres grupos y 52 partidos entre el 9 de enero y el 17 de abril de 2027: todas las jornadas de la segunda categoría.",
-    en: "Sixteen teams in three groups and 52 games between 9 January and 17 April 2027: every round of Spain's second tier.",
+    es: "Veintitrés equipos en cuatro grupos y 69 partidos entre el 9 de enero y el 25 de abril de 2027: todas las jornadas de la segunda categoría.",
+    en: "Twenty-three teams in four groups and 69 games between 9 January and 25 April 2027: every round of Spain's second tier.",
   },
   excerpt: {
-    es: "La LNFA 2 2026-27 empieza el 9 de enero de 2027 con 16 equipos en tres grupos: Cataluña, Madrid y Norte. Calendario completo jornada a jornada, con fechas y horarios publicados por la federación.",
-    en: "The 2026-27 LNFA 2 starts on 9 January 2027 with 16 teams in three groups: Catalonia, Madrid and North. The full round-by-round schedule, with the dates and times published by the federation.",
+    es: "La LNFA 2 2026-27 empieza el 9 de enero de 2027 con 23 equipos en cuatro grupos: Cataluña, Madrid, Norte y Sur/Levante. Calendario completo jornada a jornada, con fechas y horarios publicados por la federación.",
+    en: "The 2026-27 LNFA 2 starts on 9 January 2027 with 23 teams in four groups: Catalonia, Madrid, North and South/Levante. The full round-by-round schedule, with the dates and times published by the federation.",
   },
   seo: {
     title: {
@@ -32,54 +34,55 @@ export const lnfa2Calendario202627: Article = {
       en: "LNFA 2 2026-27: schedule, groups and teams",
     },
     description: {
-      es: "Calendario de la LNFA 2 2026-27: 16 equipos en los grupos Cataluña, Madrid y Norte, 52 partidos del 9 de enero al 17 de abril de 2027. Fechas y horarios.",
-      en: "LNFA 2 2026-27 schedule: 16 teams in the Catalonia, Madrid and North groups, 52 games from 9 January to 17 April 2027. Dates and kick-off times.",
+      es: "Calendario de la LNFA 2 2026-27: 23 equipos en los grupos Cataluña, Madrid, Norte y Sur/Levante, 69 partidos del 9 de enero al 25 de abril de 2027.",
+      en: "LNFA 2 2026-27 schedule: 23 teams in the Catalonia, Madrid, North and South/Levante groups, 69 games from 9 January to 25 April 2027.",
     },
   },
   authorId: "jordi-sanchez",
   category: "competiciones",
-  tags: ["LNFA 2", "Calendario", "2026-27", "FEFA", "Cataluña", "Madrid", "Norte", "Barberà Rookies", "Alcorcón Smilodons", "Gijón Mariners"],
-  relatedTeamIds: ["argentona-bocs", "barbera-rookies", "barcelona-bufals", "barcelona-pagesos", "barcelona-uroloki", "castell-platja-daro-ducs", "reus-imperials", "alcorcon-smilodons", "tres-cantos-jabatos", "madrid-capitals", "pinto-goldbats", "cantabria-bisons", "santurtzi-coyotes", "gijon-mariners", "valladolid-penguins"],
+  tags: ["LNFA 2", "Calendario", "2026-27", "FEFA", "Cataluña", "Madrid", "Norte", "Sur/Levante", "Barberà Rookies", "Alcorcón Smilodons", "Gijón Mariners"],
+  relatedTeamIds: ["argentona-bocs", "barbera-rookies", "barcelona-bufals", "barcelona-pagesos", "barcelona-uroloki", "castell-platja-daro-ducs", "reus-imperials", "alcorcon-smilodons", "tres-cantos-jabatos", "madrid-capitals", "pinto-goldbats", "cantabria-bisons", "santurtzi-coyotes", "gijon-mariners", "valladolid-penguins", "alicante-sharks", "granada-lions", "jerez-jaguars", "mairena-blue-devils", "murcia-cobras", "sevilla-linces", "valencia-giants"],
   relatedCompetitionIds: ["lnfa-2", "lnfa"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-13",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-13",
-  readingTimeMinutes: 5,
-  sourceIds: ["fefa-lnfa2-page-2026-27", "fefa-lnfa2-2025-26", "fefa-lnfa2-final-2026", "fefa-lnfa-mariners-descenso-2026"],
+  lastVerifiedAt: "2026-12-29",
+  readingTimeMinutes: 6,
+  sourceIds: ["fefa-lnfa2-page-2026-27", "fcfa-ducs-rookies-2026", "fafa-and-copa-campeon-2026", "fefa-lnfa2-2025-26", "fefa-lnfa2-final-2026", "fefa-lnfa-mariners-descenso-2026"],
   content: [
     {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: `La LNFA 2 de 2026-27, la segunda categoría del fútbol americano español, empieza el sábado 9 de enero de 2027. El calendario que publica la federación tiene 16 equipos en tres grupos (Cataluña, Madrid y Norte) y 52 partidos de fase regular, el último el 17 de abril. ${L2} Aquí están todos, grupo por grupo, con el equipo local primero.`,
-        en: `The 2026-27 LNFA 2, the second tier of Spanish American football, starts on Saturday 9 January 2027. The schedule published by the federation has 16 teams in three groups (Catalonia, Madrid and North) and 52 regular-season games, the last of them on 17 April. ${L2} Here they all are, group by group, home team first.`,
+        es: `La LNFA 2 de 2026-27, la segunda categoría del fútbol americano español, empieza el sábado 9 de enero de 2027. El calendario que publica la federación tiene 23 equipos en cuatro grupos (Cataluña, Madrid, Norte y Sur/Levante) y 69 partidos de fase regular, el último el 25 de abril. ${L2} Aquí están todos, grupo por grupo, con el equipo local primero.`,
+        en: `The 2026-27 LNFA 2, the second tier of Spanish American football, starts on Saturday 9 January 2027. The schedule published by the federation has 23 teams in four groups (Catalonia, Madrid, North and South/Levante) and 69 regular-season games, the last of them on 25 April. ${L2} Here they all are, group by group, home team first.`,
       },
     },
 
-    { type: "heading", level: 2, id: "grupos", text: { es: "Los tres grupos y sus 16 equipos", en: "The three groups and their 16 teams" } },
+    { type: "heading", level: 2, id: "grupos", text: { es: "Los cuatro grupos y sus 23 equipos", en: "The four groups and their 23 teams" } },
     {
       type: "paragraph",
       text: {
-        es: `La página de la [[link:competitions/lnfa-2|LNFA 2]] 2026-27 en la web de la federación muestra tres clasificaciones, todavía a cero, y un único calendario de fase regular. ${L2} No indica campos para ningún partido, y varios horarios siguen por fijar. ${L2}`,
-        en: `The 2026-27 [[link:competitions/lnfa-2|LNFA 2]] page on the federation's website shows three tables, still blank, and a single regular-season schedule. ${L2} It gives no venue for any game, and several kick-off times are still to be set. ${L2}`,
+        es: `La página de la [[link:competitions/lnfa-2|LNFA 2]] 2026-27 en la web de la federación muestra cuatro clasificaciones, todavía a cero, y un único calendario de fase regular. ${L2} No indica campos para ningún partido, y varios horarios siguen por fijar. ${L2}`,
+        en: `The 2026-27 [[link:competitions/lnfa-2|LNFA 2]] page on the federation's website shows four tables, still blank, and a single regular-season schedule. ${L2} It gives no venue for any game, and several kick-off times are still to be set. ${L2}`,
       },
     },
     {
       type: "list",
       items: [
-        { es: `Cataluña (ocho equipos): [[link:teams/argentona-bocs|Argentona Bocs]], [[link:teams/barbera-rookies|Barberà Rookies]], [[link:teams/barcelona-bufals|Barcelona Búfals]], [[link:teams/barcelona-pagesos|Barcelona Pagesos]], [[link:teams/barcelona-uroloki|Barcelona Uroloki]], [[link:teams/castell-platja-daro-ducs|Castell-Platja d'Aro Ducs]], Lliçà de Vall Panthers y [[link:teams/reus-imperials|Reus Imperials]]. ${L2}`, en: `Catalonia (eight teams): [[link:teams/argentona-bocs|Argentona Bocs]], [[link:teams/barbera-rookies|Barberà Rookies]], [[link:teams/barcelona-bufals|Barcelona Búfals]], [[link:teams/barcelona-pagesos|Barcelona Pagesos]], [[link:teams/barcelona-uroloki|Barcelona Uroloki]], [[link:teams/castell-platja-daro-ducs|Castell-Platja d'Aro Ducs]], Lliçà de Vall Panthers and [[link:teams/reus-imperials|Reus Imperials]]. ${L2}` },
+        { es: `Cataluña (siete equipos): [[link:teams/argentona-bocs|Argentona Bocs]], [[link:teams/barcelona-bufals|Barcelona Búfals]], [[link:teams/barcelona-pagesos|Barcelona Pagesos]], [[link:teams/barcelona-uroloki|Barcelona Uroloki]], Ducs/Rookies, Lliçà de Vall Panthers y [[link:teams/reus-imperials|Reus Imperials]]. ${L2}`, en: `Catalonia (seven teams): [[link:teams/argentona-bocs|Argentona Bocs]], [[link:teams/barcelona-bufals|Barcelona Búfals]], [[link:teams/barcelona-pagesos|Barcelona Pagesos]], [[link:teams/barcelona-uroloki|Barcelona Uroloki]], Ducs/Rookies, Lliçà de Vall Panthers and [[link:teams/reus-imperials|Reus Imperials]]. ${L2}` },
         { es: `Madrid (cuatro equipos): [[link:teams/alcorcon-smilodons|Alcorcón Smilodons]], [[link:teams/tres-cantos-jabatos|Jabatos Tres Cantos]], [[link:teams/madrid-capitals|Madrid Capitals]] y [[link:teams/pinto-goldbats|Pinto Goldbats]]. ${L2}`, en: `Madrid (four teams): [[link:teams/alcorcon-smilodons|Alcorcón Smilodons]], [[link:teams/tres-cantos-jabatos|Jabatos Tres Cantos]], [[link:teams/madrid-capitals|Madrid Capitals]] and [[link:teams/pinto-goldbats|Pinto Goldbats]]. ${L2}` },
         { es: `Norte (cuatro equipos): [[link:teams/cantabria-bisons|Cantabria Bisons]], [[link:teams/santurtzi-coyotes|Coyotes Santurtzi]], [[link:teams/gijon-mariners|Gijón Mariners]] y [[link:teams/valladolid-penguins|Valladolid Penguins]]. ${L2}`, en: `North (four teams): [[link:teams/cantabria-bisons|Cantabria Bisons]], [[link:teams/santurtzi-coyotes|Coyotes Santurtzi]], [[link:teams/gijon-mariners|Gijón Mariners]] and [[link:teams/valladolid-penguins|Valladolid Penguins]]. ${L2}` },
+        { es: `Sur/Levante (ocho equipos): [[link:teams/alicante-sharks|Alicante Sharks]], Almería Barbarians, [[link:teams/granada-lions|Granada Lions]], [[link:teams/jerez-jaguars|Jerez Jaguars]], [[link:teams/mairena-blue-devils|Mairena Blue Devils]], [[link:teams/murcia-cobras|Murcia Cobras]], [[link:teams/sevilla-linces|Sevilla Linces]] y [[link:teams/valencia-giants|Valencia Giants]]. ${L2}`, en: `South/Levante (eight teams): [[link:teams/alicante-sharks|Alicante Sharks]], Almería Barbarians, [[link:teams/granada-lions|Granada Lions]], [[link:teams/jerez-jaguars|Jerez Jaguars]], [[link:teams/mairena-blue-devils|Mairena Blue Devils]], [[link:teams/murcia-cobras|Murcia Cobras]], [[link:teams/sevilla-linces|Sevilla Linces]] and [[link:teams/valencia-giants|Valencia Giants]]. ${L2}` },
       ],
     },
     {
       type: "paragraph",
       text: {
-        es: `Es un formato distinto al del curso pasado. Para 2025-26 la federación anunció 29 equipos en cinco grupos basados en las ligas territoriales aragonesa, valenciana, andaluza, catalana y madrileña. ${PREV} En la página de 2026-27 no figura ningún club de Aragón, la Comunidad Valenciana ni Andalucía. ${L2} No hemos encontrado un anuncio de la federación que explique el cambio ni que diga si se añadirán más grupos.`,
-        en: `The format differs from last season's. For 2025-26 the federation announced 29 teams in five groups based on the Aragonese, Valencian, Andalusian, Catalan and Madrid territorial leagues. ${PREV} No club from Aragon, the Valencian Community or Andalusia appears on the 2026-27 page. ${L2} We have not found a federation announcement explaining the change or saying whether more groups will be added.`,
+        es: `Es un formato distinto al del curso pasado. Para 2025-26 la federación anunció 29 equipos en cinco grupos basados en las ligas territoriales aragonesa, valenciana, andaluza, catalana y madrileña. ${PREV} El grupo Sur/Levante, con equipos de Andalucía, la Comunidad Valenciana y Murcia, no estaba en la página de 2026-27 cuando la consultamos el 13 de diciembre. Sigue sin figurar ningún club de Aragón. ${L2} No hemos encontrado un anuncio de la federación que explique los cambios.`,
+        en: `The format differs from last season's. For 2025-26 the federation announced 29 teams in five groups based on the Aragonese, Valencian, Andalusian, Catalan and Madrid territorial leagues. ${PREV} The South/Levante group, with teams from Andalusia, the Valencian Community and Murcia, was not on the 2026-27 page when we checked it on 13 December. There is still no club from Aragon. ${L2} We have not found a federation announcement explaining the changes.`,
       },
     },
 
@@ -87,20 +90,20 @@ export const lnfa2Calendario202627: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Los ocho equipos catalanes juegan una sola vuelta: siete jornadas y 28 partidos, todos con hora publicada. ${L2} Lliçà de Vall Panthers es el único de los 16 clubes que todavía no tiene ficha en Primer Down.`,
-        en: `The eight Catalan teams play each other once: seven rounds and 28 games, all with a published kick-off time. ${L2} Lliçà de Vall Panthers are the only one of the 16 clubs without a Primer Down profile yet.`,
+        es: `Los siete equipos catalanes juegan una sola vuelta: siete jornadas y 21 partidos, todos con hora publicada. En cada jornada descansa un equipo. ${L2} Ducs/Rookies aparece con ese nombre también en la federación catalana. ${DUCS} En la versión anterior del calendario, [[link:teams/castell-platja-daro-ducs|Castell-Platja d'Aro Ducs]] y [[link:teams/barbera-rookies|Barberà Rookies]] figuraban por separado. Todo apunta a un equipo conjunto, pero ninguna de las dos federaciones lo explica en esas páginas.`,
+        en: `The seven Catalan teams play each other once: seven rounds and 21 games, all with a published kick-off time. One team sits out each round. ${L2} Ducs/Rookies also appear under that name at the Catalan federation. ${DUCS} In the earlier version of the schedule, [[link:teams/castell-platja-daro-ducs|Castell-Platja d'Aro Ducs]] and [[link:teams/barbera-rookies|Barberà Rookies]] were listed separately. Everything points to a joint team, but neither federation explains it on those pages.`,
       },
     },
     {
       type: "list",
       items: [
-        { es: `Jornada 1, domingo 10 de enero: Castell-Platja d'Aro Ducs-Barberà Rookies y Barcelona Pagesos-Reus Imperials (12:00); Lliçà de Vall Panthers-Barcelona Búfals y Argentona Bocs-Barcelona Uroloki (17:00). ${L2}`, en: `Round 1, Sunday 10 January: Castell-Platja d'Aro Ducs v Barberà Rookies and Barcelona Pagesos v Reus Imperials (12:00); Lliçà de Vall Panthers v Barcelona Búfals and Argentona Bocs v Barcelona Uroloki (17:00). ${L2}` },
-        { es: `Jornada 2: el 23 de enero, Barberà Rookies-Barcelona Pagesos (16:00); el 24, Reus Imperials-Lliçà de Vall Panthers (11:00), Barcelona Uroloki-Barcelona Búfals y Argentona Bocs-Castell-Platja d'Aro Ducs (17:00). ${L2}`, en: `Round 2: on 23 January, Barberà Rookies v Barcelona Pagesos (16:00); on the 24th, Reus Imperials v Lliçà de Vall Panthers (11:00), Barcelona Uroloki v Barcelona Búfals and Argentona Bocs v Castell-Platja d'Aro Ducs (17:00). ${L2}` },
-        { es: `Jornada 3: el 6 de febrero, Barberà Rookies-Barcelona Uroloki y Castell-Platja d'Aro Ducs-Reus Imperials (16:00); el 7, Barcelona Pagesos-Lliçà de Vall Panthers (12:00) y Argentona Bocs-Barcelona Búfals (17:00). ${L2}`, en: `Round 3: on 6 February, Barberà Rookies v Barcelona Uroloki and Castell-Platja d'Aro Ducs v Reus Imperials (16:00); on the 7th, Barcelona Pagesos v Lliçà de Vall Panthers (12:00) and Argentona Bocs v Barcelona Búfals (17:00). ${L2}` },
-        { es: `Jornada 4, domingo 21 de febrero: Reus Imperials-Barberà Rookies y Barcelona Búfals-Castell-Platja d'Aro Ducs (11:00); Barcelona Uroloki-Barcelona Pagesos y Lliçà de Vall Panthers-Argentona Bocs (17:00). ${L2}`, en: `Round 4, Sunday 21 February: Reus Imperials v Barberà Rookies and Barcelona Búfals v Castell-Platja d'Aro Ducs (11:00); Barcelona Uroloki v Barcelona Pagesos and Lliçà de Vall Panthers v Argentona Bocs (17:00). ${L2}` },
-        { es: `Jornada 5, domingo 7 de marzo: Reus Imperials-Argentona Bocs y Barcelona Búfals-Barberà Rookies (11:00); Barcelona Pagesos-Castell-Platja d'Aro Ducs (12:00); Lliçà de Vall Panthers-Barcelona Uroloki (17:00). ${L2}`, en: `Round 5, Sunday 7 March: Reus Imperials v Argentona Bocs and Barcelona Búfals v Barberà Rookies (11:00); Barcelona Pagesos v Castell-Platja d'Aro Ducs (12:00); Lliçà de Vall Panthers v Barcelona Uroloki (17:00). ${L2}` },
-        { es: `Jornada 6: el 20 de marzo, Barberà Rookies-Argentona Bocs (16:00); el 21, Barcelona Búfals-Barcelona Pagesos (11:00), Castell-Platja d'Aro Ducs-Lliçà de Vall Panthers (12:00) y Barcelona Uroloki-Reus Imperials (17:00). ${L2}`, en: `Round 6: on 20 March, Barberà Rookies v Argentona Bocs (16:00); on the 21st, Barcelona Búfals v Barcelona Pagesos (11:00), Castell-Platja d'Aro Ducs v Lliçà de Vall Panthers (12:00) and Barcelona Uroloki v Reus Imperials (17:00). ${L2}` },
-        { es: `Jornada 7, domingo 4 de abril: Reus Imperials-Barcelona Búfals (11:00); Lliçà de Vall Panthers-Barberà Rookies, Barcelona Uroloki-Castell-Platja d'Aro Ducs y Argentona Bocs-Barcelona Pagesos (17:00). ${L2}`, en: `Round 7, Sunday 4 April: Reus Imperials v Barcelona Búfals (11:00); Lliçà de Vall Panthers v Barberà Rookies, Barcelona Uroloki v Castell-Platja d'Aro Ducs and Argentona Bocs v Barcelona Pagesos (17:00). ${L2}` },
+        { es: `Jornada 1, domingo 10 de enero: Barcelona Pagesos-Reus Imperials (12:00); Lliçà de Vall Panthers-Barcelona Búfals y Argentona Bocs-Barcelona Uroloki (17:00). ${L2}`, en: `Round 1, Sunday 10 January: Barcelona Pagesos v Reus Imperials (12:00); Lliçà de Vall Panthers v Barcelona Búfals and Argentona Bocs v Barcelona Uroloki (17:00). ${L2}` },
+        { es: `Jornada 2, domingo 24 de enero: Reus Imperials-Lliçà de Vall Panthers (11:00); Barcelona Uroloki-Barcelona Búfals y Argentona Bocs-Ducs/Rookies (17:00). ${L2}`, en: `Round 2, Sunday 24 January: Reus Imperials v Lliçà de Vall Panthers (11:00); Barcelona Uroloki v Barcelona Búfals and Argentona Bocs v Ducs/Rookies (17:00). ${L2}` },
+        { es: `Jornada 3: el 6 de febrero, Ducs/Rookies-Reus Imperials (16:00); el 7, Barcelona Pagesos-Lliçà de Vall Panthers (12:00) y Argentona Bocs-Barcelona Búfals (17:00). ${L2}`, en: `Round 3: on 6 February, Ducs/Rookies v Reus Imperials (16:00); on the 7th, Barcelona Pagesos v Lliçà de Vall Panthers (12:00) and Argentona Bocs v Barcelona Búfals (17:00). ${L2}` },
+        { es: `Jornada 4, domingo 21 de febrero: Barcelona Búfals-Ducs/Rookies (11:00); Barcelona Uroloki-Barcelona Pagesos y Lliçà de Vall Panthers-Argentona Bocs (17:00). ${L2}`, en: `Round 4, Sunday 21 February: Barcelona Búfals v Ducs/Rookies (11:00); Barcelona Uroloki v Barcelona Pagesos and Lliçà de Vall Panthers v Argentona Bocs (17:00). ${L2}` },
+        { es: `Jornada 5, domingo 7 de marzo: Reus Imperials-Argentona Bocs (11:00); Barcelona Pagesos-Ducs/Rookies (12:00); Lliçà de Vall Panthers-Barcelona Uroloki (17:00). ${L2}`, en: `Round 5, Sunday 7 March: Reus Imperials v Argentona Bocs (11:00); Barcelona Pagesos v Ducs/Rookies (12:00); Lliçà de Vall Panthers v Barcelona Uroloki (17:00). ${L2}` },
+        { es: `Jornada 6, domingo 21 de marzo: Barcelona Búfals-Barcelona Pagesos (11:00); Ducs/Rookies-Lliçà de Vall Panthers (12:00); Barcelona Uroloki-Reus Imperials (17:00). ${L2}`, en: `Round 6, Sunday 21 March: Barcelona Búfals v Barcelona Pagesos (11:00); Ducs/Rookies v Lliçà de Vall Panthers (12:00); Barcelona Uroloki v Reus Imperials (17:00). ${L2}` },
+        { es: `Jornada 7, domingo 4 de abril: Reus Imperials-Barcelona Búfals (11:00); Barcelona Uroloki-Ducs/Rookies y Argentona Bocs-Barcelona Pagesos (17:00). ${L2}`, en: `Round 7, Sunday 4 April: Reus Imperials v Barcelona Búfals (11:00); Barcelona Uroloki v Ducs/Rookies and Argentona Bocs v Barcelona Pagesos (17:00). ${L2}` },
       ],
     },
 
@@ -144,6 +147,29 @@ export const lnfa2Calendario202627: Article = {
       ],
     },
 
+    { type: "heading", level: 2, id: "sur-levante", text: { es: "Grupo Sur/Levante: nueve jornadas del 16 de enero al 25 de abril", en: "South/Levante group: nine rounds from 16 January to 25 April" } },
+    {
+      type: "paragraph",
+      text: {
+        es: `Es el grupo más grande, con ocho equipos y 24 partidos, y el último en terminar. Cada equipo juega seis partidos, así que no se cruzan todos. Solo cinco tienen hora; los otros 19 aparecen a las 00:00, que entendemos como hora por fijar. ${L2} Abre con Jerez Jaguars contra Mairena Blue Devils, la misma pareja de la final de la Copa de Andalucía de 2026. [[src:fafa-and-copa-campeon-2026]] Más sobre los clubes en las guías de [[link:articles/futbol-americano-sevilla|Sevilla y Andalucía]], [[link:articles/futbol-americano-granada|Granada]], [[link:articles/futbol-americano-murcia|Murcia]] y [[link:articles/futbol-americano-valencia|Valencia]].`,
+        en: `This is the biggest group, with eight teams and 24 games, and the last to finish. Each team plays six games, so not everyone meets. Only five have a kick-off time; the other 19 are shown at 00:00, which we take to mean not set yet. ${L2} It opens with Jerez Jaguars v Mairena Blue Devils, the same pairing as the 2026 Copa de Andalucía final. [[src:fafa-and-copa-campeon-2026]] More on the clubs in our guides to [[link:articles/futbol-americano-sevilla|Seville and Andalusia]], [[link:articles/futbol-americano-granada|Granada]], [[link:articles/futbol-americano-murcia|Murcia]] and [[link:articles/futbol-americano-valencia|Valencia]].`,
+      },
+    },
+    {
+      type: "list",
+      items: [
+        { es: `Jornada 1: el 16 de enero, Jerez Jaguars-Mairena Blue Devils (hora por fijar); el 17, Sevilla Linces-Granada Lions (11:00) y Alicante Sharks-Valencia Giants (hora por fijar). ${L2}`, en: `Round 1: on 16 January, Jerez Jaguars v Mairena Blue Devils (time to be set); on the 17th, Sevilla Linces v Granada Lions (11:00) and Alicante Sharks v Valencia Giants (time to be set). ${L2}` },
+        { es: `Jornada 2: el 30 de enero, Jerez Jaguars-Granada Lions; el 31, Mairena Blue Devils-Almería Barbarians; el 7 de febrero, Valencia Giants-Murcia Cobras (horas por fijar). ${L2}`, en: `Round 2: on 30 January, Jerez Jaguars v Granada Lions; on the 31st, Mairena Blue Devils v Almería Barbarians; on 7 February, Valencia Giants v Murcia Cobras (times to be set). ${L2}` },
+        { es: `Jornada 3, domingo 14 de febrero: Almería Barbarians-Jerez Jaguars (11:00); Mairena Blue Devils-Sevilla Linces y Alicante Sharks-Murcia Cobras (hora por fijar). ${L2}`, en: `Round 3, Sunday 14 February: Almería Barbarians v Jerez Jaguars (11:00); Mairena Blue Devils v Sevilla Linces and Alicante Sharks v Murcia Cobras (times to be set). ${L2}` },
+        { es: `Jornada 4: el 27 de febrero, Murcia Cobras-Jerez Jaguars y Granada Lions-Mairena Blue Devils (hora por fijar); el 28, Almería Barbarians-Sevilla Linces (11:00). ${L2}`, en: `Round 4: on 27 February, Murcia Cobras v Jerez Jaguars and Granada Lions v Mairena Blue Devils (times to be set); on the 28th, Almería Barbarians v Sevilla Linces (11:00). ${L2}` },
+        { es: `Jornada 5: el 7 de marzo, Valencia Giants-Alicante Sharks (hora por fijar); el 13, Sevilla Linces-Jerez Jaguars (11:00) y Granada Lions-Almería Barbarians (hora por fijar). ${L2}`, en: `Round 5: on 7 March, Valencia Giants v Alicante Sharks (time to be set); on the 13th, Sevilla Linces v Jerez Jaguars (11:00) and Granada Lions v Almería Barbarians (time to be set). ${L2}` },
+        { es: `Jornada 6, sábado 20 de marzo: Murcia Cobras-Almería Barbarians y Valencia Giants-Sevilla Linces (hora por fijar). ${L2}`, en: `Round 6, Saturday 20 March: Murcia Cobras v Almería Barbarians and Valencia Giants v Sevilla Linces (times to be set). ${L2}` },
+        { es: `Jornada 7, sábado 3 de abril: Jerez Jaguars-Sevilla Linces y Alicante Sharks-Granada Lions (hora por fijar). ${L2}`, en: `Round 7, Saturday 3 April: Jerez Jaguars v Sevilla Linces and Alicante Sharks v Granada Lions (times to be set). ${L2}` },
+        { es: `Jornada 8: el 10 de abril, Murcia Cobras-Valencia Giants; el 11, Mairena Blue Devils-Granada Lions (horas por fijar). ${L2}`, en: `Round 8: on 10 April, Murcia Cobras v Valencia Giants; on the 11th, Mairena Blue Devils v Granada Lions (times to be set). ${L2}` },
+        { es: `Jornada 9: el 17 de abril, Murcia Cobras-Alicante Sharks (18:00); el 18, Valencia Giants-Almería Barbarians; el 25, Alicante Sharks-Mairena Blue Devils (horas por fijar). ${L2}`, en: `Round 9: on 17 April, Murcia Cobras v Alicante Sharks (18:00); on the 18th, Valencia Giants v Almería Barbarians; on the 25th, Alicante Sharks v Mairena Blue Devils (times to be set). ${L2}` },
+      ],
+    },
+
     { type: "heading", level: 2, id: "despues", text: { es: "Qué pasa después de la fase regular", en: "What happens after the regular season" } },
     {
       type: "paragraph",
@@ -157,11 +183,11 @@ export const lnfa2Calendario202627: Article = {
       type: "placeholder",
       topic: { es: "Lo que aún falta", en: "Still to confirm" },
       pending: [
-        { es: "Los campos de los 52 partidos: la federación no indica ninguno.", en: "Venues for all 52 games: the federation lists none." },
-        { es: "Los horarios de todos los partidos del grupo Norte y de nueve de los doce del grupo Madrid.", en: "Kick-off times for every North group game and for nine of the twelve Madrid group games." },
+        { es: "Los campos de los 69 partidos: la federación no indica ninguno.", en: "Venues for all 69 games: the federation lists none." },
+        { es: "Los horarios de todos los partidos del grupo Norte, de nueve de los doce del grupo Madrid y de 19 de los 24 del grupo Sur/Levante.", en: "Kick-off times for every North group game, for nine of the twelve Madrid group games and for 19 of the 24 South/Levante games." },
         { es: "El formato de la fase final y del ascenso en 2026-27.", en: "The play-off and promotion format for 2026-27." },
-        { es: "Si habrá grupos de Aragón, Comunidad Valenciana y Andalucía, que existieron en 2025-26 y no figuran en la página de este año.", en: "Whether there will be Aragon, Valencian Community and Andalusia groups, which existed in 2025-26 and are not on this season's page." },
-        { es: "Los datos básicos de Lliçà de Vall Panthers, que aún no tiene ficha.", en: "Basic details for Lliçà de Vall Panthers, who do not have a profile yet." },
+        { es: "Cómo se ha formado Ducs/Rookies y en qué campo jugará.", en: "How Ducs/Rookies came together and where they will play." },
+        { es: "Los datos básicos de Lliçà de Vall Panthers y Almería Barbarians, que aún no tienen ficha.", en: "Basic details for Lliçà de Vall Panthers and Almería Barbarians, who do not have profiles yet." },
       ],
     },
     {
