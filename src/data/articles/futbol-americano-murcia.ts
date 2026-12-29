@@ -32,7 +32,7 @@ export const futbolAmericanoMurcia: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "spanish-flag-bowl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -45,6 +45,7 @@ export const futbolAmericanoMurcia: Article = {
     "fefa-palmares",
     "fefa-palmares-flag",
     "fefa-lnfa2-2025-26",
+    "fefa-lnfa2-page-2026-27",
     "fefa-lnfa2-previa-cuartos-2026",
   ],
   content: [
@@ -52,8 +53,8 @@ export const futbolAmericanoMurcia: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: "Murcia Cobras es el club de referencia del [[link:teams/murcia|fútbol americano en Murcia]]: campeón de la LNFA 2 en 2016 y finalista de la LNFA, la máxima categoría, en 2018. [[src:fefa-palmares]] En 2025-26 jugó la LNFA 2 dentro de la Liga Valenciana [[src:fefa-lnfa2-2025-26]] y en 2026-27 tiene tackle senior, flag masculino y femenino y flag mixto de sub-9 a sub-15. [[src:cobras-web-equipos-2026-27]]",
-        en: "Murcia Cobras is the reference club for [[link:teams/murcia|American football in Murcia]]: LNFA 2 champion in 2016 and a finalist in the LNFA, the top flight, in 2018. [[src:fefa-palmares]] In 2025-26 it played LNFA 2 within the Valencian league [[src:fefa-lnfa2-2025-26]] and in 2026-27 it fields senior tackle, men's and women's flag and mixed flag from U9 to U15. [[src:cobras-web-equipos-2026-27]]",
+        es: "Murcia Cobras es el club de referencia del [[link:teams/murcia|fútbol americano en Murcia]]: campeón de la LNFA 2 en 2016 y finalista de la LNFA, la máxima categoría, en 2018. [[src:fefa-palmares]] En 2025-26 jugó la LNFA 2 dentro de la Liga Valenciana [[src:fefa-lnfa2-2025-26]] y en 2026-27 la juega en el grupo Sur/Levante. [[src:fefa-lnfa2-page-2026-27]] Esta temporada tiene tackle senior, flag masculino y femenino y flag mixto de sub-9 a sub-15. [[src:cobras-web-equipos-2026-27]]",
+        en: "Murcia Cobras is the reference club for [[link:teams/murcia|American football in Murcia]]: LNFA 2 champion in 2016 and a finalist in the LNFA, the top flight, in 2018. [[src:fefa-palmares]] In 2025-26 it played LNFA 2 within the Valencian league [[src:fefa-lnfa2-2025-26]] and in 2026-27 it plays in the South/Levante group. [[src:fefa-lnfa2-page-2026-27]] This season it fields senior tackle, men's and women's flag and mixed flag from U9 to U15. [[src:cobras-web-equipos-2026-27]]",
       },
     },
     { type: "heading", level: 2, id: "murcia-cobras", text: { es: "Murcia Cobras: el club de fútbol americano de Murcia", en: "Murcia Cobras: Murcia's American football club" } },
@@ -93,13 +94,31 @@ export const futbolAmericanoMurcia: Article = {
         en: "The city has also hosted the national final: the 2019 LNFA, the 25th edition, was played at the Estadio Nueva Condomina and Badalona Dracs beat Las Rozas Black Demons 47-6. [[src:fefa-palmares]]",
       },
     },
-    { type: "heading", level: 2, id: "liga", text: { es: "En qué liga juega: la LNFA 2 y la Liga Valenciana", en: "Which league it plays in: LNFA 2 and the Valencian league" } },
+    { type: "heading", level: 2, id: "liga", text: { es: "En qué liga juega: el grupo Sur/Levante de la LNFA 2", en: "Which league it plays in: the LNFA 2 South/Levante group" } },
     {
       type: "paragraph",
       text: {
         es: "En 2025-26 la [[link:competitions/lnfa-2|LNFA 2]], la segunda categoría nacional, jugó su fase regular en cinco ligas territoriales. Murcia no tiene una propia: los Cobras compitieron en la Liga Valenciana con Valencia Giants, Alicante Sharks, Alicante Thunder y Sueca Ricers. [[src:fefa-lnfa2-2025-26]] El formato daba plaza en la fase final, de un máximo de ocho equipos, a los primeros de cada liga, al segundo de la catalana y a los dos mejores segundos del resto, y el campeón nacional ascendía a la LNFA. [[src:fefa-lnfa2-2025-26]] De la Liga Valenciana pasaron a los playoffs Valencia Giants, campeón, y Alicante Sharks, subcampeón. [[src:fefa-lnfa2-previa-cuartos-2026]] Fuera de la liga, el club recibió a Granada Lions en el Barnés en la Copa Levante de 2025. [[src:cobras-web-copa-levante-2025]]",
         en: "In 2025-26 [[link:competitions/lnfa-2|LNFA 2]], the second national tier, played its regular season in five territorial leagues. Murcia does not have one of its own: the Cobras competed in the Valencian league with Valencia Giants, Alicante Sharks, Alicante Thunder and Sueca Ricers. [[src:fefa-lnfa2-2025-26]] The format gave places in the final phase, of up to eight teams, to the winner of each league, the Catalan runner-up and the two best runners-up from the rest, and the national champion was promoted to the LNFA. [[src:fefa-lnfa2-2025-26]] From the Valencian league, Valencia Giants, the champions, and Alicante Sharks, the runners-up, went through to the playoffs. [[src:fefa-lnfa2-previa-cuartos-2026]] Outside the league, the club hosted Granada Lions at the Barnés in the 2025 Copa Levante. [[src:cobras-web-copa-levante-2025]]",
       },
+    },
+    {
+      type: "paragraph",
+      text: {
+        es: "En 2026-27 los Cobras comparten el grupo Sur/Levante con Valencia Giants, Alicante Sharks, Sevilla Linces, Mairena Blue Devils, Jerez Jaguars, Granada Lions y Almería Barbarians. [[src:fefa-lnfa2-page-2026-27]] Tienen seis partidos de fase regular, los cuatro últimos en casa. Las demás jornadas están en el [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|calendario completo de la LNFA 2]].",
+        en: "In 2026-27 the Cobras share the South/Levante group with Valencia Giants, Alicante Sharks, Sevilla Linces, Mairena Blue Devils, Jerez Jaguars, Granada Lions and Almería Barbarians. [[src:fefa-lnfa2-page-2026-27]] They have six regular-season games, the last four at home. The other rounds are in the [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|full LNFA 2 schedule]].",
+      },
+    },
+    {
+      type: "list",
+      items: [
+        { es: "Domingo 7 de febrero, hora por fijar: Valencia Giants-Murcia Cobras. [[src:fefa-lnfa2-page-2026-27]]", en: "Sunday 7 February, time to be set: Valencia Giants v Murcia Cobras. [[src:fefa-lnfa2-page-2026-27]]" },
+        { es: "Domingo 14 de febrero, hora por fijar: Alicante Sharks-Murcia Cobras. [[src:fefa-lnfa2-page-2026-27]]", en: "Sunday 14 February, time to be set: Alicante Sharks v Murcia Cobras. [[src:fefa-lnfa2-page-2026-27]]" },
+        { es: "Sábado 27 de febrero, hora por fijar: Murcia Cobras-Jerez Jaguars. [[src:fefa-lnfa2-page-2026-27]]", en: "Saturday 27 February, time to be set: Murcia Cobras v Jerez Jaguars. [[src:fefa-lnfa2-page-2026-27]]" },
+        { es: "Sábado 20 de marzo, hora por fijar: Murcia Cobras-Almería Barbarians. [[src:fefa-lnfa2-page-2026-27]]", en: "Saturday 20 March, time to be set: Murcia Cobras v Almería Barbarians. [[src:fefa-lnfa2-page-2026-27]]" },
+        { es: "Sábado 10 de abril, hora por fijar: Murcia Cobras-Valencia Giants. [[src:fefa-lnfa2-page-2026-27]]", en: "Saturday 10 April, time to be set: Murcia Cobras v Valencia Giants. [[src:fefa-lnfa2-page-2026-27]]" },
+        { es: "Sábado 17 de abril, 18:00: Murcia Cobras-Alicante Sharks. [[src:fefa-lnfa2-page-2026-27]]", en: "Saturday 17 April, 18:00: Murcia Cobras v Alicante Sharks. [[src:fefa-lnfa2-page-2026-27]]" },
+      ],
     },
     { type: "heading", level: 2, id: "flag", text: { es: "Flag football y escuela en Murcia", en: "Flag football and youth teams in Murcia" } },
     {
@@ -122,7 +141,7 @@ export const futbolAmericanoMurcia: Article = {
       topic: { es: "Lo que aún falta", en: "Still to confirm" },
       pending: [
         { es: "Otros clubes de fútbol americano o flag en la Región de Murcia: no tenemos ninguno documentado con fuente.", en: "Other American football or flag clubs in the Región de Murcia: we have none documented with a source." },
-        { es: "Grupo y calendario de los Cobras en la LNFA 2 2026-27.", en: "The Cobras' 2026-27 LNFA 2 group and schedule." },
+        { es: "Los horarios de cinco de los seis partidos de los Cobras en la LNFA 2.", en: "Kick-off times for five of the Cobras' six LNFA 2 games." },
         { es: "Horarios de entrenamiento y cuotas, confirmados por el club.", en: "Training times and fees, confirmed by the club." },
       ],
     },

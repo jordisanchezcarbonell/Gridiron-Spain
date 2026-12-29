@@ -12,8 +12,8 @@ export const futbolAmericanoValencia: Article = {
     en: "Firebats, Giants, Ricers, Sharks and Thunder: which level each one plays at, what they have won and where flag football stands in the Valencian Community.",
   },
   excerpt: {
-    es: "Un equipo en la élite, cuatro en la LNFA 2 y el club con más Spanish Flag Bowl Open de España. Guía práctica de los clubes de fútbol americano de Valencia, Sueca y Alicante.",
-    en: "One team in the top flight, four in LNFA 2 and the club with the most Spanish Flag Bowl Open titles in Spain. A practical guide to the American football clubs of Valencia, Sueca and Alicante.",
+    es: "Un equipo en la élite, dos en la LNFA 2 de 2026-27 y el club con más Spanish Flag Bowl Open de España. Guía práctica de los clubes de fútbol americano de Valencia, Sueca y Alicante.",
+    en: "One team in the top flight, two in the 2026-27 LNFA 2 and the club with the most Spanish Flag Bowl Open titles in Spain. A practical guide to the American football clubs of Valencia, Sueca and Alicante.",
   },
   seo: {
     title: {
@@ -32,7 +32,7 @@ export const futbolAmericanoValencia: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "spanish-flag-bowl", "copa-espana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -40,6 +40,7 @@ export const futbolAmericanoValencia: Article = {
   sourceIds: [
     "fefa-calendario-2026-27",
     "fefa-lnfa2-2025-26",
+    "fefa-lnfa2-page-2026-27",
     "fefa-lnfa2-previa-cuartos-2026",
     "fefa-lnfa2-cuartos-2026",
     "fefa-lnfa2-semis-2026",
@@ -64,8 +65,8 @@ export const futbolAmericanoValencia: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: "Valencia Firebats juega la [[link:competitions/lnfa|LNFA]], la máxima categoría, en 2026-27. [[src:fefa-calendario-2026-27]] Valencia Giants, Sueca Ricers, Alicante Sharks y Alicante Thunder formaron en 2025-26 la Liga Valenciana de la [[link:competitions/lnfa-2|LNFA 2]], junto a Murcia Cobras. [[src:fefa-lnfa2-2025-26]] Y los Firebats tienen el récord de la Spanish Flag Bowl Open, con diez títulos. [[src:fefa-palmares-flag]]",
-        en: "Valencia Firebats play the [[link:competitions/lnfa|LNFA]], the top flight, in 2026-27. [[src:fefa-calendario-2026-27]] Valencia Giants, Sueca Ricers, Alicante Sharks and Alicante Thunder made up the Valencian league of [[link:competitions/lnfa-2|LNFA 2]] in 2025-26, together with Murcia Cobras. [[src:fefa-lnfa2-2025-26]] And the Firebats hold the Spanish Flag Bowl Open record, with ten titles. [[src:fefa-palmares-flag]]",
+        es: "Valencia Firebats juega la [[link:competitions/lnfa|LNFA]], la máxima categoría, en 2026-27. [[src:fefa-calendario-2026-27]] Valencia Giants, Sueca Ricers, Alicante Sharks y Alicante Thunder formaron en 2025-26 la Liga Valenciana de la [[link:competitions/lnfa-2|LNFA 2]], junto a Murcia Cobras. [[src:fefa-lnfa2-2025-26]] En 2026-27 figuran en ella Giants y Sharks. [[src:fefa-lnfa2-page-2026-27]] Y los Firebats tienen el récord de la Spanish Flag Bowl Open, con diez títulos. [[src:fefa-palmares-flag]]",
+        en: "Valencia Firebats play the [[link:competitions/lnfa|LNFA]], the top flight, in 2026-27. [[src:fefa-calendario-2026-27]] Valencia Giants, Sueca Ricers, Alicante Sharks and Alicante Thunder made up the Valencian league of [[link:competitions/lnfa-2|LNFA 2]] in 2025-26, together with Murcia Cobras. [[src:fefa-lnfa2-2025-26]] In 2026-27 it lists the Giants and the Sharks. [[src:fefa-lnfa2-page-2026-27]] And the Firebats hold the Spanish Flag Bowl Open record, with ten titles. [[src:fefa-palmares-flag]]",
       },
     },
     { type: "heading", level: 2, id: "equipos", text: { es: "Equipos de fútbol americano en Valencia y Alicante", en: "American football teams in Valencia and Alicante" } },
@@ -109,6 +110,13 @@ export const futbolAmericanoValencia: Article = {
         en: "One step below, the 2025-26 LNFA 2 played its regular season in five territorial leagues. The Valencian league featured Valencia Giants, Alicante Sharks, Alicante Thunder, Sueca Ricers and Murcia Cobras. [[src:fefa-lnfa2-2025-26]] Giants, the champions, and Sharks, the runners-up, went through to the playoffs. [[src:fefa-lnfa2-previa-cuartos-2026]] The Sharks lost their quarter-final to Jerez Jaguars, 17-10 in overtime; the Giants beat Reus Imperials 10-9 [[src:fefa-lnfa2-cuartos-2026]] and lost the semi-final 24-20 to Alcorcón Smilodons after leading by ten points. [[src:fefa-lnfa2-semis-2026]]",
       },
     },
+    {
+      type: "paragraph",
+      text: {
+        es: "En 2026-27 la LNFA 2 cambia de grupos. Valencia Giants y Alicante Sharks están en el Sur/Levante, con Murcia Cobras y cinco clubes andaluces, y se estrenan uno contra otro, con los Sharks como locales, el domingo 17 de enero de 2027. Alicante Thunder y Sueca Ricers no figuran en la página de la federación consultada el 29 de diciembre. [[src:fefa-lnfa2-page-2026-27]] Todas las jornadas están en el [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|calendario completo de la LNFA 2]].",
+        en: "In 2026-27 LNFA 2 has new groups. Valencia Giants and Alicante Sharks are in South/Levante, with Murcia Cobras and five Andalusian clubs, and open against each other, with the Sharks at home, on Sunday 17 January 2027. Alicante Thunder and Sueca Ricers are not on the federation page checked on 29 December. [[src:fefa-lnfa2-page-2026-27]] Every round is in the [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|full LNFA 2 schedule]].",
+      },
+    },
     { type: "heading", level: 2, id: "firebats", text: { es: "Valencia Firebats: palmarés", en: "Valencia Firebats: honours" } },
     {
       type: "list",
@@ -150,8 +158,8 @@ export const futbolAmericanoValencia: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Alicante tiene dos clubes en la LNFA 2. Los Sharks fueron subcampeones de la Liga Valenciana 2025-26 [[src:fefa-lnfa2-previa-cuartos-2026]] y su equipo femenino de flag ha perdido tres finales de la Spanish Flag Bowl femenina (2014, 2015 y 2024). [[src:fefa-palmares-flag]] Los Thunder acabaron sextos de su grupo de la LNFA 2 en 2024 y segundos en 2025. [[src:fefa-team-thunder]]",
-        en: "Alicante has two clubs in LNFA 2. The Sharks were runners-up in the 2025-26 Valencian league [[src:fefa-lnfa2-previa-cuartos-2026]] and their women's flag team has lost three women's Spanish Flag Bowl finals (2014, 2015 and 2024). [[src:fefa-palmares-flag]] The Thunder finished sixth in their LNFA 2 group in 2024 and second in 2025. [[src:fefa-team-thunder]]",
+        es: "Alicante tiene dos clubes, y en la LNFA 2 de 2026-27 figuran solo los Sharks. [[src:fefa-lnfa2-page-2026-27]] Los Sharks fueron subcampeones de la Liga Valenciana 2025-26 [[src:fefa-lnfa2-previa-cuartos-2026]] y su equipo femenino de flag ha perdido tres finales de la Spanish Flag Bowl femenina (2014, 2015 y 2024). [[src:fefa-palmares-flag]] Los Thunder acabaron sextos de su grupo de la LNFA 2 en 2024 y segundos en 2025. [[src:fefa-team-thunder]]",
+        en: "Alicante has two clubs, and only the Sharks are listed in the 2026-27 LNFA 2. [[src:fefa-lnfa2-page-2026-27]] The Sharks were runners-up in the 2025-26 Valencian league [[src:fefa-lnfa2-previa-cuartos-2026]] and their women's flag team has lost three women's Spanish Flag Bowl finals (2014, 2015 and 2024). [[src:fefa-palmares-flag]] The Thunder finished sixth in their LNFA 2 group in 2024 and second in 2025. [[src:fefa-team-thunder]]",
       },
     },
     {
@@ -181,7 +189,7 @@ export const futbolAmericanoValencia: Article = {
       topic: { es: "Campos, horarios y cómo apuntarse", en: "Grounds, schedules and how to sign up" },
       pending: [
         { es: "Campo de entrenamiento y de partido de cada club, confirmado por el propio club.", en: "Each club's training and match ground, confirmed by the club." },
-        { es: "Calendario de la LNFA 2 2026-27 y composición de la Liga Valenciana.", en: "2026-27 LNFA 2 schedule and the Valencian league line-up." },
+        { es: "En qué competición juegan Alicante Thunder y Sueca Ricers en 2026-27.", en: "Which competition Alicante Thunder and Sueca Ricers play in for 2026-27." },
         { es: "Web, sigla y junta directiva de la federación valenciana.", en: "Website, acronym and board of the Valencian federation." },
       ],
     },

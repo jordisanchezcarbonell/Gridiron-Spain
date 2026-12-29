@@ -8,12 +8,12 @@ export const equiposFutbolAmericanoMadrid: Article = {
     en: "American football teams in Madrid: a guide to every club, from tackle to flag",
   },
   subtitle: {
-    es: "Cuatro equipos en la máxima categoría, cinco en LNFA 2, el único equipo femenino de tackle de la Comunidad y la cantera que ha ganado la liga júnior. Dónde juega cada uno y qué ha ganado, con datos de la federación a 29 de octubre de 2026.",
-    en: "Four teams in the top tier, five in LNFA 2, the region's only women's tackle team and the youth programme that won the junior league. Where each one plays and what it has won, with federation data as of 29 October 2026.",
+    es: "Cuatro equipos en la máxima categoría, cuatro en la LNFA 2 de 2026-27, el único equipo femenino de tackle de la Comunidad y la cantera que ha ganado la liga júnior. Dónde juega cada uno y qué ha ganado, con datos de la federación a 29 de octubre de 2026 y, en la LNFA 2, a 29 de diciembre.",
+    en: "Four teams in the top tier, four in the 2026-27 LNFA 2, the region's only women's tackle team and the youth programme that won the junior league. Where each one plays and what it has won, with federation data as of 29 October 2026 and, for LNFA 2, 29 December.",
   },
   excerpt: {
-    es: "Black Demons, Osos Rivas, Camioneros de Coslada y Alcobendas Cavaliers en la LNFA; Smilodons, Jabatos, Vikings, Goldbats y Capitals en LNFA 2. Municipio, categoría y palmarés de cada club madrileño, más flag, femenino, cantera y qué pasó con los Madrid Bravos.",
-    en: "Black Demons, Osos Rivas, Camioneros de Coslada and Alcobendas Cavaliers in the LNFA; Smilodons, Jabatos, Vikings, Goldbats and Capitals in LNFA 2. Town, level and honours of every Madrid club, plus flag, women's football, youth and what happened to the Madrid Bravos.",
+    es: "Black Demons, Osos Rivas, Camioneros de Coslada y Alcobendas Cavaliers en la LNFA; Smilodons, Jabatos, Goldbats y Capitals en LNFA 2, además de los Vikings. Municipio, categoría y palmarés de cada club madrileño, más flag, femenino, cantera y qué pasó con los Madrid Bravos.",
+    en: "Black Demons, Osos Rivas, Camioneros de Coslada and Alcobendas Cavaliers in the LNFA; Smilodons, Jabatos, Goldbats and Capitals in LNFA 2, plus the Vikings. Town, level and honours of every Madrid club, plus flag, women's football, youth and what happened to the Madrid Bravos.",
   },
   seo: {
     title: {
@@ -21,8 +21,8 @@ export const equiposFutbolAmericanoMadrid: Article = {
       en: "American football teams in Madrid: all 9 clubs",
     },
     description: {
-      es: "Equipos de fútbol americano en Madrid: Black Demons, Osos, Camioneros y Cavaliers en la LNFA y cinco clubes en LNFA 2. Flag, femenino y cantera.",
-      en: "American football teams in Madrid: Black Demons, Osos, Camioneros and Cavaliers in the LNFA, plus five LNFA 2 clubs. Flag, women's and youth teams.",
+      es: "Equipos de fútbol americano en Madrid: Black Demons, Osos, Camioneros y Cavaliers en la LNFA y cuatro clubes en LNFA 2. Flag, femenino y cantera.",
+      en: "American football teams in Madrid: Black Demons, Osos, Camioneros and Cavaliers in the LNFA, plus four LNFA 2 clubs. Flag, women's and youth teams.",
     },
   },
   heroImage: {
@@ -56,7 +56,7 @@ export const equiposFutbolAmericanoMadrid: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "copa-espana", "spanish-flag-bowl", "elf"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -64,6 +64,7 @@ export const equiposFutbolAmericanoMadrid: Article = {
   sourceIds: [
     "fefa-calendario-2026-27",
     "fefa-lnfa2-2025-26",
+    "fefa-lnfa2-page-2026-27",
     "fefa-palmares",
     "fefa-palmares-flag",
     "fefa-spanish-bowl-2026",
@@ -100,8 +101,8 @@ export const equiposFutbolAmericanoMadrid: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: "En la temporada 2026-27 la Comunidad de Madrid tiene cuatro equipos en la [[link:competitions/lnfa|LNFA Serie A]], la máxima categoría: Las Rozas Black Demons, Osos Rivas, Camioneros de Coslada y Alcobendas Cavaliers. [[src:fefa-calendario-2026-27]] Otros cinco clubes jugaron la Conferencia Madrileña de LNFA 2 en 2025-26: Alcorcón Smilodons, Jabatos Tres Cantos, Boadilla Vikings, Pinto Goldbats y Madrid Capitals. [[src:fefa-lnfa2-2025-26]] En femenino, Osas Rivas es el equipo madrileño de la [[link:competitions/lnfa-femenina|LNFA Femenina]] 2026-27, [[src:fefa-femenina-page-2026-27]] y en flag femenino las Madrid Capitals ganaron el título de España en 2025. [[src:fefa-palmares-flag]]",
-        en: "In the 2026-27 season the Madrid region has four teams in [[link:competitions/lnfa|LNFA Serie A]], the top tier: Las Rozas Black Demons, Osos Rivas, Camioneros de Coslada and Alcobendas Cavaliers. [[src:fefa-calendario-2026-27]] Five more clubs played in the LNFA 2 Madrid Conference in 2025-26: Alcorcón Smilodons, Jabatos Tres Cantos, Boadilla Vikings, Pinto Goldbats and Madrid Capitals. [[src:fefa-lnfa2-2025-26]] In women's tackle, Osas Rivas are Madrid's team in the 2026-27 [[link:competitions/lnfa-femenina|LNFA Femenina]], [[src:fefa-femenina-page-2026-27]] and in women's flag Madrid Capitals won the Spanish title in 2025. [[src:fefa-palmares-flag]]",
+        es: "En la temporada 2026-27 la Comunidad de Madrid tiene cuatro equipos en la [[link:competitions/lnfa|LNFA Serie A]], la máxima categoría: Las Rozas Black Demons, Osos Rivas, Camioneros de Coslada y Alcobendas Cavaliers. [[src:fefa-calendario-2026-27]] Otros cinco clubes jugaron la Conferencia Madrileña de LNFA 2 en 2025-26: Alcorcón Smilodons, Jabatos Tres Cantos, Boadilla Vikings, Pinto Goldbats y Madrid Capitals. [[src:fefa-lnfa2-2025-26]] En 2026-27 el grupo Madrid tiene cuatro equipos: los mismos, sin los Vikings. [[src:fefa-lnfa2-page-2026-27]] En femenino, Osas Rivas es el equipo madrileño de la [[link:competitions/lnfa-femenina|LNFA Femenina]] 2026-27, [[src:fefa-femenina-page-2026-27]] y en flag femenino las Madrid Capitals ganaron el título de España en 2025. [[src:fefa-palmares-flag]]",
+        en: "In the 2026-27 season the Madrid region has four teams in [[link:competitions/lnfa|LNFA Serie A]], the top tier: Las Rozas Black Demons, Osos Rivas, Camioneros de Coslada and Alcobendas Cavaliers. [[src:fefa-calendario-2026-27]] Five more clubs played in the LNFA 2 Madrid Conference in 2025-26: Alcorcón Smilodons, Jabatos Tres Cantos, Boadilla Vikings, Pinto Goldbats and Madrid Capitals. [[src:fefa-lnfa2-2025-26]] In 2026-27 the Madrid group has four teams: the same ones without the Vikings. [[src:fefa-lnfa2-page-2026-27]] In women's tackle, Osas Rivas are Madrid's team in the 2026-27 [[link:competitions/lnfa-femenina|LNFA Femenina]], [[src:fefa-femenina-page-2026-27]] and in women's flag Madrid Capitals won the Spanish title in 2025. [[src:fefa-palmares-flag]]",
       },
     },
     {
@@ -140,7 +141,14 @@ export const equiposFutbolAmericanoMadrid: Article = {
         },
       ],
     },
-    { type: "heading", level: 2, id: "lnfa-2", text: { es: "Fútbol americano en Madrid en LNFA 2: la Conferencia Madrileña", en: "American football in Madrid in LNFA 2: the Madrid Conference" } },
+    { type: "heading", level: 2, id: "lnfa-2", text: { es: "Fútbol americano en Madrid en LNFA 2: el grupo Madrid", en: "American football in Madrid in LNFA 2: the Madrid group" } },
+    {
+      type: "paragraph",
+      text: {
+        es: "En 2026-27 lo forman Alcorcón Smilodons, Jabatos Tres Cantos, Madrid Capitals y Pinto Goldbats, que juegan a doble vuelta del 16 de enero al 17 de abril de 2027. Boadilla Vikings no figura. [[src:fefa-lnfa2-page-2026-27]] Las jornadas están en el [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|calendario completo de la LNFA 2]].",
+        en: "In 2026-27 it is made up of Alcorcón Smilodons, Jabatos Tres Cantos, Madrid Capitals and Pinto Goldbats, who play home and away from 16 January to 17 April 2027. Boadilla Vikings are not listed. [[src:fefa-lnfa2-page-2026-27]] The rounds are in the [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|full LNFA 2 schedule]].",
+      },
+    },
     {
       type: "paragraph",
       text: {
@@ -225,7 +233,7 @@ export const equiposFutbolAmericanoMadrid: Article = {
       type: "placeholder",
       topic: { es: "Lo que aún estamos verificando", en: "What we are still verifying" },
       pending: [
-        { es: "Composición de la Conferencia Madrileña de LNFA 2 en 2026-27: la FEFA no la ha publicado todavía.", en: "Line-up of the 2026-27 LNFA 2 Madrid Conference: FEFA has not published it yet." },
+        { es: "En qué competición juega Boadilla Vikings en 2026-27.", en: "Which competition Boadilla Vikings play in for 2026-27." },
         { es: "Campo de cada club con fuente propia: varios tienen el recinto pendiente de confirmar.", en: "Each club's home ground with its own source: several venues are still to be confirmed." },
         { es: "Equipos de flag y femeninos que solo juegan competición regional en Madrid.", en: "Flag and women's teams that only play regional competition in Madrid." },
       ],

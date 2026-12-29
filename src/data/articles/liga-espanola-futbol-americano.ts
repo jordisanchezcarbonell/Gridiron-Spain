@@ -12,8 +12,8 @@ export const ligaEspanolaFutbolAmericano: Article = {
     en: "Who runs it, how many teams play in each tier, how promotion and relegation work, when games are played and which clubs have won the most. A guide to American football in Spain before you go and watch a game.",
   },
   excerpt: {
-    es: "La LNFA es la liga nacional de fútbol americano en España: diez equipos en dos conferencias y una final, la Spanish Bowl. Debajo, la LNFA 2 con cinco grupos territoriales, además de la liga femenina, la Copa de España y el flag.",
-    en: "The LNFA is Spain's national American football league: ten teams in two conferences and a final, the Spanish Bowl. Below it sits LNFA 2 with five territorial groups, plus the women's league, the Copa de España and flag football.",
+    es: "La LNFA es la liga nacional de fútbol americano en España: diez equipos en dos conferencias y una final, la Spanish Bowl. Debajo, la LNFA 2 con cuatro grupos territoriales, además de la liga femenina, la Copa de España y el flag.",
+    en: "The LNFA is Spain's national American football league: ten teams in two conferences and a final, the Spanish Bowl. Below it sits LNFA 2 with four territorial groups, plus the women's league, the Copa de España and flag football.",
   },
   seo: {
     title: {
@@ -21,8 +21,8 @@ export const ligaEspanolaFutbolAmericano: Article = {
       en: "American football in Spain: the LNFA league, teams, format",
     },
     description: {
-      es: "Liga de fútbol americano en España: la LNFA tiene 10 equipos y la Spanish Bowl; la LNFA 2, cinco grupos. Femenina, flag, calendario y palmarés.",
-      en: "American football in Spain: the LNFA has 10 teams and the Spanish Bowl; LNFA 2 has five groups. Women's league, flag, calendar and honours.",
+      es: "Liga de fútbol americano en España: la LNFA tiene 10 equipos y la Spanish Bowl; la LNFA 2, cuatro grupos. Femenina, flag, calendario y palmarés.",
+      en: "American football in Spain: the LNFA has 10 teams and the Spanish Bowl; LNFA 2 has four groups. Women's league, flag, calendar and honours.",
     },
   },
   heroImage: {
@@ -53,7 +53,7 @@ export const ligaEspanolaFutbolAmericano: Article = {
   relatedCompetitionIds: ["lnfa", "lnfa-2", "lnfa-femenina", "copa-espana", "spanish-flag-bowl", "lliga-catalana"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-29",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-10-29",
@@ -69,6 +69,7 @@ export const ligaEspanolaFutbolAmericano: Article = {
     "fefa-spanish-bowl-2026",
     "fefa-lnfa-mariners-descenso-2026",
     "fefa-lnfa2-2025-26",
+    "fefa-lnfa2-page-2026-27",
     "fefa-lnfa2-final-2026",
     "fcfa-historia",
     "fefa-femenina-2025-26",
@@ -90,8 +91,8 @@ export const ligaEspanolaFutbolAmericano: Article = {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
       text: {
-        es: "La Federación Española de Fútbol Americano (FEFA) organiza las competiciones nacionales. [[src:fefa-competiciones]] La máxima categoría es la LNFA (o LNFA Serie A): diez equipos en dos conferencias, semifinales y una final llamada Spanish Bowl. [[src:fefa-calendario-2026-27]] Debajo está la LNFA 2, con cinco grupos territoriales y ascenso para el campeón. [[src:fefa-lnfa2-2025-26]] Además hay liga femenina, Copa de España, categorías júnior y un campeonato nacional de flag, la Spanish Flag Bowl. [[src:fefa-palmares]] [[src:fefa-palmares-flag]] La liga regular se juega de enero a abril y la Spanish Bowl, en mayo. [[src:fefa-calendario-2026-27]]",
-        en: "The Spanish American Football Federation (FEFA) runs the national competitions. [[src:fefa-competiciones]] The top tier is the LNFA (or LNFA Serie A): ten teams in two conferences, semifinals and a final called the Spanish Bowl. [[src:fefa-calendario-2026-27]] Below it is LNFA 2, with five territorial groups and promotion for the champion. [[src:fefa-lnfa2-2025-26]] There is also a women's league, the Copa de España, junior categories and a national flag football championship, the Spanish Flag Bowl. [[src:fefa-palmares]] [[src:fefa-palmares-flag]] The regular season runs from January to April and the Spanish Bowl is played in May. [[src:fefa-calendario-2026-27]]",
+        es: "La Federación Española de Fútbol Americano (FEFA) organiza las competiciones nacionales. [[src:fefa-competiciones]] La máxima categoría es la LNFA (o LNFA Serie A): diez equipos en dos conferencias, semifinales y una final llamada Spanish Bowl. [[src:fefa-calendario-2026-27]] Debajo está la LNFA 2, con 23 equipos en cuatro grupos territoriales. [[src:fefa-lnfa2-page-2026-27]] Además hay liga femenina, Copa de España, categorías júnior y un campeonato nacional de flag, la Spanish Flag Bowl. [[src:fefa-palmares]] [[src:fefa-palmares-flag]] La liga regular se juega de enero a abril y la Spanish Bowl, en mayo. [[src:fefa-calendario-2026-27]]",
+        en: "The Spanish American Football Federation (FEFA) runs the national competitions. [[src:fefa-competiciones]] The top tier is the LNFA (or LNFA Serie A): ten teams in two conferences, semifinals and a final called the Spanish Bowl. [[src:fefa-calendario-2026-27]] Below it is LNFA 2, with 23 teams in four territorial groups. [[src:fefa-lnfa2-page-2026-27]] There is also a women's league, the Copa de España, junior categories and a national flag football championship, the Spanish Flag Bowl. [[src:fefa-palmares]] [[src:fefa-palmares-flag]] The regular season runs from January to April and the Spanish Bowl is played in May. [[src:fefa-calendario-2026-27]]",
       },
     },
     { type: "heading", level: 2, id: "que-es-la-lnfa", text: { es: "¿Qué es la LNFA?", en: "What is the LNFA?" } },
@@ -150,8 +151,8 @@ export const ligaEspanolaFutbolAmericano: Article = {
     {
       type: "paragraph",
       text: {
-        es: "La LNFA 2 es la segunda categoría nacional. En 2025-26 la FEFA anunció 29 equipos en cinco grupos basados en las ligas territoriales: aragonesa, valenciana, andaluza, catalana y madrileña. La fase regular empezó el 13-14 de diciembre de 2025 y la fase final la jugaron ocho equipos: el primero de cada grupo, el segundo de la Liga Catalana y los dos mejores segundos del resto. [[src:fefa-lnfa2-2025-26]] La final se jugó en junio de 2026. [[src:fefa-lnfa2-final-2026]] El calendario de la temporada siguiente, jornada a jornada, está en [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|LNFA 2 2026-27: calendario completo, grupos y equipos]].",
-        en: "LNFA 2 is the second national tier. In 2025-26 FEFA announced 29 teams in five groups based on the territorial leagues: Aragonese, Valencian, Andalusian, Catalan and Madrid. The regular season started on 13-14 December 2025 and eight teams reached the play-offs: each group winner, the Catalan League runner-up and the two best other runners-up. [[src:fefa-lnfa2-2025-26]] The final was played in June 2026. [[src:fefa-lnfa2-final-2026]] The following season's schedule, round by round, is in [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|LNFA 2 2026-27: full schedule, groups and teams]].",
+        es: "La LNFA 2 es la segunda categoría nacional. En 2025-26 la FEFA anunció 29 equipos en cinco grupos basados en las ligas territoriales: aragonesa, valenciana, andaluza, catalana y madrileña. La fase regular empezó el 13-14 de diciembre de 2025 y la fase final la jugaron ocho equipos: el primero de cada grupo, el segundo de la Liga Catalana y los dos mejores segundos del resto. [[src:fefa-lnfa2-2025-26]] La final se jugó en junio de 2026. [[src:fefa-lnfa2-final-2026]] En 2026-27 son 23 equipos en cuatro grupos (Cataluña, Madrid, Norte y Sur/Levante) y la fase regular va del 9 de enero al 25 de abril de 2027. [[src:fefa-lnfa2-page-2026-27]] El calendario, jornada a jornada, está en [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|LNFA 2 2026-27: calendario completo, grupos y equipos]].",
+        en: "LNFA 2 is the second national tier. In 2025-26 FEFA announced 29 teams in five groups based on the territorial leagues: Aragonese, Valencian, Andalusian, Catalan and Madrid. The regular season started on 13-14 December 2025 and eight teams reached the play-offs: each group winner, the Catalan League runner-up and the two best other runners-up. [[src:fefa-lnfa2-2025-26]] The final was played in June 2026. [[src:fefa-lnfa2-final-2026]] In 2026-27 there are 23 teams in four groups (Catalonia, Madrid, North and South/Levante) and the regular season runs from 9 January to 25 April 2027. [[src:fefa-lnfa2-page-2026-27]] The schedule, round by round, is in [[link:articles/lnfa-2-2026-27-calendario-grupos-equipos|LNFA 2 2026-27: full schedule, groups and teams]].",
       },
     },
     { type: "heading", level: 2, id: "ligas-regionales", text: { es: "Las ligas regionales", en: "The regional leagues" } },
@@ -202,8 +203,8 @@ export const ligaEspanolaFutbolAmericano: Article = {
           en: "Autumn: Copa de España (final on 23 November 2025). [[src:fefa-copa-2025-final]]",
         },
         {
-          es: "Diciembre: arranca la LNFA 2 (13-14 de diciembre de 2025). [[src:fefa-lnfa2-2025-26]]",
-          en: "December: LNFA 2 kicks off (13-14 December 2025). [[src:fefa-lnfa2-2025-26]]",
+          es: "Diciembre: en 2025-26 arrancó la LNFA 2, el 13-14 de diciembre de 2025. [[src:fefa-lnfa2-2025-26]] En 2026-27 empieza el 9 de enero de 2027. [[src:fefa-lnfa2-page-2026-27]]",
+          en: "December: in 2025-26 LNFA 2 kicked off on 13-14 December 2025. [[src:fefa-lnfa2-2025-26]] In 2026-27 it starts on 9 January 2027. [[src:fefa-lnfa2-page-2026-27]]",
         },
         {
           es: "Enero a abril: liga regular de la LNFA, del 16-17 de enero al 18 de abril de 2027. [[src:fefa-calendario-2026-27]] La femenina empieza el 23 de enero de 2027. [[src:fefa-femenina-page-2026-27]]",
@@ -272,7 +273,6 @@ export const ligaEspanolaFutbolAmericano: Article = {
       topic: { es: "Lo que aún estamos verificando", en: "What we are still verifying" },
       pending: [
         { es: "Si los partidos de la LNFA 2026-27 se emitirán en televisión o en streaming, y dónde.", en: "Whether 2026-27 LNFA games will be shown on TV or streamed, and where." },
-        { es: "Composición y grupos de la LNFA 2 2026-27.", en: "Teams and groups for LNFA 2 2026-27." },
         { es: "Sede de la Spanish Bowl XXXIII.", en: "Venue for Spanish Bowl XXXIII." },
       ],
     },
