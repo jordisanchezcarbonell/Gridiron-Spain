@@ -2,6 +2,8 @@ import type { Article } from "@/types";
 
 const IMD = "[[src:imd-sevilla-san-antonio-drago]]";
 const LINCES = "[[src:linces-nfl-culture-2026]]";
+const CORREO = "[[src:linces-correo-2026-12-26]]";
+const L2 = "[[src:fefa-lnfa2-page-2026-27]]";
 const COPA = "[[src:fafa-and-copa-final-2026]]";
 const AI = "[[src:andaluciainformacion-blue-devils-2026]]";
 const EAGLES = "[[src:sevilla-eagles-web-2026]]";
@@ -19,9 +21,9 @@ const FINAL = "[[src:fafa-and-copa-final-acta-2026]] [[src:fafa-and-copa-campeon
  * from the Andalusian federation's match record, read on 01-12-2026. On
  * 09-12-2026 the federation's own news item of 1 December was added as a
  * second document for the 33-6 (same publisher: still no club or press
- * report), so nothing beyond those two is stated. No 2026-27 league was found for Sevilla Linces and
- * FEFA's LNFA 2 has no southern group this season; the guide says so rather
- * than guess why.
+ * report), so nothing beyond those two is stated. On 29-12-2026
+ * FEFA's LNFA 2 page listed a new South/Levante group with five Andalusian
+ * clubs, and Sevilla Linces had confirmed by email that they play in it.
  */
 export const futbolAmericanoSevilla: Article = {
   id: "futbol-americano-sevilla",
@@ -55,13 +57,13 @@ export const futbolAmericanoSevilla: Article = {
   relatedCompetitionIds: ["lnfa-2"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-29",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-16",
+  lastVerifiedAt: "2026-12-29",
   readingTimeMinutes: 5,
   sourceIds: [
-    "imd-sevilla-san-antonio-drago", "sevilla-ayto-cesped-linces-2025", "linces-nfl-culture-2026",
+    "imd-sevilla-san-antonio-drago", "sevilla-ayto-cesped-linces-2025", "linces-nfl-culture-2026", "linces-correo-2026-12-26",
     "fafa-and-copa-final-2026", "fafa-and-copa-2025-sede", "fafa-and-copa-flag-2026",
     "sevilla-eagles-web-2026", "andaluciainformacion-blue-devils-2026", "fefa-lnfa2-page-2026-27",
     "fefa-donde-jugar-2026", "mefd-deporte-federado-2025", "fafa-and-copa-final-acta-2026", "fafa-and-copa-campeon-2026",
@@ -81,16 +83,35 @@ export const futbolAmericanoSevilla: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Fundado en 1992, Sevilla Linces se presenta como el club decano del fútbol americano andaluz. ${LINCES} Tiene algo poco común en España: un campo municipal de fútbol americano. Es el Centro Deportivo San Antonio Drago, en la calle Drago, 2, en el barrio de Torreblanca, que el propio club gestiona por concesión del Ayuntamiento. ${IMD}`,
-        en: `Founded in 1992, Sevilla Linces describe themselves as the oldest American football club in Andalusia. ${LINCES} They have something rare in Spain: a municipal American football field. It is the Centro Deportivo San Antonio Drago, at Calle Drago 2 in the Torreblanca neighbourhood, which the club itself runs under a concession from the city council. ${IMD}`,
+        es: `Fundado en 1992, Sevilla Linces se presenta como el club decano del fútbol americano andaluz. ${LINCES} Tiene algo poco común en España: un campo municipal de fútbol americano. Es el Centro Deportivo San Antonio Drago, en la calle Drago, 2, en el barrio de Torreblanca, que el propio club gestiona por concesión del Ayuntamiento. ${IMD} Su nombre en la concesión, según el club, es Instalaciones Deportivas Sevilla Linces (IDBM San Antonio Drago). ${CORREO}`,
+        en: `Founded in 1992, Sevilla Linces describe themselves as the oldest American football club in Andalusia. ${LINCES} They have something rare in Spain: a municipal American football field. It is the Centro Deportivo San Antonio Drago, at Calle Drago 2 in the Torreblanca neighbourhood, which the club itself runs under a concession from the city council. ${IMD} Its name in the concession documents, the club says, is Instalaciones Deportivas Sevilla Linces (IDBM San Antonio Drago). ${CORREO}`,
       },
     },
     {
       type: "paragraph",
       text: {
-        es: `En 2025 el Ayuntamiento invirtió cerca de 300.000 euros en la instalación, de los que 242.610 fueron para un césped artificial nuevo. [[src:sevilla-ayto-cesped-linces-2025]] El club mantiene además un programa de 30 becas deportivas gratuitas para jóvenes del barrio. ${LINCES} Su historia y su palmarés están en la ficha de [[link:teams/sevilla-linces|Sevilla Linces]].`,
-        en: `In 2025 the council invested close to 300,000 euros in the facility, 242,610 of it on new artificial turf. [[src:sevilla-ayto-cesped-linces-2025]] The club also runs a programme of 30 free sports scholarships for young people from the neighbourhood. ${LINCES} Their history and honours are on the [[link:teams/sevilla-linces|Sevilla Linces]] page.`,
+        es: `En 2025 el Ayuntamiento invirtió cerca de 300.000 euros en la instalación, de los que 242.610 fueron para un césped artificial nuevo. [[src:sevilla-ayto-cesped-linces-2025]] Faltan por construir el gimnasio y un segundo campo, pendiente de financiación. ${CORREO} El club mantiene además un programa de 30 becas deportivas gratuitas para jóvenes del barrio. ${LINCES} El club suma, según sus datos, diez campeonatos de Andalucía sénior y uno júnior. ${CORREO} Su historia está en la ficha de [[link:teams/sevilla-linces|Sevilla Linces]].`,
+        en: `In 2025 the council invested close to 300,000 euros in the facility, 242,610 of it on new artificial turf. [[src:sevilla-ayto-cesped-linces-2025]] The gym and a second field, which is awaiting funding, are still to be built. ${CORREO} The club also runs a programme of 30 free sports scholarships for young people from the neighbourhood. ${LINCES} By its own count, the club has won ten senior Andalusian championships and one junior. ${CORREO} Their history is on the [[link:teams/sevilla-linces|Sevilla Linces]] page.`,
       },
+    },
+
+    {
+      type: "paragraph",
+      text: {
+        es: `En 2026-27 los Linces juegan la [[link:competitions/lnfa-2|LNFA 2]], la segunda categoría nacional, en el grupo Sur/Levante. ${CORREO} ${L2} Estos son sus seis partidos de la fase regular:`,
+        en: `In 2026-27 the Linces play in [[link:competitions/lnfa-2|LNFA 2]], the second national tier, in the South/Levante group. ${CORREO} ${L2} These are their six regular-season games:`,
+      },
+    },
+    {
+      type: "list",
+      items: [
+        { es: `Domingo 17 de enero, 11:00: Sevilla Linces-Granada Lions. ${L2}`, en: `Sunday 17 January, 11:00: Sevilla Linces v Granada Lions. ${L2}` },
+        { es: `Domingo 14 de febrero, hora por fijar: Mairena Blue Devils-Sevilla Linces, el derbi sevillano. ${L2}`, en: `Sunday 14 February, time to be set: Mairena Blue Devils v Sevilla Linces, the Seville derby. ${L2}` },
+        { es: `Domingo 28 de febrero, 11:00: Almería Barbarians-Sevilla Linces. ${L2}`, en: `Sunday 28 February, 11:00: Almería Barbarians v Sevilla Linces. ${L2}` },
+        { es: `Sábado 13 de marzo, 11:00: Sevilla Linces-Jerez Jaguars. ${L2}`, en: `Saturday 13 March, 11:00: Sevilla Linces v Jerez Jaguars. ${L2}` },
+        { es: `Sábado 20 de marzo, hora por fijar: Valencia Giants-Sevilla Linces. ${L2}`, en: `Saturday 20 March, time to be set: Valencia Giants v Sevilla Linces. ${L2}` },
+        { es: `Sábado 3 de abril, hora por fijar: Jerez Jaguars-Sevilla Linces. ${L2}`, en: `Saturday 3 April, time to be set: Jerez Jaguars v Sevilla Linces. ${L2}` },
+      ],
     },
 
     { type: "heading", level: 2, id: "blue-devils", text: { es: "Mairena Blue Devils, en el Aljarafe", en: "Mairena Blue Devils, in the Aljarafe" } },
@@ -138,8 +159,8 @@ export const futbolAmericanoSevilla: Article = {
     {
       type: "paragraph",
       text: {
-        es: "Un aviso para quien busque liga nacional: la LNFA 2 de 2026-27 que publica la federación española tiene tres grupos, Cataluña, Madrid y Norte, y en ninguno hay clubes andaluces. [[src:fefa-lnfa2-page-2026-27]] La federación no ha explicado por qué en las páginas que hemos leído.",
-        en: "A note for anyone looking for national league football: the 2026-27 LNFA 2 published by the Spanish federation has three groups, Catalonia, Madrid and North, and no Andalusian club is in any of them. [[src:fefa-lnfa2-page-2026-27]] The federation has not explained why on the pages we have read.",
+        es: `Cinco clubes andaluces juegan la LNFA 2 de 2026-27: Sevilla Linces, Mairena Blue Devils, Jerez Jaguars, Granada Lions y Almería Barbarians. Comparten el grupo Sur/Levante con Murcia Cobras, Alicante Sharks y Valencia Giants. Empieza el 16 de enero de 2027 con un Jerez Jaguars-Mairena Blue Devils, la repetición de la final de la Copa. ${L2}`,
+        en: `Five Andalusian clubs play in the 2026-27 LNFA 2: Sevilla Linces, Mairena Blue Devils, Jerez Jaguars, Granada Lions and Almería Barbarians. They share the South/Levante group with Murcia Cobras, Alicante Sharks and Valencia Giants. It starts on 16 January 2027 with Jerez Jaguars v Mairena Blue Devils, a rematch of the Copa final. ${L2}`,
       },
     },
 
@@ -156,7 +177,7 @@ export const futbolAmericanoSevilla: Article = {
       type: "placeholder",
       topic: { es: "Lo que no hemos podido confirmar", en: "What we could not confirm" },
       pending: [
-        { es: "En qué competición juega Sevilla Linces en 2026-27: no figura en la Copa de Andalucía ni en ninguna liga publicada.", en: "Which competition Sevilla Linces play in during 2026-27: they are not in the Copa de Andalucía or any published league." },
+        { es: "En qué años ganó Sevilla Linces sus diez campeonatos de Andalucía sénior y el júnior.", en: "The years in which Sevilla Linces won their ten senior Andalusian championships and the junior one." },
         { es: "Si habrá Liga Andaluza de tackle en 2027 y con qué equipos.", en: "Whether there will be an Andalusian tackle league in 2027, and with which teams." },
         { es: "Tarifas de licencia de la federación andaluza para 2026-27 y cuotas de los clubes.", en: "The Andalusian federation's licence fees for 2026-27 and the clubs' fees." },
         { es: "Horarios de entrenamiento de Linces; campo y horarios de C.D. Híspalis.", en: "The Linces' training times; C.D. Híspalis's ground and schedule." },

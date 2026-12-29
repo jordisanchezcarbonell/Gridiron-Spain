@@ -642,18 +642,12 @@ export const regionalTeams: Team[] = [
     disciplines: ["tackle", "flag"],
     categories: ["senior-men"],
     currentCompetitions: [
-      {
-        competitionId: "lnfa-2",
-        season: "2025-26",
-        tier: "Conferencia Sur",
-        verificationStatus: "verified",
-        sourceIds: ["fefa-lnfa2-2025-26", "fefa-team-linces"],
-      },
+      { competitionId: "lnfa-2", season: "2026-27", tier: "Grupo Sur/Levante", verificationStatus: "verified", sourceIds: ["fefa-lnfa2-page-2026-27", "linces-correo-2026-12-26"] },
     ],
     venue: {
       name: {
-        es: "Centro Deportivo San Antonio Drago (Torreblanca)",
-        en: "Centro Deportivo San Antonio Drago (Torreblanca)",
+        es: "Instalaciones Deportivas Sevilla Linces (IDBM San Antonio Drago)",
+        en: "Instalaciones Deportivas Sevilla Linces (IDBM San Antonio Drago)",
       },
       address: "Calle Drago, 2, Sevilla",
       coordinates: {
@@ -669,8 +663,8 @@ export const regionalTeams: Team[] = [
       twitter: "https://x.com/Sevilla_Linces",
     },
     summary: {
-      es: "Club pionero del football en Andalucía, fundado en 1992 según Wikipedia y en la máxima categoría desde 1999. En 2025-26 disputó el grupo Sur de la LNFA 2.",
-      en: "Pioneer football club in Andalusia, founded in 1992 per Wikipedia and in the top flight from 1999. Played the LNFA 2 South group in 2025-26.",
+      es: "Club pionero del fútbol americano en Andalucía, fundado en 1992. En 2026-27 juega la LNFA 2, en el grupo Sur/Levante.",
+      en: "Pioneer American football club in Andalusia, founded in 1992. In 2026-27 it plays in LNFA 2, in the South/Levante group.",
     },
     history: [
       {
@@ -678,25 +672,29 @@ export const regionalTeams: Team[] = [
         en: "The club was founded on 14 September 1992 and presents itself as the oldest American football club in Andalusia. [[src:linces-historia]] Wikipedia gives the same date and adds the first game played in Andalusia, on 14 May 1993, which still appears in no other source. [[src:wiki-linces-es]]",
       },
       {
-        es: "El club se atribuye seis campeonatos regionales en categoría sénior y uno en júnior. No figuran en el palmarés de la FEFA por ser títulos territoriales. [[src:linces-historia]] [[src:fefa-palmares]]",
-        en: "The club claims six regional titles at senior level and one at junior level. They do not appear in the FEFA honours list because they are regional titles. [[src:linces-historia]] [[src:fefa-palmares]]",
+        es: "El club suma, según nos confirma, diez campeonatos de Andalucía en categoría sénior y uno en júnior. [[src:linces-correo-2026-12-26]] La página de historia de su web, consultada en octubre de 2026, hablaba de seis en sénior; faltan por conocer los años de cada título. [[src:linces-historia]] No figuran en el palmarés de la FEFA por ser títulos territoriales. [[src:fefa-palmares]]",
+        en: "The club tells us it has won ten Andalusian championships at senior level and one at junior level. [[src:linces-correo-2026-12-26]] The history page on its website, read in October 2026, gave six at senior level; the year of each title is still missing. [[src:linces-historia]] They do not appear in the FEFA honours list because they are regional titles. [[src:fefa-palmares]]",
       },
       {
-        es: "Desde 2020 ha priorizado la cantera, con categorías sub-13, sub-15, cadete y júnior, y trabaja en unas instalaciones propias que, según el club, serán las primeras de Europa específicas para el fútbol americano: dos campos, gimnasio, salas de vídeo y aparcamiento para 300 vehículos. [[src:linces-historia]]",
-        en: "Since 2020 it has prioritised youth development, with U13, U15, cadet and junior sides, and is working on its own facilities which, according to the club, will be the first in Europe built specifically for American football: two fields, a gym, video rooms and parking for 300 vehicles. [[src:linces-historia]]",
+        es: "Desde 2020 ha priorizado la cantera, con categorías sub-13, sub-15, cadete y júnior. [[src:linces-historia]] Sus instalaciones son, según el club, las primeras de España pensadas principalmente para el fútbol americano. El gimnasio todavía no está construido y el segundo campo está pendiente de financiación. [[src:linces-correo-2026-12-26]]",
+        en: "Since 2020 it has prioritised youth development, with U13, U15, cadet and junior sides. [[src:linces-historia]] According to the club, its facilities are the first in Spain intended mainly for American football. The gym has not been built yet and the second field is awaiting funding. [[src:linces-correo-2026-12-26]]",
       },
       {
-        es: "Está en la máxima categoría desde 1999 [[src:fefa-team-linces]] y en 2025-26 disputó el grupo Sur de la LNFA 2. [[src:fefa-lnfa2-2025-26]]",
-        en: "It has been in the top flight since 1999 [[src:fefa-team-linces]] and in 2025-26 played in the LNFA 2 South group. [[src:fefa-lnfa2-2025-26]]",
+        es: "Según Wikipedia, debutó en 1999 en la LNFA, la máxima categoría. [[src:wiki-linces-es]] Los partidos que recoge su ficha de la FEFA, desde 2012, son todos de la LNFA 2. En 2025-26 fue cuarto de la Conferencia Sur, con seis derrotas en seis partidos. [[src:fefa-team-linces]]",
+        en: "According to Wikipedia, it made its debut in 1999 in the LNFA, the top flight. [[src:wiki-linces-es]] The games listed on its FEFA page, from 2012 onwards, are all in LNFA 2. In 2025-26 it finished fourth in the South Conference, losing all six games. [[src:fefa-team-linces]]",
+      },
+      {
+        es: "En 2026-27 juega seis partidos en el grupo Sur/Levante de la LNFA 2. Empieza en casa el 17 de enero de 2027, a las 11:00, contra Granada Lions. [[src:fefa-lnfa2-page-2026-27]]",
+        en: "In 2026-27 it plays six games in the LNFA 2 South/Levante group. It starts at home on 17 January 2027, at 11:00, against Granada Lions. [[src:fefa-lnfa2-page-2026-27]]",
       },
     ],
     honours: [],
-    sourceIds: ["imd-sevilla-san-antonio-drago", "fefa-team-linces", "linces-historia", "wiki-linces-es", "fefa-lnfa2-2025-26", "fefa-palmares"],
+    sourceIds: ["imd-sevilla-san-antonio-drago", "fefa-team-linces", "linces-historia", "wiki-linces-es", "fefa-lnfa2-page-2026-27", "linces-correo-2026-12-26", "fefa-palmares"],
     verificationStatus: "partial",
-    lastVerifiedAt: "2026-10-18",
+    lastVerifiedAt: "2026-12-29",
     researchNotes: {
-      es: "Historia (fundación 14-09-1992, primer partido en Andalucía el 14-05-1993) solo en Wikipedia. Campo sin coordenadas confirmadas (FEFA: 'Instalación Deportiva Sevilla Linces'); coordenadas = centro de Sevilla.",
-      en: "History (founded 14 Sep 1992, first game in Andalusia 14 May 1993) only in Wikipedia. Venue coordinates unconfirmed; coordinates = Seville centre.",
+      es: "Primer partido en Andalucía (14-05-1993) solo en Wikipedia. Faltan los años de los diez títulos sénior y del júnior. Campo sin coordenadas confirmadas; coordenadas = centro de Sevilla.",
+      en: "First game in Andalusia (14 May 1993) only in Wikipedia. The years of the ten senior titles and the junior one are missing. Venue coordinates unconfirmed; coordinates = Seville centre.",
     },
   },
   {
