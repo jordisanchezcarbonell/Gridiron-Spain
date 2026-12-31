@@ -3,6 +3,7 @@ import type { Locale } from "@/types/common";
 import { locales, localeTags } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
 import { absoluteUrl, site } from "@/lib/site";
+import { isOfferedToGoogle } from "@/lib/seo/index-policy";
 
 type OgImage = { url: string; width?: number; height?: number };
 
@@ -85,11 +86,14 @@ export function buildMetadata(args: BuildMetadataArgs): Metadata {
 
   const canonicalPath = href(locale, routeKey, ...segments);
   const metaDescription = clamp(description, MAX_DESCRIPTION);
+  const offered = isOfferedToGoogle(locale, routeKey, segments);
+  // hreflang must not point at, or come from, a page Google is told to skip.
+  const alternateLocales = offered ? availableLocales.filter((l) => isOfferedToGoogle(l, routeKey, segments)) : [];
   const languages: Record<string, string> = {};
-  for (const l of availableLocales) {
+  for (const l of alternateLocales) {
     languages[localeTags[l]] = absoluteUrl(href(l, routeKey, ...segments));
   }
-  if (availableLocales.includes("es")) {
+  if (alternateLocales.includes("es")) {
     languages["x-default"] = absoluteUrl(href("es", routeKey, ...segments));
   }
 
@@ -122,6 +126,15 @@ export function buildMetadata(args: BuildMetadataArgs): Metadata {
     },
     // Large image previews are what Google Discover and News need to show a
     // story with its card (developers.google.com/search/docs/appearance/google-discover).
-    robots: noIndex ? { index: false, follow: false } : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+    robots: noIndex
+      ? { index: false, follow: false }
+      : {
+          index: true,
+          follow: true,
+          "max-image-preview": "large",
+          "max-snippet": -1,
+          // Google only: other search engines keep the page.
+          ...(offered ? {} : { googleBot: { index: false, follow: true } }),
+        },
   };
 }

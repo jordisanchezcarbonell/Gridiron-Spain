@@ -259,6 +259,7 @@ export const spainTeamsSources: Source[] = [
     url: "https://www.sevillalinces.es/es/content/pages/4863",
     accessedAt: "2026-10-18",
     sourceType: "club-official",
+    caveat: { es: "Relato del propio club.", en: "The club's own account." },
     notes: {
       es: "Relato del propio club. Confirma la fundación el 14 de septiembre de 1992, que solo teníamos en Wikipedia, y añade seis campeonatos regionales sénior y uno júnior, además del proyecto de instalaciones propias.",
       en: "The club's own account. It confirms the founding on 14 September 1992, which we only had from Wikipedia, and adds six senior regional titles and one junior, plus the project for its own facilities.",
@@ -312,6 +313,7 @@ export const spainTeamsSources: Source[] = [
     publishedAt: "2026-06-18",
     accessedAt: "2026-10-21",
     sourceType: "archive",
+    caveat: { es: "Relato del propio club, recuperado del Internet Archive. Sus fechas no encajan entre sí en un punto.", en: "The club's own account, recovered from the Internet Archive. Its dates are inconsistent at one point." },
     notes: {
       es: "Historia que el propio club publicaba en su web, recuperada del Internet Archive (captura del 18-6-2026) porque el dominio ya no sirve el sitio: devuelve la pagina por defecto de Plesk. El relato del club es internamente inconsistente en un punto: situa la final madrilenia el 1 de junio de 2003 y la final-four «dos semanas despues», pero la fecha el 3 de junio.",
       en: "The club's own history as published on its website, recovered from the Internet Archive (18 June 2026 capture) because the domain no longer serves the site: it returns the default Plesk page. The club's account is internally inconsistent on one point: it places the Madrid final on 1 June 2003 and the final four \"two weeks later\", yet dates it 3 June.",
@@ -356,6 +358,7 @@ export const spainTeamsSources: Source[] = [
     url: "https://www.suecaricers.com/va/content/pages/47830",
     accessedAt: "2026-10-17",
     sourceType: "club-official",
+    caveat: { es: "Relato del propio club.", en: "The club's own account." },
     notes: {
       es: "Relato del propio club, señalado por ellos en respuesta a nuestro correo del 17-10-2026. Confirma la fundación en 2007 y añade el registro oficial en 2008, el origen en la playa de Cullera en 1987 y el papel del entrenador francés Frank Tiozzo.",
       en: "The club's own account, pointed to by them in reply to our email of 17 Oct 2026. It confirms the 2007 founding and adds the official registration in 2008, the origin on Cullera beach in 1987 and the role of French coach Frank Tiozzo.",
@@ -653,6 +656,7 @@ export const spainTeamsSources: Source[] = [
     url: "https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_f%C3%BAtbol_americano",
     accessedAt: "2026-10-04",
     sourceType: "encyclopedia",
+    caveat: { es: "La FEFA lista como 1995 la edición que aquí figura en 1996.", en: "FEFA lists as 1995 the edition dated 1996 here." },
     notes: { es: "Solo para fechar la final de la Copa de 1996, que la FEFA lista como 1995.", en: "Only used to date the 1996 Copa final, which FEFA lists as 1995." },
   },
 ];

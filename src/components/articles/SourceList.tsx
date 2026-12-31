@@ -49,7 +49,11 @@ export function SourceList({
       </div>
       {intro && <p className="mb-6 max-w-prose text-sm text-muted">{intro}</p>}
       <ol className="space-y-4">
-        {sources.map((source, index) => (
+        {sources.map((source, index) => {
+          // Working notes stay internal: printed in full they were half of the
+          // text on a club page. A source nobody can open still needs its note.
+          const readerNote = source.caveat ?? (source.url ? undefined : source.notes);
+          return (
           <li key={source.id} id={`src-${source.id}`} className="flex gap-4 text-sm">
             <span className="w-8 shrink-0 font-mono text-gold">[{index + 1}]</span>
             <div className="min-w-0">
@@ -72,12 +76,11 @@ export function SourceList({
                 {source.publishedAt && ` · ${formatDate(source.publishedAt, locale)}`}
                 {` · ${accessedLabel} ${formatDate(source.accessedAt, locale)}`}
               </p>
-              {source.notes && (
-                <p className="mt-1 text-xs text-muted">{source.notes[locale] ?? source.notes.es}</p>
-              )}
+              {readerNote && <p className="mt-1 text-xs text-muted">{readerNote[locale] ?? readerNote.es}</p>}
             </div>
           </li>
-        ))}
+          );
+        })}
       </ol>
     </section>
   );

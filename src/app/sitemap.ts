@@ -6,6 +6,7 @@ import { getRepository } from "@/lib/repositories";
 import type { Locale } from "@/types/common";
 import { audience } from "@/data/media-kit";
 import { regionSlug } from "@/lib/regions";
+import { isOfferedToGoogle } from "@/lib/seo/index-policy";
 
 /**
  * Locales actually submitted for indexing. The other locales stay live and keep
@@ -35,14 +36,15 @@ function entry(
   // Content that exists in no submitted locale is still submitted, so that a
   // page only published in English never disappears from the sitemap.
   const submitted = available.filter((locale) => submittedLocales.includes(locale));
-  return (submitted.length > 0 ? submitted : available).map((locale) => ({
+  const offered = available.filter((locale) => isOfferedToGoogle(locale, routeKey, segments));
+  return (submitted.length > 0 ? submitted : available).filter((locale) => offered.includes(locale)).map((locale) => ({
     url: absoluteUrl(href(locale, routeKey, ...segments)),
     lastModified,
     changeFrequency,
     priority,
     alternates: {
       languages: Object.fromEntries(
-        available.map((l) => [localeTags[l], absoluteUrl(href(l, routeKey, ...segments))]),
+        offered.map((l) => [localeTags[l], absoluteUrl(href(l, routeKey, ...segments))]),
       ),
     },
   }));

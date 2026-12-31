@@ -41,7 +41,10 @@ export type Source = {
   publishedAt?: string; // ISO date
   accessedAt: string; // ISO date
   sourceType: SourceType;
+  /** Working notes for the newsroom. Not shown, unless the source has no url. */
   notes?: LocalizedString;
+  /** Short warning the reader needs in order to weigh this source. Always shown. */
+  caveat?: LocalizedString;
 };
 
 export type Media = {
