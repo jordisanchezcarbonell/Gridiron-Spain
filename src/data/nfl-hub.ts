@@ -1,17 +1,17 @@
 import type { Milestone } from "@/lib/nfl";
 
 export const results = {
-  week: 15,
+  week: 16,
   season: 2026,
-  sourceIds: ["espn-nfl-scoreboard-2026-week-15", "cbs-nfl-scoreboard-2026-week-15"],
-  recap: "resultados-nfl-jornada-15-bills-bears-dracs-copa-2026-12-19",
+  sourceIds: ["espn-nfl-scoreboard-2026-week-16", "fox-nfl-scores-2026-week-16"],
+  recap: "resultados-nfl-jornada-16-2026",
   games: [
-    ["Bills", 34, 28, "Bears"],
-    ["Lions", 27, 24, "Vikings"],
-    ["Broncos", 31, 30, "Raiders"],
-    ["Panthers", 45, 20, "Bengals"],
-    ["Jaguars", 16, 10, "Texans"],
-    ["49ers", 31, 21, "Chargers"],
+    ["Bills", 24, 20, "Broncos"],
+    ["Bears", 21, 19, "Packers"],
+    ["Lions", 17, 10, "Giants"],
+    ["Chiefs", 20, 9, "49ers"],
+    ["Jets", 34, 0, "Patriots"],
+    ["Ravens", 23, 20, "Browns"],
   ],
 } as const;
 

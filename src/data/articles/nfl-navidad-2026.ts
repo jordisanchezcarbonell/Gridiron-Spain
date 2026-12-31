@@ -49,18 +49,27 @@ export const nflNavidad2026: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-21",
-  updatedAt: "2026-12-25",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-25",
   readingTimeMinutes: 3,
   sourceIds: [
+    "espn-nfl-scoreboard-2026-week-16", "fox-nfl-scores-2026-week-16",
     "mediaset-nfl-w16-2026", "cuatro-directo-w16-2026", "netflix-packers-bears-2026", "netflix-bills-broncos-2026", "nfl-reg16-2026",
     "espn-nfl-schedule-2026-week-16", "cbs-nfl-schedule-2026-week-16", "netflix-directos-espana-2026",
     "nfl-ways-to-watch-spain-2026", "cayotv-browns-ravens-2026",
     "nfl-playoff-picture-2026-week-15", "espn-playoff-standings-2026-week-15", "nbc-formato-playoffs-nfl",
   ],
   content: [
+    {
+      type: "callout",
+      title: { es: "Ya se jugaron", en: "Full time" },
+      text: {
+        es: "Bears 21-19 Packers, Bills 24-20 Broncos, Texans 17-13 Eagles y Seahawks 20-13 Rams. [[src:espn-nfl-scoreboard-2026-week-16]] [[src:fox-nfl-scores-2026-week-16]] Lo contamos en [[link:articles/resultados-nfl-jornada-16-2026|los resultados de la jornada 16]].",
+        en: "Bears 21-19 Packers, Bills 24-20 Broncos, Texans 17-13 Eagles and Seahawks 20-13 Rams. [[src:espn-nfl-scoreboard-2026-week-16]] [[src:fox-nfl-scores-2026-week-16]] Read [[link:articles/resultados-nfl-jornada-16-2026|the Week 16 results]].",
+      },
+    },
     {
       type: "callout",
       title: { es: "En resumen", en: "In short" },
