@@ -77,10 +77,10 @@ export const europePlayers: PlayerSpotlight[] = [
     group: "europe",
     hometown: "Galicia",
     note: {
-      es: "Se probó con los New England Patriots el 12 de octubre de 2026, sin contrato anunciado. Defensive end gallego de 23 años, mejor jugador defensivo revelación de la AFLE 2026 con Rhein Fire (40 tackles, 8,5 sacks y una intercepción devuelta para touchdown en doce partidos). Empezó a los 19 años en los Barcelona Dragons y llegó a los Patriots a través del International Player Pathway.",
-      en: "He worked out for the New England Patriots on 12 October 2026, with no contract announced. A 23-year-old defensive end from Galicia, AFLE 2026 Most Improved Defensive Player with Rhein Fire (40 tackles, 8.5 sacks and a pick-six in twelve games). He started at 19 with the Barcelona Dragons and reached the Patriots through the International Player Pathway.",
+      es: "Se probó con los New England Patriots el 12 de octubre de 2026; el equipo no lo fichó y él sigue buscando sitio en Norteamérica. Defensive end gallego de 23 años, 1,91 m y 101 kg, mejor jugador defensivo revelación de la AFLE 2026 con Rhein Fire (40 tackles, 8,5 sacks y una intercepción devuelta para touchdown en doce partidos). Empezó a los 19 años en los Barcelona Dragons y llegó a los Patriots a través del International Player Pathway.",
+      en: "He worked out for the New England Patriots on 12 October 2026; the team did not sign him and he is still looking for a place in North America. A 23-year-old defensive end from Galicia, 1.91 m and 101 kg, AFLE 2026 Most Improved Defensive Player with Rhein Fire (40 tackles, 8.5 sacks and a pick-six in twelve games). He started at 19 with the Barcelona Dragons and reached the Patriots through the International Player Pathway.",
     },
-    sourceIds: ["afle-paz-profile-2026", "afle-paz-breakout-2026", "afle-paz-patriots-2026", "yahoo-paz-patriots-2026", "football-austria-paz-2026"],
+    sourceIds: ["rhein-fire-paz-2026-11-10", "afle-paz-profile-2026", "afle-paz-breakout-2026", "afle-paz-patriots-2026", "yahoo-paz-patriots-2026", "football-austria-paz-2026"],
     verificationStatus: "verified",
   },
   {

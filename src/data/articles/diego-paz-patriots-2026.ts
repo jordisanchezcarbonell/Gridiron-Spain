@@ -14,21 +14,21 @@ export const diegoPazPatriots2026: Article = {
     en: "A Spaniard works out for the Patriots: Diego Paz, from the Barcelona Dragons to Foxborough",
   },
   subtitle: {
-    es: "El defensive end gallego, de 23 años y mejor jugador defensivo revelación de la AFLE con Rhein Fire, pasó dos días a prueba en Foxborough. No hay contrato anunciado.",
-    en: "The 23-year-old Galician defensive end, the AFLE's Most Improved Defensive Player with Rhein Fire, spent two days on trial at Foxborough. No contract has been announced.",
+    es: "El defensive end gallego, de 23 años y mejor jugador defensivo revelación de la AFLE con Rhein Fire, pasó dos días a prueba en Foxborough. Los Patriots no lo ficharon, pero sigue buscando un equipo en Norteamérica.",
+    en: "The 23-year-old Galician defensive end, the AFLE's Most Improved Defensive Player with Rhein Fire, spent two days on trial at Foxborough. The Patriots did not sign him, but he is still looking for a team in North America.",
   },
   excerpt: {
-    es: "Diego Paz González empezó a los 19 años en los Barcelona Dragons, pasó por Finlandia y Austria y ha acabado la temporada de la AFLE con 8,5 sacks. El lunes se probó con los New England Patriots a través del International Player Pathway.",
-    en: "Diego Paz González started at 19 with the Barcelona Dragons, moved through Finland and Austria and finished the AFLE season with 8.5 sacks. On Monday he worked out for the New England Patriots through the International Player Pathway.",
+    es: "Diego Paz González empezó a los 19 años en los Barcelona Dragons, pasó por Finlandia y Austria y ha acabado la temporada de la AFLE con 8,5 sacks. En octubre se probó con los New England Patriots a través del International Player Pathway.",
+    en: "Diego Paz González started at 19 with the Barcelona Dragons, moved through Finland and Austria and finished the AFLE season with 8.5 sacks. In October he worked out for the New England Patriots through the International Player Pathway.",
   },
   seo: {
     title: {
-      es: "Diego Paz, el español que se ha probado con los New England Patriots",
-      en: "Diego Paz, the Spaniard who worked out for the New England Patriots",
+      es: "Diego Paz: el español que probó con los Patriots",
+      en: "Diego Paz, the Spaniard who tried out in the NFL",
     },
     description: {
-      es: "Quién es Diego Paz González: 23 años, gallego, 8,5 sacks en la AFLE con Rhein Fire y su prueba con los New England Patriots del 12 de octubre de 2026.",
-      en: "Who Diego Paz González is: age, career path, his AFLE numbers with Rhein Fire and what his 12 October 2026 workout with the New England Patriots means.",
+      es: "Diego Paz González: edad, altura (1,91 m), peso, posición y equipo del defensive end gallego que se probó con los New England Patriots, y qué pasó después.",
+      en: "Diego Paz González: age, height (1.91 m), weight, position and team of the Galician defensive end who worked out for the New England Patriots, and what came next.",
     },
   },
   heroImage: {
@@ -50,12 +50,13 @@ export const diegoPazPatriots2026: Article = {
   relatedCompetitionIds: ["nfl", "afle"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-14",
-  updatedAt: "2026-11-16",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-10-14",
+  lastVerifiedAt: "2026-12-31",
   readingTimeMinutes: 4,
   sourceIds: [
+    "rhein-fire-paz-2026-11-10",
     "afle-paz-rhein-fire-signing-2026",
     "afle-paz-patriots-2026",
     "afle-paz-breakout-2026",
@@ -70,17 +71,17 @@ export const diegoPazPatriots2026: Article = {
   content: [
     {
       type: "callout",
-      title: { es: "Lo que está confirmado y lo que no", en: "What is confirmed and what is not" },
+      title: { es: "Qué pasó con la prueba", en: "What came of the workout" },
       text: {
-        es: `Los New England Patriots probaron a Diego Paz González el lunes 12 de octubre, según Mike Reiss (ESPN); AS, que actualizó su información el día 13, habla de dos días a prueba en Foxborough. Es una prueba, no un fichaje: a 14 de octubre no hay ningún contrato anunciado. ${WORKOUT} ${AS}`,
-        en: `The New England Patriots worked out Diego Paz González on Monday 12 October, according to Mike Reiss (ESPN); AS, which updated its report on the 13th, describes two days on trial at Foxborough. It was a workout, not a signing: as of 14 October no contract has been announced. ${WORKOUT} ${AS}`,
+        es: `Los New England Patriots probaron a Diego Paz González el lunes 12 de octubre, según Mike Reiss (ESPN); AS, que actualizó su información el día 13, habla de dos días a prueba en Foxborough. ${WORKOUT} ${AS} No acabó en fichaje: su club, Rhein Fire, informó el 10 de noviembre de que New England le había dicho que no, aunque con una valoración muy positiva. Su objetivo sigue siendo un equipo en Norteamérica. [[src:rhein-fire-paz-2026-11-10]]`,
+        en: `The New England Patriots worked out Diego Paz González on Monday 12 October, according to Mike Reiss (ESPN); AS, which updated its report on the 13th, describes two days on trial at Foxborough. ${WORKOUT} ${AS} It did not lead to a signing: his club, Rhein Fire, reported on 10 November that New England had turned him down, though with very positive feedback. His goal is still a team in North America. [[src:rhein-fire-paz-2026-11-10]]`,
       },
     },
     {
       type: "paragraph",
       text: {
-        es: `Un defensive end español de 23 años entrenó el lunes delante de los ojeadores y el cuerpo técnico de los New England Patriots. La prueba la adelantó Mike Reiss, de ESPN, y se produjo dentro del International Player Pathway, el programa con el que la NFL busca jugadores fuera de Estados Unidos y Canadá. Según la propia AFLE, Paz es el primer español nativo que se presenta en persona ante un equipo de la NFL por esa vía. ${WORKOUT}`,
-        en: `A 23-year-old Spanish defensive end worked out on Monday in front of the New England Patriots' scouts and coaching staff. ESPN's Mike Reiss broke the news, and the workout came through the International Player Pathway, the NFL's programme for finding players outside the United States and Canada. According to the AFLE itself, Paz is the first native Spaniard to present himself in person to an NFL team by that route. ${WORKOUT}`,
+        es: `Un defensive end español de 23 años entrenó el 12 de octubre delante de los ojeadores y el cuerpo técnico de los New England Patriots. La prueba la adelantó Mike Reiss, de ESPN, y se produjo dentro del International Player Pathway, el programa con el que la NFL busca jugadores fuera de Estados Unidos y Canadá. Según la propia AFLE, Paz es el primer español nativo que se presenta en persona ante un equipo de la NFL por esa vía. ${WORKOUT}`,
+        en: `A 23-year-old Spanish defensive end worked out on 12 October in front of the New England Patriots' scouts and coaching staff. ESPN's Mike Reiss broke the news, and the workout came through the International Player Pathway, the NFL's programme for finding players outside the United States and Canada. According to the AFLE itself, Paz is the first native Spaniard to present himself in person to an NFL team by that route. ${WORKOUT}`,
       },
     },
     { type: "heading", level: 2, id: "quien-es", text: { es: "Quién es Diego Paz", en: "Who Diego Paz is" } },
@@ -131,8 +132,8 @@ export const diegoPazPatriots2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: `New England no mira a Europa por casualidad. Su grupo de pass rushers está tocado por las lesiones —con la ausencia de Harold Landry III y el golpe que se llevó el veterano Dre'Mont Jones en el 45-17 a los Raiders— y los Patriots evaluaron a Paz como posible fondo de armario para esa posición. ${WORKOUT} ${AS} El equipo de Foxborough, subcampeón la temporada pasada, va 3-2. ${NFL5} La AFLE añade que la decisión sobre si le ofrecen contrato esta misma temporada se tomaría a corto plazo. [[src:football-austria-paz-2026]]`,
-        en: `New England is not looking to Europe by accident. Its pass-rush group has been hit by injuries —Harold Landry III is out and veteran Dre'Mont Jones took a knock in the 45-17 win over the Raiders— and the Patriots assessed Paz as possible depth there. ${WORKOUT} ${AS} The Foxborough team, last season's runners-up, are 3-2. ${NFL5} The AFLE adds that a decision on whether to offer him a contract this season was expected shortly. [[src:football-austria-paz-2026]]`,
+        es: `New England no mira a Europa por casualidad. Su grupo de pass rushers está tocado por las lesiones —con la ausencia de Harold Landry III y el golpe que se llevó el veterano Dre'Mont Jones en el 45-17 a los Raiders— y los Patriots evaluaron a Paz como posible fondo de armario para esa posición. ${WORKOUT} ${AS} El equipo de Foxborough, subcampeón la temporada pasada, iba 3-2 en ese momento. ${NFL5} La respuesta fue negativa. [[src:rhein-fire-paz-2026-11-10]]`,
+        en: `New England is not looking to Europe by accident. Its pass-rush group has been hit by injuries —Harold Landry III is out and veteran Dre'Mont Jones took a knock in the 45-17 win over the Raiders— and the Patriots assessed Paz as possible depth there. ${WORKOUT} ${AS} The Foxborough team, last season's runners-up, were 3-2 at the time. ${NFL5} The answer was no. [[src:rhein-fire-paz-2026-11-10]]`,
       },
     },
     { type: "heading", level: 2, id: "los-que-estuvieron", text: { es: "Los españoles que ya pasaron por la NFL", en: "The Spaniards who have been in the NFL" } },
@@ -146,8 +147,8 @@ export const diegoPazPatriots2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Conviene medir las palabras: dos días de prueba no son un fichaje, y la mayoría de los jugadores que pasan por un workout no acaban en la plantilla. Pero es el paso más cerca de la NFL que ha dado un futbolista formado en España en los últimos años, y lo ha dado desde un club de Barcelona, una liga europea y un premio ganado en el campo. Seguimos la historia y la actualizaremos solo cuando haya algo firmado.`,
-        en: `It is worth measuring the words: two days on trial are not a signing, and most players who go through one do not end up on the roster. But it is the closest a player developed in Spain has come to the NFL in recent years, and he got there from a Barcelona club, a European league and an award won on the field. We are following the story and will update it only when something is signed.`,
+        es: `Dos días de prueba no son un fichaje, y este no lo fue. Aun así, es el paso más cerca de la NFL que ha dado un futbolista formado en España en los últimos años, y lo ha dado desde un club de Barcelona, una liga europea y un premio ganado en el campo. Actualizaremos esta página si firma con algún equipo. Los demás jugadores españoles que compiten fuera están en [[link:articles/jugadores-espanoles-futbol-americano-extranjero-2026|nuestro censo]].`,
+        en: `Two days on trial are not a signing, and this one did not become one. Even so, it is the closest a player developed in Spain has come to the NFL in recent years, and he got there from a Barcelona club, a European league and an award won on the field. We will update this page if he signs with a team. The other Spaniards playing abroad are in [[link:articles/jugadores-espanoles-futbol-americano-extranjero-2026|our census]].`,
       },
     },
   ],

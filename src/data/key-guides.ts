@@ -1,7 +1,7 @@
 import type { LocalizedString } from "@/types/common";
 
 /**
- * Evergreen NFL guides promoted from the home page and the footer of every
+ * Evergreen guides promoted from the home page and the footer of every
  * page. They answer what people in Spain search for during the season, and a
  * steady set of internal links is what tells search engines they matter more
  * than a dated recap. Review the list when the season ends.
@@ -26,5 +26,10 @@ export const keyGuides: Array<{ slug: string; label: LocalizedString; summary: L
     slug: "equipos-nfl",
     label: { es: "Los 32 equipos de la NFL", en: "The 32 NFL teams" },
     summary: { es: "Conferencias, divisiones y ciudades.", en: "Conferences, divisions and cities." },
+  },
+  {
+    slug: "que-es-el-college-football",
+    label: { es: "Qué es la NCAAF", en: "What is the NCAAF" },
+    summary: { es: "El fútbol americano universitario, explicado.", en: "College football explained." },
   },
 ];

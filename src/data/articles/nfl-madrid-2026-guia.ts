@@ -280,15 +280,5 @@ export const nflMadrid2026Guia: Article = {
         en: "The clubs have their own events. The Bengals: an official party at Florida Park on Friday 6, 8 pm to 11 pm, and the Ocean Rock Bar as their official bar, with a fan meet-up on Saturday and a watch party on Sunday from 1:30 pm, plus a Menina in their colours at Plaza de España. [[src:madrid26-bengals-fan-events]] [[src:madrid26-nfl-fan-events-2026]] The Falcons: Falcons House on Saturday 7, 1 pm to 5 pm, at the Irish Rover (Avenida de Brasil 7), and a fan walk to the Bernabéu on Sunday at 1 pm from Mira Miranda (Paseo de la Castellana 89). [[src:madrid26-nfl-fan-events-2026]]",
       },
     },
-    {
-      type: "placeholder",
-      topic: { es: "Pendiente de anuncio oficial", en: "Awaiting official announcement" },
-      pending: [
-        { es: "Comunicado propio de Mediaset con el canal y la hora de emisión", en: "Mediaset's own announcement of the channel and broadcast time" },
-        { es: "Hora oficial de apertura de las puertas del estadio", en: "Official opening time of the stadium doors" },
-        { es: "Horario oficial de la NFL Experience de Plaza de España", en: "Official hours of the NFL Experience at Plaza de España" },
-        { es: "Refuerzos de transporte público para el día del partido", en: "Public transport reinforcements for game day" },
-      ],
-    },
   ],
 };

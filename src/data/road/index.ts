@@ -95,7 +95,7 @@ export const roadChapters: RoadChapter[] = [
       es: "Universidades, tradiciones, bandas y estadios de cien mil personas: una guía para entenderlo desde Europa.",
       en: "Universities, traditions, bands and hundred-thousand-seat stadiums: a guide to understanding it from Europe.",
     },
-    status: "researching",
+    status: "published",
     articleSlug: "que-es-el-college-football",
   },
   {

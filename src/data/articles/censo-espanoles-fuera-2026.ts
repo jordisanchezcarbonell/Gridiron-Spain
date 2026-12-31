@@ -48,12 +48,13 @@ export const censoEspanolesFuera2026: Article = {
   relatedCompetitionIds: ["afle", "efa", "gfl", "ncaa-fbs", "nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-16",
-  updatedAt: "2026-11-21",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-11-21",
   readingTimeMinutes: 8,
   sourceIds: [
+    "rhein-fire-paz-2026-11-10",
     "ferrum-roster-2025",
     "ferrum-roster-2026",
     "fcfa-mario-ruiz-2026",
@@ -119,8 +120,8 @@ export const censoEspanolesFuera2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Ningún español juega hoy en la NFL. La lista de la promoción 2026 del International Player Pathway no incluye a ninguno [[src:nfl-ipp-class-2026]], y Diego Paz, que [[link:articles/diego-paz-prueba-new-england-patriots|se probó con los New England Patriots]] en octubre, sigue sin contrato: a 16 de noviembre no figura ni en la plantilla ni en el practice squad de Foxborough. [[src:afle-paz-patriots-2026]] [[src:patriots-roster-2026-11-16]] Pero el fútbol americano español nunca había tenido tanta gente jugando fuera. Este es el mapa.`,
-        en: `No Spaniard plays in the NFL today. The International Player Pathway's Class of 2026 includes none [[src:nfl-ipp-class-2026]], and Diego Paz, who [[link:articles/diego-paz-prueba-new-england-patriots|worked out for the New England Patriots]] in October, is still unsigned: as of 16 November he is on neither the Foxborough roster nor the practice squad. [[src:afle-paz-patriots-2026]] [[src:patriots-roster-2026-11-16]] But Spanish football has never had so many people playing abroad. Here is the map.`,
+        es: `Ningún español juega hoy en la NFL. La lista de la promoción 2026 del International Player Pathway no incluye a ninguno [[src:nfl-ipp-class-2026]], y Diego Paz, que [[link:articles/diego-paz-prueba-new-england-patriots|se probó con los New England Patriots]] en octubre, no fue fichado, según informó su club el 10 de noviembre. [[src:rhein-fire-paz-2026-11-10]] [[src:patriots-roster-2026-11-16]] Pero el fútbol americano español nunca había tenido tanta gente jugando fuera. Este es el mapa.`,
+        en: `No Spaniard plays in the NFL today. The International Player Pathway's Class of 2026 includes none [[src:nfl-ipp-class-2026]], and Diego Paz, who [[link:articles/diego-paz-prueba-new-england-patriots|worked out for the New England Patriots]] in October, was not signed, his club reported on 10 November. [[src:rhein-fire-paz-2026-11-10]] [[src:patriots-roster-2026-11-16]] But Spanish football has never had so many people playing abroad. Here is the map.`,
       },
     },
     { type: "heading", level: 2, id: "ncaa", text: { es: "En la universidad estadounidense: tres kickers y un liniero", en: "In US college football: three kickers and a lineman" } },

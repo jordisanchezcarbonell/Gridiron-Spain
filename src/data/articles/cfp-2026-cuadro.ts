@@ -14,12 +14,12 @@ export const cfp2026Cuadro: Article = {
     en: "College Football Playoff 2026: the bracket, the matchups and kick-off times in Spain",
   },
   subtitle: {
-    es: "Miami necesitó dos prórrogas para eliminar a Texas Tech. Utah y Miami abren los cuartos el 31 de diciembre a la 01:30, hora peninsular.",
-    en: "Miami needed double overtime to beat Texas Tech. Utah and Miami open the quarterfinals on 31 December at 01:30 in mainland Spain.",
+    es: "Utah gana 35-18 a Miami y es el primer semifinalista. Los otros tres cuartos se juegan el 1 de enero desde las 18:00, hora peninsular.",
+    en: "Utah beat Miami 35-18 to become the first semifinalist. The other three quarterfinals are on 1 January from 18:00 in mainland Spain.",
   },
   excerpt: {
-    es: "Los doce equipos del Playoff universitario, los cuatro cruces de primera ronda y todas las fechas hasta la final, con las horas en horario peninsular español.",
-    en: "The twelve teams in the college playoff, the four first-round matchups and every date through to the final, with times in mainland Spain.",
+    es: "Los doce equipos del Playoff universitario, los resultados hasta ahora, los cruces que quedan y todas las fechas hasta la final, con las horas en horario peninsular español.",
+    en: "The twelve teams in the college playoff, the results so far, the remaining matchups and every date through to the final, with times in mainland Spain.",
   },
   seo: {
     title: {
@@ -27,8 +27,8 @@ export const cfp2026Cuadro: Article = {
       en: "College Football Playoff 2026: bracket, matchups and times in Spain",
     },
     description: {
-      es: "Georgia es el número 1 del Playoff universitario. Los doce equipos, los cruces de primera ronda del 18 y 19 de diciembre y las fechas hasta la final de Las Vegas, en hora española.",
-      en: "Georgia are the No. 1 seed in the college playoff. The twelve teams, the first-round matchups on 18 and 19 December and every date through to the final in Las Vegas, in Spanish time.",
+      es: "Utah ya está en semifinales. Resultados, cruces de cuartos del 1 de enero y fechas hasta la final de Las Vegas del Playoff universitario, en hora española.",
+      en: "Utah are in the semifinals. Results, the 1 January quarterfinals and every college playoff date through to the final in Las Vegas, in Spanish time.",
     },
   },
   heroImage: {
@@ -50,12 +50,15 @@ export const cfp2026Cuadro: Article = {
   relatedCompetitionIds: ["ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-12-06",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-12-20",
+  lastVerifiedAt: "2026-12-31",
   readingTimeMinutes: 4,
   sourceIds: [
+    "cfp-fiesta-bowl-2026",
+    "yahoo-rose-parade-2027",
+    "ncaa-cfp-24-equipos-2027",
     "iowa-cfp-r1-2026",
     "tennessee-cfp-r1-2026",
     "boise-cfp-r1-2026",
@@ -84,8 +87,8 @@ export const cfp2026Cuadro: Article = {
     {
       type: "paragraph",
       text: {
-        es: `Es la última edición prevista con 12 equipos: el Playoff pasa a 24 en 2027. ${NBC} ${YAHOO}`,
-        en: `It is the last scheduled edition with 12 teams: the Playoff grows to 24 in 2027. ${NBC} ${YAHOO}`,
+        es: `Es la última edición prevista con 12 equipos: el Playoff pasa a 24 en la temporada 2027-28. [[src:ncaa-cfp-24-equipos-2027]]`,
+        en: `It is the last scheduled edition with 12 teams: the Playoff grows to 24 in the 2027-28 season. [[src:ncaa-cfp-24-equipos-2027]]`,
       },
     },
 
@@ -173,12 +176,12 @@ export const cfp2026Cuadro: Article = {
     {
       type: "list",
       items: [
-        { es: "Cuartos, Fiesta Bowl: Utah (2) contra Miami (7), madrugada del miércoles 30 al jueves 31 de diciembre, 01:30 en España.", en: "Quarterfinal, Fiesta Bowl: Utah (2) v Miami (7), early hours of Thursday 31 December, 01:30 in Spain." },
+        { es: "Cuartos, Fiesta Bowl: Utah (2) 35, Miami (7) 18. Miami mandaba 10-7 al descanso; Utah sigue invicto (14-0). [[src:cfp-fiesta-bowl-2026]]", en: "Quarterfinal, Fiesta Bowl: Utah (2) 35, Miami (7) 18. Miami led 10-7 at half-time; Utah remain unbeaten (14-0). [[src:cfp-fiesta-bowl-2026]]" },
         { es: "Cuartos, Cotton Bowl: Notre Dame (3) contra Iowa (11), viernes 1 de enero, 18:00 en España.", en: "Quarterfinal, Cotton Bowl: Notre Dame (3) v Iowa (11), Friday 1 January, 18:00 in Spain." },
         { es: "Cuartos, Peach Bowl: Georgia (1) contra BYU (8) en Atlanta, viernes 1 de enero, 22:00 en España. [[src:byu-cfp-indiana-2026]]", en: "Quarterfinal, Peach Bowl: Georgia (1) v BYU (8) in Atlanta, Friday 1 January, 22:00 in Spain. [[src:byu-cfp-indiana-2026]]" },
-        { es: "Cuartos, Rose Bowl: Wake Forest (4) contra Texas (5), madrugada del viernes 1 al sábado 2 de enero, 02:00 en España.", en: "Quarterfinal, Rose Bowl: Wake Forest (4) v Texas (5), early hours of Saturday 2 January, 02:00 in Spain." },
-        { es: "Semifinal: Orange Bowl, madrugada del jueves 14 al viernes 15 de enero, 01:30 en España.", en: "Semifinal: Orange Bowl, early hours of Friday 15 January, 01:30 in Spain." },
-        { es: "Semifinal: Sugar Bowl, madrugada del viernes 15 al sábado 16 de enero, 01:30 en España.", en: "Semifinal: Sugar Bowl, early hours of Saturday 16 January, 01:30 in Spain." },
+        { es: "Cuartos, Rose Bowl: Wake Forest (4) contra Texas (5), madrugada del viernes 1 al sábado 2 de enero, 02:00 en España. El desfile de Pasadena se aplazó por la lluvia, pero el partido no cambia de hora. [[src:yahoo-rose-parade-2027]]", en: "Quarterfinal, Rose Bowl: Wake Forest (4) v Texas (5), early hours of Saturday 2 January, 02:00 in Spain. The Pasadena parade was postponed because of rain, but the kick-off time is unchanged. [[src:yahoo-rose-parade-2027]]" },
+        { es: "Semifinal, Orange Bowl: ganador del Rose Bowl contra ganador del Peach Bowl, madrugada del jueves 14 al viernes 15 de enero, 01:30 en España. [[src:cfp-fiesta-bowl-2026]]", en: "Semifinal, Orange Bowl: Rose Bowl winner v Peach Bowl winner, early hours of Friday 15 January, 01:30 in Spain. [[src:cfp-fiesta-bowl-2026]]" },
+        { es: "Semifinal, Sugar Bowl: Utah (2) contra el ganador del Cotton Bowl, madrugada del viernes 15 al sábado 16 de enero, 01:30 en España. [[src:cfp-fiesta-bowl-2026]]", en: "Semifinal, Sugar Bowl: Utah (2) v Cotton Bowl winner, early hours of Saturday 16 January, 01:30 in Spain. [[src:cfp-fiesta-bowl-2026]]" },
         { es: "Final: Allegiant Stadium de Las Vegas, madrugada del lunes 25 al martes 26 de enero, 01:30 en España.", en: "Final: Allegiant Stadium in Las Vegas, early hours of Tuesday 26 January, 01:30 in Spain." },
       ],
     },

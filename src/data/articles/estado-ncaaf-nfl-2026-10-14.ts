@@ -186,12 +186,11 @@ export const estadoNcaafNfl20261014: Article = {
     },
 
     {
-      type: "placeholder",
-      topic: { es: "Primer ranking del College Football Playoff 2026", en: "First College Football Playoff ranking of 2026" },
-      pending: [
-        { es: "Fecha oficial de publicación del primer top 25 del comité", en: "Official release date of the committee's first top 25" },
-        { es: "Formato y criterios del playoff para la temporada 2026", en: "Playoff format and criteria for the 2026 season" },
-      ],
+      type: "paragraph",
+      text: {
+        es: "El formato, los clasificados y los resultados del Playoff universitario de esta temporada están en [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|el cuadro del College Football Playoff]].",
+        en: "This season's college playoff format, field and results are in [[link:articles/college-football-playoff-2026-cuadro-fechas-horarios-espana|the College Football Playoff bracket]].",
+      },
     },
     {
       type: "callout",
