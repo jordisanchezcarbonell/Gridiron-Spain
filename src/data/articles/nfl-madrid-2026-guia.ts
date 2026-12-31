@@ -44,7 +44,7 @@ export const nflMadrid2026Guia: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-02",
-  updatedAt: "2026-11-09",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "partial",
   lastVerifiedAt: "2026-11-06",
@@ -116,8 +116,8 @@ export const nflMadrid2026Guia: Article = {
       type: "callout",
       title: { es: "Ya se jugó", en: "Full time" },
       text: {
-        es: "Cincinnati ganó 34-17 a Atlanta ante 78.660 espectadores, con cuatro touchdowns de Joe Burrow. Lo contamos en la [[link:articles/nfl-madrid-2026-falcons-bengals-cronica|crónica del partido]]. [[src:ap-bengals-falcons-madrid-2026]]",
-        en: "Cincinnati beat Atlanta 34-17 in front of 78,660 fans, with four touchdowns from Joe Burrow. Read the [[link:articles/nfl-madrid-2026-falcons-bengals-cronica|game recap]]. [[src:ap-bengals-falcons-madrid-2026]]",
+        es: "Cincinnati ganó 34-17 a Atlanta ante 78.660 espectadores, con cuatro touchdowns de Joe Burrow. Lo contamos en la [[link:articles/nfl-madrid-2026-falcons-bengals-cronica|crónica del partido]]. ¿Buscas el próximo? Aquí está [[link:articles/nfl-madrid-2027-fecha-equipos-entradas|lo que se sabe del NFL Madrid 2027]]. [[src:ap-bengals-falcons-madrid-2026]]",
+        en: "Cincinnati beat Atlanta 34-17 in front of 78,660 fans, with four touchdowns from Joe Burrow. Read the [[link:articles/nfl-madrid-2026-falcons-bengals-cronica|game recap]]. Looking for the next one? Here is [[link:articles/nfl-madrid-2027-fecha-equipos-entradas|what is known about NFL Madrid 2027]]. [[src:ap-bengals-falcons-madrid-2026]]",
       },
     },
     {

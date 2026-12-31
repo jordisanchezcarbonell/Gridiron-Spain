@@ -44,7 +44,7 @@ export const dondeVerNflEspana2026: Article = {
   relatedCompetitionIds: ["nfl", "ncaa-fbs"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-10-02",
-  updatedAt: "2026-12-29",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "verified",
   lastVerifiedAt: "2026-12-29",
@@ -71,8 +71,8 @@ export const dondeVerNflEspana2026: Article = {
     {
       type: "paragraph",
       text: {
-        es: "¿Buscas un partido concreto? [[link:nflToday|NFL hoy]] reúne los próximos encuentros con su hora en España y las emisiones gratuitas que hemos confirmado. Para enero y febrero, guarda el [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|calendario de los playoffs]] y la [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|guía de la Super Bowl 2027]].",
-        en: "Looking for a specific game? [[link:nflToday|NFL today]] lists the next games with Spanish kickoff times and the free broadcasts we have confirmed. For January and February, bookmark the [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|playoff schedule]] and the [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|Super Bowl 2027 guide]].",
+        es: "¿Buscas un partido concreto? [[link:nflToday|NFL hoy]] reúne los próximos encuentros con su hora en España y las emisiones gratuitas que hemos confirmado. Para enero y febrero, guarda el [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|calendario de los playoffs]] y la [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|guía de la Super Bowl 2027]]. Y si quieres ir al estadio, esto es [[link:articles/nfl-madrid-2027-fecha-equipos-entradas|lo que se sabe del NFL Madrid 2027]].",
+        en: "Looking for a specific game? [[link:nflToday|NFL today]] lists the next games with Spanish kickoff times and the free broadcasts we have confirmed. For January and February, bookmark the [[link:articles/playoffs-nfl-2027-calendario-fechas-horarios-espana|playoff schedule]] and the [[link:articles/super-bowl-2027-fecha-horario-espana-donde-verla|Super Bowl 2027 guide]]. If you want to be in the stadium, here is [[link:articles/nfl-madrid-2027-fecha-equipos-entradas|what is known about NFL Madrid 2027]].",
       },
     },
     { type: "heading", level: 2, id: "youtube", text: { es: "Cómo ver la NFL gratis en YouTube", en: "How to watch the NFL for free on YouTube" } },

@@ -56,23 +56,24 @@ export const nflMadrid2027: Article = {
   relatedCompetitionIds: ["nfl"],
   availableLocales: ["es", "en"],
   publishedAt: "2026-11-28",
-  updatedAt: "2026-11-28",
+  updatedAt: "2026-12-31",
   status: "published",
   verificationStatus: "verified",
-  lastVerifiedAt: "2026-11-28",
+  lastVerifiedAt: "2026-12-31",
   readingTimeMinutes: 4,
   sourceIds: [
     "nfl-mundo-vuelve-madrid-2026", "comunidad-madrid-nfl-protocolo-2026", "comunidad-madrid-nfl-patrocinio-2026",
     "nfl-entradas-madrid-2026", "nfl-global-markets-2026", "madrid26-bengals-press-release",
     "ap-bengals-falcons-madrid-2026", "espn-madrid-recap-2025",
+    "cardinals-internacionales-2027", "espn-internacionales-2027",
   ],
   content: [
     {
       type: "callout",
       title: { es: "Lo esencial", en: "The essentials" },
       text: {
-        es: `Madrid tendrá partido de la NFL en 2027. No se han anunciado la fecha, los equipos ni la venta de entradas, y no existe todavía ninguna venta oficial: desconfía de quien ofrezca entradas ahora. ${NFL} ${CAM}`,
-        en: `Madrid will host an NFL game in 2027. The date, the teams and ticket sales have not been announced, and there is no official sale yet: be wary of anyone offering tickets now. ${NFL} ${CAM}`,
+        es: `Madrid tendrá partido de la NFL en 2027. A 31 de diciembre de 2026 no hemos encontrado anuncio oficial de la fecha, los equipos ni la venta de entradas, y no existe todavía ninguna venta oficial: desconfía de quien ofrezca entradas ahora. ${NFL} ${CAM}`,
+        en: `Madrid will host an NFL game in 2027. As of 31 December 2026 we have found no official announcement of the date, the teams or ticket sales, and there is no official sale yet: be wary of anyone offering tickets now. ${NFL} ${CAM}`,
       },
     },
 
@@ -136,6 +137,14 @@ export const nflMadrid2027: Article = {
       text: {
         es: "No hay ningún equipo anunciado, y todo lo que se publique antes del anuncio oficial es especulación. El único dato objetivo es qué franquicias tienen derechos comerciales en España dentro del programa de mercados globales de la NFL: Chicago Bears, Kansas City Chiefs y Miami Dolphins. [[src:nfl-global-markets-2026]] Tener esos derechos no garantiza jugar aquí: los Falcons, locales en 2026, no los tenían en España.",
         en: "No team has been announced, and anything published before the official announcement is speculation. The only objective fact is which franchises hold marketing rights in Spain under the NFL's Global Markets Program: the Chicago Bears, Kansas City Chiefs and Miami Dolphins. [[src:nfl-global-markets-2026]] Holding those rights does not guarantee playing here: the Falcons, the home team in 2026, did not hold them in Spain.",
+      },
+    },
+
+    {
+      type: "paragraph",
+      text: {
+        es: "Sí ha cambiado una regla que amplía las opciones. En mayo de 2026 los propietarios aprobaron que la liga organice hasta diez partidos internacionales en 2027, y los equipos ya no podrán proteger ninguno de sus partidos en casa para evitar que se juegue fuera de Estados Unidos. [[src:cardinals-internacionales-2027]] [[src:espn-internacionales-2027]]",
+        en: "One rule change does widen the options. In May 2026 the owners approved up to ten league-run international games for 2027, and teams can no longer protect any of their home games from being moved abroad. [[src:cardinals-internacionales-2027]] [[src:espn-internacionales-2027]]",
       },
     },
 
