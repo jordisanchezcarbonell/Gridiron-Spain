@@ -21,7 +21,8 @@ const TZ = "Europe/Madrid";
 export async function generateMetadata({ params }: PageProps<"/[lang]/agenda">): Promise<Metadata> {
   const locale = resolveLocale((await params).lang);
   const dict = getDictionary(locale);
-  return buildMetadata({ locale, title: dict.agenda.title, description: dict.agenda.intro, routeKey: "agenda", image: `${href(locale, "agenda")}/opengraph-image` });
+  const seo = (await getRepository().getAgendaWeeks())[0]?.seo;
+  return buildMetadata({ locale, title: seo ? t(seo.title, locale) : dict.agenda.title, description: seo ? t(seo.description, locale) : dict.agenda.intro, routeKey: "agenda", image: `${href(locale, "agenda")}/opengraph-image` });
 }
 
 /** Spain calendar day (YYYY-MM-DD) of a UTC instant. */

@@ -88,6 +88,7 @@ Build next weekend's "Qué ver este finde" in a new file `src/data/agenda/YYYY-M
 - Store `kickoffUtc` in UTC (`...Z`); the page converts to Madrid time. Check summer/winter time when converting from ET.
 - `howToWatch`: reuse last week's entries unless the rights situation changed.
 - If `src/data/agenda/YYYY-MM-DD.ts` for that Saturday already exists (an editor built it early), only fix or add games with newer confirmed info; never duplicate it.
+- Fill `seo` with that week's search title (45 characters at most, e.g. "NFL jornada 17: horarios en España y TV") and description (160). Without it the page falls back to the generic title.
 - Commit to `main`: `feat: agenda YYYY-MM-DD`.
 
 ## 4. Validate and publish

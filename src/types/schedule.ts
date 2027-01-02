@@ -36,6 +36,8 @@ export type AgendaWeek = {
   to: string;
   title: LocalizedString;
   intro: LocalizedString;
+  /** Search title and description for this week; without it the page uses the generic ones. */
+  seo?: { title: LocalizedString; description: LocalizedString };
   /** How to watch each competition from Spain this season. */
   howToWatch: { competitionId: string; text: LocalizedString; sourceIds: string[] }[];
   games: ScheduledGame[];
